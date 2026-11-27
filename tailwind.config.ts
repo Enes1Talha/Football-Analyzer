@@ -24,6 +24,7 @@ const config: Config = {
         },
       },
       fontFamily: {
+        sans: ["var(--font-geist-sans)", "Arial", "sans-serif"],
         mono: ["var(--font-geist-mono)", "monospace"],
       },
       animation: {

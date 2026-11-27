@@ -2,6 +2,28 @@
 @tailwind components;
 @tailwind utilities;
 
+.play-shell { background: radial-gradient(ellipse at top left, #39ff1408, transparent 55%), #050505; padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+.play-shell button, .play-shell summary, .play-shell nav a { min-height: 44px; touch-action: manipulation; }
+.play-shell button:focus-visible, .play-shell a:focus-visible, .play-shell summary:focus-visible { outline: 2px solid #00ffff; outline-offset: 3px; }
+.play-shell input, .play-shell textarea, .play-shell select { font-size: 16px; }
+.play-shell .game-choice { min-height: 112px; transition: border-color .15s, background .15s; }
+.play-shell .game-choice:hover { border-color: #39ff1480; }
+.play-shell nav a { display: inline-flex; align-items: center; }
+.play-shell header { padding-top: env(safe-area-inset-top); }
+.play-shell progress { display: block; height: 6px; border: 0; border-radius: 99px; overflow: hidden; background: #252525; }
+.play-shell progress::-webkit-progress-bar { background: #252525; }
+.play-shell progress::-webkit-progress-value { background: #39ff14; border-radius: 99px; }
+.play-shell progress::-moz-progress-bar { background: #39ff14; }
+.play-shell .profile-details summary { display: flex; align-items: center; }
+@media (max-width: 639px) {
+  .play-shell .card-glow { padding: 16px; border-radius: 16px; }
+  .play-shell header nav { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .film-grain::after { animation: none !important; }
+}
+
 /* ── Film grain overlay ─────────────────────────────── */
 @layer base {
   :root {

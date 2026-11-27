@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -12,14 +12,16 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#050505" };
+
 export const metadata: Metadata = {
-  title: "Football Analyzer | Data & Form",
+  title: "Football Analyzer | Futbol Oyunları",
   description:
-    "Cinematic football data dashboard — compare team form, midfield stats, and match results powered by API-Football.",
+    "Dört futbol oyunu: İki Kulüp Bir İsim, Karışık Harfler, Kariyer Rotası ve Hangisi Daha Fazla. Tek başına veya arkadaşlarınla oyna.",
   keywords: ["football", "soccer", "analytics", "form", "stats", "API-Football"],
   openGraph: {
     title: "Football Analyzer",
-    description: "Real-time football data & form comparison dashboard",
+    description: "Futbol bilgini dört oyunda sına. Arkadaşlarınla rekabet et.",
     type: "website",
   },
 };
@@ -30,9 +32,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="tr" className="dark">
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased film-grain min-h-screen`}
+        className={`${inter.variable} ${jetbrainsMono.variable} font-sans antialiased film-grain min-h-screen`}
       >
         {children}
       </body>
