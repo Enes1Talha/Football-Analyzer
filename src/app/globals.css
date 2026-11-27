@@ -151,6 +151,7 @@
   color: #9ca3af !important;
 }
 
-/* A single readable typeface throughout the games; retain tabular score digits. */
+/* Barlow body copy and condensed sports-editorial headings. */
 .play-shell .font-mono { font-family: var(--font-geist-sans), Arial, sans-serif; font-variant-numeric: tabular-nums; }
-.play-shell h1, .play-shell h2, .play-shell h3 { letter-spacing: -.035em; }
+.play-shell h1, .play-shell h2, .play-shell h3, .play-shell .game-choice strong { font-family: var(--font-heading), Arial, sans-serif; letter-spacing: .005em; }
+.play-shell .game-choice strong { font-size: 1.25rem; line-height: 1.15; }

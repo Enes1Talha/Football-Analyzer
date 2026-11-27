@@ -1,10 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, JetBrains_Mono } from "next/font/google";
+import { Barlow, Barlow_Condensed, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
-const manrope = Manrope({
+const barlow = Barlow({
+  weight: ["400", "500", "600", "700", "800", "900"],
+  display: "swap",
   variable: "--font-geist-sans",
   subsets: ["latin", "latin-ext"],
+});
+
+const heading = Barlow_Condensed({
+  variable: "--font-heading",
+  weight: ["600", "700", "800", "900"],
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
@@ -34,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="tr" className="dark">
       <body
-        className={`${manrope.variable} ${jetbrainsMono.variable} font-sans antialiased film-grain min-h-screen`}
+        className={`${barlow.variable} ${heading.variable} ${jetbrainsMono.variable} font-sans antialiased film-grain min-h-screen`}
       >
         {children}
       </body>
