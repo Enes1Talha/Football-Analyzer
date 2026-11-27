@@ -8,7 +8,7 @@ export default function PlayPage() {
     <header className="sticky top-0 z-30 border-b border-pitch-border bg-pitch-dark/95 backdrop-blur">
       <nav aria-label="Ana menü" className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 text-sm font-bold tracking-tight"><Activity className="text-neon-green" size={20} /><span>Football<span className="neon-text-green">Analyzer</span></span></Link>
-        <div className="flex gap-5 font-mono text-xs"><Link href="/analiz" className="text-zinc-400 hover:text-white">Karşılaştır</Link><Link href="/oyna" aria-current="page" className="text-neon-green">Oyna</Link></div>
+        <Link href="/oyna" aria-current="page" className="font-mono text-xs text-neon-green">Oyna</Link>
       </nav>
     </header>
     <div className="max-w-5xl mx-auto px-4 py-5 sm:px-6 sm:py-10 space-y-5">
