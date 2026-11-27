@@ -1,5 +1,6 @@
 "use client";
 import {useEffect,useRef,useState} from 'react';
+import AnagramSuggestions from './AnagramSuggestions';
 import DifficultyPicker from './DifficultyPicker';
 import SoloCareer from './SoloCareer';
 import {SoloMoreLess} from './MoreLess';
@@ -60,9 +61,12 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
   setPhase('setup');setConfirmExit(false);onActive(false);
  }
  function submit(event:React.FormEvent) {
-  event.preventDefault();if(phase!=='playing'||finished.current||!round)return;
+  event.preventDefault();sendAnswer(answer);
+ }
+ function sendAnswer(value:string) {
+  if(phase!=='playing'||finished.current||!round)return;
   if(round.kind==='anagram'&&performance.now()>=deadline.current){finish(false,'Süre doldu.');return;}
-  if(isCorrect(round,answer))finish(true,'Doğru cevap!');
+  if(isCorrect(round,value))finish(true,'Doğru cevap!');
   else setFeedback('Bu cevap olmadı. Tekrar dene.');
  }
  const suggestions=phase==='playing'&&kind==='clubs'?searchPlayers(answer):[];
@@ -80,7 +84,7 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
    {phase==='countdown'&&<div role="status" className="py-10 text-center"><p className="text-zinc-400 mb-3">Hazır ol</p><strong className="text-6xl text-neon-green">{Math.max(1,Math.ceil((start.current-now)/1000))}</strong></div>}
    {(phase==='playing'||phase==='result')&&round&&<>
     {kind==='anagram'?<div className="rounded-xl bg-pitch-dark p-5 text-center"><p className="text-xs text-zinc-400 mb-4">{phase==='playing'?`${Math.max(0,Math.ceil((deadline.current-now)/1000))} saniye`:'Tur tamamlandı'}</p><p aria-label="Karışık harfler" className="text-2xl sm:text-3xl font-bold tracking-widest break-words">{round.puzzle?.split('').join(' ')}</p></div>:<div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 text-center rounded-xl bg-pitch-dark p-5"><strong>{round.pair?.[0]}</strong><span className="text-neon-cyan">×</span><strong>{round.pair?.[1]}</strong></div>}
-    {phase==='playing'&&<form onSubmit={submit} className="space-y-3"><label htmlFor="solo-answer" className="block text-sm">{kind==='anagram'?'Harflerdeki oyuncu adı':'Ortak futbolcu'}</label><input ref={input} id="solo-answer" value={answer} onChange={e=>{setAnswer(e.target.value);setFeedback('');}} maxLength={100} autoComplete="off" autoCorrect="off" spellCheck={false} className="w-full rounded-lg border border-pitch-border bg-pitch-dark p-3 text-white focus:ring-1 focus:ring-neon-green focus:outline-none"/><p className="text-xs text-zinc-500">{kind==='anagram'?'Türkçe harf, büyük/küçük harf ve boşluk fark etmez.':'Adını yaz veya önerilerden seç, ardından cevabını gönder.'}</p>{suggestions.length>0&&<ul aria-label="Oyuncu önerileri" className="max-h-40 overflow-y-auto border border-pitch-border rounded-lg">{suggestions.map(player=><li key={player.id}><button type="button" onClick={()=>{setAnswer(player.name);input.current?.focus();}} className="w-full text-left px-3 py-2 text-sm hover:bg-white/5">{player.name}</button></li>)}</ul>}<div className="flex flex-wrap gap-3"><button disabled={!answer.trim()} className={`${button} disabled:opacity-40`}>Cevapla</button><button type="button" onClick={()=>finish(false,'Pas geçtin. Yeni bir tur deneyebilirsin.')} className={secondary}>Pas geç</button></div></form>}
+    {phase==='playing'&&<form onSubmit={submit} className="space-y-3"><label htmlFor="solo-answer" className="block text-sm">{kind==='anagram'?'Harflerdeki oyuncu adı':'Ortak futbolcu'}</label><input ref={input} id="solo-answer" value={answer} onChange={e=>{setAnswer(e.target.value);setFeedback('');}} maxLength={100} autoComplete="off" autoCorrect="off" spellCheck={false} className="w-full rounded-lg border border-pitch-border bg-pitch-dark p-3 text-white focus:ring-1 focus:ring-neon-green focus:outline-none"/><p className="text-xs text-zinc-500">{kind==='anagram'?'İki harf yaz; oyuncuya dokununca cevap gönderilir.':'Adını yaz veya önerilerden seç, ardından cevabını gönder.'}</p>{kind==='anagram'&&<AnagramSuggestions query={answer} onSelect={sendAnswer}/>}{suggestions.length>0&&<ul aria-label="Oyuncu önerileri" className="max-h-40 overflow-y-auto border border-pitch-border rounded-lg">{suggestions.map(player=><li key={player.id}><button type="button" onClick={()=>{setAnswer(player.name);input.current?.focus();}} className="w-full text-left px-3 py-2 text-sm hover:bg-white/5">{player.name}</button></li>)}</ul>}<div className="flex flex-wrap gap-3"><button disabled={!answer.trim()} className={`${button} disabled:opacity-40`}>Cevapla</button><button type="button" onClick={()=>finish(false,'Pas geçtin. Yeni bir tur deneyebilirsin.')} className={secondary}>Pas geç</button></div></form>}
     {phase==='result'&&<div className="space-y-3"><h3 className={`text-xl font-bold ${won?'text-neon-green':'text-neon-cyan'}`}>{won?'Bildin!':'Cevabı görelim'}</h3>{kind==='anagram'?<p><strong>{round.word}</strong> · {round.playerName}</p>:<><p className="text-xs text-zinc-400">Havuzumuzdaki geçerli cevaplar:</p><p className="text-sm leading-relaxed">{answersFor(round.pair!).map(p=>p.name).join(' · ')}</p></>}<button onClick={begin} className={`${button} w-full`}>Sonraki tur</button></div>}
    </>}
    {feedback&&<p role="status" className="text-sm text-neon-cyan">{feedback}</p>}

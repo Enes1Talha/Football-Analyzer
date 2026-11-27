@@ -150,3 +150,7 @@
 .recharts-legend-item-text {
   color: #9ca3af !important;
 }
+
+/* A single readable typeface throughout the games; retain tabular score digits. */
+.play-shell .font-mono { font-family: var(--font-geist-sans), Arial, sans-serif; font-variant-numeric: tabular-nums; }
+.play-shell h1, .play-shell h2, .play-shell h3 { letter-spacing: -.035em; }
