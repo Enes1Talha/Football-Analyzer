@@ -17,8 +17,8 @@ export function gameError(error: { message?: string; code?: string }) {
   if (error.message?.includes("Failed to fetch")) return "Bağlantı kurulamadı. Tekrar dene.";
   return error.message || "İşlem tamamlanamadı. Tekrar dene.";
 }
-export async function roomAction(action: string, code = "", value = ""): Promise<RoomState> {
-  const { data, error } = await supabase.rpc("game_room", { p_action: action, p_code: code, p_value: value });
+export async function roomAction(action: string, code = "", value = "", expected?: RoomState): Promise<RoomState> {
+  const { data, error } = await supabase.rpc("game_session", { p_action: action, p_code: code, p_value: value, p_match: expected?.matchId || "", p_round: expected?.clubsMatch ? expected.round : null });
   if (error) throw new Error(gameError(error));
   return data as RoomState;
 }

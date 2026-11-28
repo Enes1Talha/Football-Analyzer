@@ -1,4 +1,5 @@
 export interface RoomState {
+  session?:boolean; matchId?:string; clubsMatch?:boolean; proposal?:{id:string;mine:boolean;kind:"clubs"|"anagram"|"career"|"more_less";difficulty:"easy"|"medium"|"hard"}|null;
   question?:import('@/components/game/MoreLess').ComparisonQuestion|null; myChoice?:string|null; opponentChoice?:string|null; opponentAnswered?:boolean;
   careerMatch?:boolean; round?:number; roundDone?:boolean; myScore?:number; opponentScore?:number; targetScore?:number;
   roundPoints?:number|null; lastRoundPoints?:number|null; roundWon?:boolean|null;
@@ -13,7 +14,10 @@ export interface RoomState {
 
 // Requests can arrive out of order. A locked choice and a final result never regress.
 export function mergeRoomState(previous: RoomState, next: RoomState): RoomState {
-  if (next.incorrect || next.code !== previous.code) return previous;
+  if (next.code !== previous.code) return previous;
+  if (previous.matchId && next.matchId !== previous.matchId) return previous;
+  if (next.clubsMatch) return (next.serverMs||0)<(previous.serverMs||0) ? previous : next;
+  if (next.incorrect) return previous;
   if (previous.status === "finished" || previous.status === "void") return previous;
   if (next.status === "finished" || next.status === "void") return next;
   if (previous.status === "playing" && next.status === "waiting") return previous;

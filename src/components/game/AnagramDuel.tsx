@@ -23,6 +23,7 @@ export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;
   const seconds=Math.max(0,Math.ceil(((state.endsAt||now)-now)/1000));
   const countdown=Math.max(0,Math.ceil(((state.startsAt||now)-now)/1000));
   function accept(next:RoomState) {
+    if(next.matchId!==initial.matchId){onNext(next);return;}
     if((next.serverMs||0)<latest.current) return;
     latest.current=next.serverMs||0;
     anchor.current={server:next.serverMs||Date.now(),local:performance.now()};
@@ -44,7 +45,7 @@ export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;
   useEffect(()=>{if(open)field.current?.focus();},[open]);
   async function act(action:string,value=''){
     setBusy(true);setError('');
-    try{const next=await roomAction(action,state.code,value);if(action==='rematch'){onNext(next);return;}accept(next);setFeedback(next.incorrect?'Doğru değil, tekrar dene.':'');}
+    try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);setFeedback(next.incorrect?'Doğru değil, tekrar dene.':'');}
     catch(e){setError((e as Error).message);}
     finally{setBusy(false);}
   }

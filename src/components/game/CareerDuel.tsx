@@ -12,7 +12,7 @@ export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;on
  const waiting=state.status==='waiting'||!!state.roundDone;
  const open=!finished&&!waiting&&!!state.career?.length;
  const seconds=Math.max(0,Math.ceil(((state.endsAt||now)-now)/1000));
- function accept(next:RoomState){
+ function accept(next:RoomState){if(next.matchId!==initial.matchId){onNext(next);return;}
   if((next.serverMs||0)<latest.current)return;
   latest.current=next.serverMs||0;anchor.current={server:next.serverMs||Date.now(),local:performance.now()};
   setState(old=>old.status==='finished'||old.status==='void'?old:next);setNow(anchor.current.server);
@@ -24,7 +24,7 @@ export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;on
  },[initial.code,finished]);
  useEffect(()=>{setError('');},[state.round]);
  async function act(action:string,value=''){
-  setBusy(true);setError('');try{const next=await roomAction(action,state.code,value);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)setError('Bu oyuncu değil. Tekrar dene.');}
+  setBusy(true);setError('');try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)setError('Bu oyuncu değil. Tekrar dene.');}
   catch(e){setError((e as Error).message);}finally{setBusy(false);}
  }
  return <section className="card-glow p-5 sm:p-8 space-y-5">

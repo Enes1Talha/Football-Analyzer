@@ -18,6 +18,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
   const [confirmLeave, setConfirmLeave] = useState(false);
   const finished = state.status === "finished" || state.status === "void";
   function accept(next: RoomState) {
+    if(next.matchId!==initial.matchId){onNext(next);return;}
     setState((previous) => mergeRoomState(previous, next));
   }
   useEffect(() => {
@@ -32,10 +33,11 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     void poll();
     return () => { active = false; clearTimeout(timer); };
   }, [initial.code, finished]);
+  useEffect(()=>{setTeam("");setQuery("");setFeedback("");setConfirmLeave(false);},[state.round]);
   async function act(action: string, value = "") {
     setBusy(true); setError("");
     try {
-      const next = await roomAction(action, state.code, value);
+      const next = await roomAction(action, state.code, value, state);
       if(action==='rematch'){onNext(next);return;}
       if (next.incorrect) setFeedback("Bu eşleşme için başka bir futbolcu dene.");
       else { accept(next); setFeedback(""); }
@@ -50,9 +52,10 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
       <button onClick={() => finished ? onExit() : setConfirmLeave(true)}>Odadan çık</button>
     </div>
     {confirmLeave && !finished && <div className="rounded-lg border border-neon-yellow/30 p-4 space-y-3">
-      <p className="text-sm">Oyun başladıysa çıkmak mağlubiyet sayılır. Geri sayım bitmeden çıkarsan oda puansız kapanır.</p>
+      <p className="text-sm">Maç başladıktan sonra veya turlar arasında çıkmak mağlubiyet sayılır. İlk tur başlamadan çıkarsan puan değişmez.</p>
       <div className="flex gap-4"><button disabled={busy} onClick={() => void act("leave")} className="text-neon-yellow">Çıkışı onayla</button><button onClick={() => setConfirmLeave(false)}>Vazgeç</button></div>
     </div>}
+    {state.clubsMatch&&<div className="text-center space-y-2"><p className="text-sm text-zinc-400">Tur {state.round||1}/3</p><p className="text-2xl font-bold"><span className="text-neon-green">Sen {state.myScore||0}</span> – <span className="text-neon-cyan">{state.opponentScore||0} Rakip</span></p></div>}
     {!finished && !state.opponent && <div className="rounded-xl border border-neon-cyan/30 p-5 text-center space-y-3">
       <p className="font-mono text-xs text-zinc-400">ODA KODU</p>
       <p className="font-mono text-3xl font-bold tracking-widest text-neon-cyan">{state.code}</p>
@@ -61,7 +64,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
         catch { setError("Kod kopyalanamadı. Ekrandaki kodu arkadaşına iletebilirsin."); }
       }}>{copied ? "Kod kopyalandı" : "Kodu kopyala"}</button>
     </div>}
-    {!finished && state.remaining === null && <>
+    {!finished && !state.roundDone && state.remaining === null && <>
       <h2 className="text-xl font-black">Takımını gizli seç</h2>
       <p className="font-mono text-sm text-zinc-400">İkiniz de hazır olduğunuzda 3 saniyelik geri sayım başlayacak.</p>
       <label htmlFor="club" className="block text-sm">Senin takımın</label>
@@ -73,11 +76,11 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
         void act("ready", canonical);
       }}>{state.team ? "Seçimin kilitlendi" : "Hazırım"}</button>
       <p className="text-sm text-zinc-400">{state.opponentReady ? "Rakibin hazır · Takımı gizli" : "Rakibin seçimi bekleniyor · Takımı gizli"}</p>
-      <p className="text-xs text-zinc-500">{clubs.length} kulüp · {players.length} futbolcu. Havuzumuz tüm futbolcuları kapsamaz; cevabı henüz bizde olmayan eşleşmeler puansız kapanır.</p>
+      <p className="text-xs text-zinc-500">{clubs.length} kulüp · {players.length} futbolcu. Cevapsız veya aynı takım eşleşmeleri tur sayılmaz; yeniden takım seçersiniz.</p>
     </>}
     {!finished && state.remaining !== null && !open && <div aria-live="polite" className="py-12 text-center"><p className="font-mono text-neon-cyan">TAKIMLAR AÇILIYOR</p><p className="text-8xl font-black neon-text-green mt-6">{state.remaining || "…"}</p></div>}
     {open && <div className="text-center space-y-3"><h2 className="text-2xl font-black">{state.team}</h2><p className="text-neon-cyan">×</p><h2 className="text-2xl font-black">{state.opponentTeam}</h2></div>}
-    {open && !finished && <>
+    {open && !finished && !state.roundDone && <>
       <label htmlFor="answer" className="block text-sm">İki takımda da oynamış futbolcuyu ilk sen bul</label>
       <input id="answer" className={input} value={query} onChange={(e) => { setQuery(e.target.value); setFeedback(""); }} placeholder="Futbolcu adı" />
       {suggestions.map((player) => <button key={player.id} disabled={busy} className="block w-full text-left rounded-lg bg-pitch-muted p-3 disabled:opacity-40" onClick={() => void act("answer", player.id)}>{player.name}</button>)}
@@ -85,6 +88,8 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
       <p role="status" className="text-neon-yellow text-sm">{feedback}</p>
       <button onClick={() => setConfirmLeave(true)} className="text-sm text-zinc-400">Pes et</button>
     </>}
+    {state.roundDone&&!finished&&<div className="rounded-xl border border-neon-cyan/30 p-5 space-y-3 text-center"><h2 className="text-xl font-bold text-neon-green">{state.roundWon?"Turu kazandın!":"Rakibin turu kazandı"}</h2><p>{state.answer}</p><button className={button} disabled={busy||state.ready} onClick={()=>void act("next_round",String(state.round))}>{state.ready?"Rakibin bekleniyor…":"Sonraki tur"}</button><p className="text-xs text-zinc-400">İkiniz de devam edince yeni takımlar seçilir.</p></div>}
+    {!finished&&state.reason&&!state.roundDone&&<p role="status" className="text-sm text-neon-yellow">{state.reason}</p>}
     {finished && <div aria-live="polite" className="rounded-xl border border-pitch-border p-5 text-center space-y-3">
       <h2 className={`text-3xl font-black ${state.won ? "text-neon-green" : "text-neon-cyan"}`}>{state.status === "void" ? "Puan değişmedi" : state.won ? "Kazandın! +3 puan" : "Bu kez rakibin kazandı"}</h2>
       <p className="text-sm text-zinc-400">{state.reason}{state.answer ? ` · ${state.answer}` : ""}</p>

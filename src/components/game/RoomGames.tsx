@@ -1,0 +1,20 @@
+"use client";
+import {useEffect,useRef,useState} from 'react';
+import {roomAction,type RoomState} from '@/lib/game';
+import GameIcon from './GameIcon';
+const games=[['clubs','İki Kulüp, Bir İsim'],['anagram','Karışık Harfler'],['career','Kariyer Rotası'],['more_less','Hangisi Daha Fazla?']] as const;
+export default function RoomGames({initial,onNext}:{initial:RoomState;onNext:(room:RoomState)=>void}){
+ const [state,setState]=useState(initial),[error,setError]=useState(''),[busy,setBusy]=useState(false),[expanded,setExpanded]=useState(false),[difficulty,setDifficulty]=useState('medium');
+ const callback=useRef(onNext);callback.current=onNext;
+ useEffect(()=>{let alive=true;let timer:ReturnType<typeof setTimeout>;
+  async function poll(){try{const next=await roomAction('state',initial.code);if(alive){if(next.matchId!==initial.matchId){callback.current(next);return;}setState(old=>(next.serverMs||0)<(old.serverMs||0)?old:next);setError('');}}catch(e){if(alive)setError((e as Error).message);}if(alive)timer=setTimeout(poll,1000);}
+  void poll();return()=>{alive=false;clearTimeout(timer);};
+ },[initial.code,initial.matchId]);
+ const finished=state.status==='finished'||state.status==='void';
+ const available=!!state.opponent&&(finished||(state.status==='waiting'&&!state.ready&&!state.opponentReady&&!state.team&&!state.myScore&&!state.opponentScore));
+ async function act(action:string,value=''){setBusy(true);setError('');try{const next=await roomAction(action,state.code,value,state);if(next.matchId!==initial.matchId)callback.current(next);else setState(next);}catch(e){setError((e as Error).message);}finally{setBusy(false);}}
+ const proposal=state.proposal;
+ return <section className="rounded-xl border border-pitch-border p-4 space-y-3" aria-label="Oda oyunları"><div className="flex items-center justify-between gap-3"><span className="text-xs text-zinc-400">Oda <strong className="text-neon-cyan">{initial.code}</strong> · Aynı rakiple devam</span>{available&&!proposal&&<button className="text-sm text-neon-green" onClick={()=>setExpanded(!expanded)}>Oyun değiştir</button>}</div>
+ {proposal?<div className="space-y-3" role="status"><p>{proposal.mine?'Önerin gönderildi:':'Rakibin öneriyor:'} <strong>{games.find(g=>g[0]===proposal.kind)?.[1]}</strong>{proposal.kind==='anagram'?` · ${({easy:'Kolay',medium:'Orta',hard:'Zor'})[proposal.difficulty]}`:''}</p><p className="text-xs text-zinc-400">{proposal.mine?'Rakibinin onayı bekleniyor.':'Kabul ederseniz oda kodunuz değişmeden yeni maç başlar.'}</p><div className="flex gap-4">{!proposal.mine&&<button disabled={busy} className="rounded-lg bg-neon-green px-4 py-2 text-black font-bold" onClick={()=>void act('accept_game',proposal.id)}>Kabul et</button>}<button disabled={busy} className="text-sm text-zinc-400" onClick={()=>void act('cancel_game',proposal.id)}>{proposal.mine?'Öneriyi iptal et':'Reddet'}</button></div></div>:expanded&&available?<><div className="grid grid-cols-2 gap-2">{games.map(([id,name])=><button disabled={busy} key={id} className="flex items-center gap-2 rounded-lg border border-pitch-border p-3 text-left text-sm" onClick={()=>void act('propose_game',id+':'+difficulty)}><GameIcon kind={id}/>{name}</button>)}</div><label className="block text-sm text-zinc-400">Karışık Harfler zorluğu<select className="ml-2 rounded bg-pitch-dark p-2" value={difficulty} onChange={e=>setDifficulty(e.target.value)}><option value="easy">Kolay · 5 sn</option><option value="medium">Orta · 10 sn</option><option value="hard">Zor · 20 sn</option></select></label></>:!available&&<p className="text-xs text-zinc-500">Oyun değişikliği, ikiniz odadayken hazır olmadan veya maç sonunda yapılır.</p>}
+ {error&&<p role="alert" className="text-sm text-neon-yellow">{error}</p>}</section>;
+}

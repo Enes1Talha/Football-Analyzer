@@ -13,3 +13,10 @@ const cancelled: RoomState = {...playing,status:"void",remaining:2,reason:"Cance
 assert.deepEqual(mergeRoomState(playing,cancelled),cancelled);
 assert.deepEqual(mergeRoomState(waiting,{...locked,code:"OTHER123"}),waiting);
 console.log("PASS: stale waiting states, countdown order, locked choices, final results, cancellation and room isolation.");
+
+const firstRound:RoomState={...playing,clubsMatch:true,matchId:'MATCH1',round:1,roundDone:true,serverMs:100};
+const secondRound:RoomState={...waiting,clubsMatch:true,matchId:'MATCH1',round:2,serverMs:200};
+assert.deepEqual(mergeRoomState(firstRound,secondRound),secondRound);
+assert.deepEqual(mergeRoomState(secondRound,firstRound),secondRound);
+assert.deepEqual(mergeRoomState(secondRound,{...secondRound,matchId:'OTHER'}),secondRound);
+console.log('PASS: club round reset, old response rejection and match isolation.');

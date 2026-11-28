@@ -412,4 +412,52 @@ assert.deepEqual((await db.query('select word,player_name,difficulty from public
 assert.equal(currentPlayers.length,591);assert.equal(allWords.length,323);
 assert.ok(!currentPlayers.some(p=>p.id==='wd-Q192974'));
 console.log('PASS: 591 players, 323 anagrams, 52 careers, 215 questions; server/client parity, selectable identities, idempotence and exclusions.');
+await db.exec(readFileSync(new URL('202611280004_room_sessions_club_series.sql',migrations),'utf8'));
+await db.exec('reset role');await db.exec("update public.game_rooms set status='void' where status in ('waiting','playing')");
+const session=async(action,room,value='')=>(await db.query('select public.game_session($1,$2,$3,$4,$5) as x',[action,room?.code||'',value,room?.matchId||'',room?.clubsMatch?room.round:null])).rows[0].x;
+await as(0);let series=await session('create');const stable=series.code;
+await as(1);series=await session('join',series);assert.equal(series.clubsMatch,true);
+await as(2);await assert.rejects(session('state',series),/sana ait/);
+await as(0);const winsBefore=(await dash()).profile.wins;
+for(let round=1;round<=3;round++){
+ await as(0);series=await session('ready',series,'Chelsea');assert.equal(series.opponentTeam,null);
+ await as(1);series=await session('ready',series,'Arsenal');assert.ok(series.remaining>0);assert.equal(series.opponentTeam,null);
+ await assert.rejects(session('answer',series,'cech'),/Geri/);
+ await db.exec('reset role');await db.query("update public.game_rooms set starts_at=clock_timestamp()-interval '1 second' where code=$1",[series.matchId]);
+ await as(round===2?1:0);series=await session('answer',series,'cech');assert.equal(series.round,round);assert.equal(series.roundDone,true);
+ const scores=[series.myScore,series.opponentScore];await session('answer',series,'cech');assert.deepEqual([(await session('state',series)).myScore,(await session('state',series)).opponentScore],scores);
+ await as(0);assert.equal((await dash()).profile.wins,winsBefore+(round===3?1:0));
+ if(round<3){
+  const old=series;series=await session('next_round',series,String(round));assert.equal(series.round,round);
+  await as(1);series=await session('next_round',series,String(round));assert.equal(series.round,round+1);assert.equal(series.team,null);assert.equal(series.opponentTeam,null);assert.equal(series.status,'waiting');
+  await assert.rejects(session('answer',old,'cech'),/Tur değişti/);
+ }
+}
+await as(0);series=await session('state',series);assert.equal(series.status,'finished');assert.equal(series.myScore,2);assert.equal(series.opponentScore,1);
+const completed=series.matchId;
+series=await session('rematch',series);assert.equal(series.proposal.mine,true);await assert.rejects(session('accept_game',series,series.proposal.id),/Rakibinin/);
+await as(1);let proposal=await session('state',series);assert.equal(proposal.proposal.mine,false);
+series=await session('accept_game',proposal,proposal.proposal.id);assert.equal(series.code,stable);assert.notEqual(series.matchId,completed);assert.equal(series.myScore,0);assert.equal(series.round,1);
+await assert.rejects(session('accept_game',proposal,proposal.proposal.id),/Maç değişti/);
+// Rejected and accepted switches from the pre-match lobby keep both players and the public code.
+await as(0);series=await session('propose_game',series,'anagram:hard');await as(1);series=await session('cancel_game',series,series.proposal.id);assert.equal(series.proposal,null);
+for(const kind of ['anagram','career','more_less','clubs']){
+ await as(0);series=await session('propose_game',series,kind+':hard');const stale=series;
+ await as(1);series=await session('accept_game',series,series.proposal.id);
+ assert.equal(series.code,stable);assert.equal(series.gameKind,kind);assert.ok(series.opponent);assert.equal(series.host,false);assert.equal(series.status,'waiting');
+ if(kind==='anagram')assert.equal(series.difficulty,'hard');
+ await as(0);series=await session('state',series);assert.equal(series.host,true);assert.ok(series.opponent);
+ await assert.rejects(session('ready',stale,'Chelsea'),/Maç değişti/);
+}
+await as(0);series=await session('ready',series,'Chelsea');await assert.rejects(session('propose_game',series,'anagram:easy'),/hazır olmadan/);
+await as(1);series=await session('ready',series,'Chelsea');await db.exec('reset role');await db.query("update public.game_rooms set starts_at=clock_timestamp()-interval '1 second' where code=$1",[series.matchId]);
+await as(0);series=await session('state',series);assert.equal(series.status,'waiting');assert.equal(series.round,1);assert.equal(series.myScore,0);assert.equal(series.team,null);
+await as(0);series=await session('ready',series,'Chelsea');await as(1);series=await session('ready',series,'Arsenal');
+await db.exec('reset role');await db.query("update public.game_rooms set starts_at=clock_timestamp()-interval '1 second' where code=$1",[series.matchId]);
+await as(0);series=await session('answer',series,'cech');assert.equal(series.status,'playing');
+series=await session('leave',series);assert.equal(series.status,'finished');assert.equal(series.won,false);
+await db.exec('reset role');assert.equal((await db.query('select status from public.game_rooms where code=$1',[completed])).rows[0].status,'finished');
+await db.exec('set role anon');await assert.rejects(db.query("select public.game_session('create','','','',null)"),/permission denied/);
+await db.exec('set role authenticated');await assert.rejects(db.query('select * from public.game_sessions'),/permission denied/);
+console.log('PASS: three-round club match, single match result, hidden selections, invalid-pair retry, stable room code, mutual switch/rematch consent, all four games, history preservation and stale/non-member rejection.');
 await db.close();

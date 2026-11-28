@@ -1,4 +1,5 @@
 "use client";
+import RoomGames from "./RoomGames";
 import GameIcon from "./GameIcon";
 import { useCallback, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
@@ -117,7 +118,7 @@ export default function GameLobby() {
   }
   if(room&&user) {
     const Duel=room.gameKind==='more_less'?MoreLessDuel:room.careerMatch?CareerDuel:AnagramDuel;
-    return (room.gameKind==='anagram'||room.gameKind==='career'||room.gameKind==='more_less')?<Duel key={room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>:<RankedDuel key={room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>;
+    return <div className="space-y-4">{(room.gameKind==='anagram'||room.gameKind==='career'||room.gameKind==='more_less')?<Duel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>:<RankedDuel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>}<RoomGames key={'session-'+room.code+'-'+room.matchId} initial={room} onNext={setRoom}/></div>;
   }
 
   return <div className="space-y-5">
