@@ -1,4 +1,5 @@
 "use client";
+import GameIcon from "./GameIcon";
 import { useCallback, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { supabase } from "@/lib/supabase";
@@ -157,7 +158,7 @@ export default function GameLobby() {
       {tab==='play' && <section className="card-glow p-6 space-y-5">
         <h2 className="text-xl font-bold">Hangi oyunu oynayalım?</h2>
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
-          {([['clubs','İki Kulüp, Bir İsim','Takımını gizle. İki kulüpte oynamış futbolcuyu ilk sen bul.'],['anagram','Karışık Harfler','Harfleri çöz. Futbolcunun adını rakibinden önce gönder.'],['career','Kariyer Rotası','Kulüpler sırayla açılır. Futbolcuyu rakibinden önce bul.'],['more_less','Hangisi Daha Fazla?','Aynı soruda seçimlerini kilitle. Sayılar birlikte açılsın.']] as const).map(([id,title,description])=><button key={id} aria-pressed={gameKind===id} onClick={()=>setGameKind(id)} className={`game-choice rounded-xl border p-3 sm:p-5 text-left space-y-2 ${gameKind===id?'border-neon-green bg-neon-green/5':'border-pitch-border bg-pitch-dark'}`}><span className={`block font-bold ${gameKind===id?'text-neon-green':'text-white'}`}>{title}</span><span className="block text-xs text-zinc-400">{description}</span></button>)}
+          {([['clubs','İki Kulüp, Bir İsim','Takımını gizle. İki kulüpte oynamış futbolcuyu ilk sen bul.'],['anagram','Karışık Harfler','Harfleri çöz. Futbolcunun adını rakibinden önce gönder.'],['career','Kariyer Rotası','Kulüpler sırayla açılır. Futbolcuyu rakibinden önce bul.'],['more_less','Hangisi Daha Fazla?','Aynı soruda seçimlerini kilitle. Sayılar birlikte açılsın.']] as const).map(([id,title,description])=><button key={id} aria-pressed={gameKind===id} onClick={()=>setGameKind(id)} className={`game-choice rounded-xl border p-3 sm:p-5 text-left space-y-2 ${gameKind===id?'border-neon-green bg-neon-green/5':'border-pitch-border bg-pitch-dark'}`}><span className="flex items-center gap-2 sm:gap-3"><GameIcon kind={id} selected={gameKind===id}/><span className={`min-w-0 font-bold ${gameKind===id?'text-neon-green':'text-white'}`}>{title}</span></span><span className="block text-xs text-zinc-400">{description}</span></button>)}
         </div>
         {gameKind==='anagram'&&<DifficultyPicker value={difficulty} onChange={setDifficulty}/>}
         <p className="text-zinc-400 text-sm">Bir oda aç, kodu arkadaşına gönder. Katılan oyuncu odanın oyununa ve zorluğuna otomatik girer.</p>
