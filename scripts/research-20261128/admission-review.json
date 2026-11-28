@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "current": {
+    "players": 542,
+    "anagrams": 263,
+    "careers": 33,
+    "moreLess": 155
+  },
+  "submitted": {
+    "players": 47,
+    "anagrams": 60,
+    "careers": 20,
+    "moreLess": 60
+  },
+  "issues": [],
+  "identityOverlaps": [],
+  "questionPairOverlaps": [],
+  "sourceAudit": "Pending individual evidence review; researcher accepted is not application approval."
+}

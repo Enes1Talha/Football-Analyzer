@@ -1,0 +1,1870 @@
+{
+ "meta": {
+  "file": "anagram_batch_next.json",
+  "createdAt": "2026-11-28",
+  "game": "Karışık Harfler",
+  "rules": "Türk oyuncularda ad-soyad; ortak adlar tek başına kullanılmadı. displayWord Türkçe/özgün gösterim, word ASCII (boşluklu, havuz biçimi), normalizedAnswer yalnız A-Z.",
+  "normalization": "ı→i, İ→I, ø→o, æ→ae, ß→ss; NFKD ile aksanlar ayrıldı; tire boşluğa çevrildi; A-Z ve boşluk dışı silindi. normalizedAnswer'da boşluk da silindi.",
+  "timeLimits": {
+   "easy": 5,
+   "medium": 10,
+   "hard": 20
+  },
+  "counts": {
+   "medium": 25,
+   "hard": 15,
+   "easy": 20,
+   "total": 60
+  },
+  "duplicateCheck": {
+   "poolWords": 264,
+   "duplicatesFound": []
+  }
+ },
+ "accepted": [
+  {
+   "id": "uzat-1128-ana-ariferdem",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Arif Erdem",
+   "displayWord": "ARİF ERDEM",
+   "word": "ARIF ERDEM",
+   "normalizedAnswer": "ARIFERDEM",
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "9 harf; Galatasaray'ın UEFA rekortmenlerinden, yeni nesil için orta tanınırlık.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 55: Arif Erdem (Galatasaray)",
+     "shortQuote": "55: Arif Erdem (Galatasaray)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-ergunpenbe",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ergün Penbe",
+   "displayWord": "ERGÜN PENBE",
+   "word": "ERGUN PENBE",
+   "normalizedAnswer": "ERGUNPENBE",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; 2000 UEFA Kupası kadrosundan tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 51: Ergün Penbe (Galatasaray)",
+     "shortQuote": "51: Ergün Penbe (Galatasaray)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-hasansas",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Hasan Şaş",
+   "displayWord": "HASAN ŞAŞ",
+   "word": "HASAN SAS",
+   "normalizedAnswer": "HASANSAS",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf; kısa ama Türkçe karakterler normalize ediliyor.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 47: Hasan Şaş (Galatasaray)",
+     "shortQuote": "47: Hasan Şaş (Galatasaray)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-omertoprak",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ömer Toprak",
+   "displayWord": "ÖMER TOPRAK",
+   "word": "OMER TOPRAK",
+   "normalizedAnswer": "OMERTOPRAK",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; milli takımdan tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 39: Ömer Toprak (Leverkusen, Dortmund)",
+     "shortQuote": "39: Ömer Toprak (Leverkusen, Dortmund)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-umitkaran",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ümit Karan",
+   "displayWord": "ÜMİT KARAN",
+   "word": "UMIT KARAN",
+   "normalizedAnswer": "UMITKARAN",
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "9 harf; 2000'lerin golcüsü.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UCL gol tablosu (grup/lig aşamasından finale). Satır: 6: Ümit Karan (Galatasaray)",
+     "shortQuote": "6: Ümit Karan (Galatasaray)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-metinoktay",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Metin Oktay",
+   "displayWord": "METİN OKTAY",
+   "word": "METIN OKTAY",
+   "normalizedAnswer": "METINOKTAY",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; efsane ama eski dönem.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UEFA kulüp turnuvaları gol tablosu (tüm turlar). Satır: 15: Metin Oktay (Galatasaray)",
+     "shortQuote": "15: Metin Oktay (Galatasaray)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-yunusakgun",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Yunus Akgün",
+   "displayWord": "YUNUS AKGÜN",
+   "word": "YUNUS AKGUN",
+   "normalizedAnswer": "YUNUSAKGUN",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; güncel Galatasaray oyuncusu.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Galatasaray kadro sayfası: Yunus Akgün, oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Yunus Akgün MP 5"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-erenelmali",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Eren Elmalı",
+   "displayWord": "EREN ELMALI",
+   "word": "EREN ELMALI",
+   "normalizedAnswer": "ERENELMALI",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; güncel milli oyuncu.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Galatasaray kadro sayfası: Eren Elmalı, oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Eren Elmalı MP 5"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-salihozcan",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Salih Özcan",
+   "displayWord": "SALİH ÖZCAN",
+   "word": "SALIH OZCAN",
+   "normalizedAnswer": "SALIHOZCAN",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf; güncel Beşiktaş oyuncusu.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Europa League 2026/27 Beşiktaş kadro sayfası: Salih Özcan, oynanan maç (MP) 11. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Salih Özcan MP 11"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-ozantufan",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ozan Tufan",
+   "displayWord": "OZAN TUFAN",
+   "word": "OZAN TUFAN",
+   "normalizedAnswer": "OZANTUFAN",
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "9 harf; uzun süredir milli takımda.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaconferenceleague/clubs/52731--trabzonspor/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Conference League 2026/27 Trabzonspor kadro sayfası: Ozan Tufan, oynanan maç (MP) 4. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Ozan Tufan MP 4"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-hamimandirali",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Hami Mandıralı",
+   "displayWord": "HAMİ MANDIRALI",
+   "word": "HAMI MANDIRALI",
+   "normalizedAnswer": "HAMIMANDIRALI",
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "13 harf; eski dönem Trabzonspor efsanesi.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UEFA kulüp turnuvaları gol tablosu (tüm turlar). Satır: 24: Hami Mandıralı (Trabzonspor, MKE Ankaragücü)",
+     "shortQuote": "24: Hami Mandıralı (Trabzonspor, MKE Ankaragücü)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-irfancankahveci",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "İrfan Can Kahveci",
+   "displayWord": "İRFAN CAN KAHVECİ",
+   "word": "IRFAN CAN KAHVECI",
+   "normalizedAnswer": "IRFANCANKAHVECI",
+   "letterCount": 15,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "15 harf, üç kelime.",
+   "ambiguityNote": "Nihat Kahveci ile soyadı ortak; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-25",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Türk oyuncular makalesi, UEFA kulüp turnuvaları gol tablosu (tüm turlar). Satır: 15: İrfan Can Kahveci (Başakşehir, Fenerbahçe)",
+     "shortQuote": "15: İrfan Can Kahveci (Başakşehir, Fenerbahçe)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-barisalperyilmaz",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Barış Alper Yılmaz",
+   "displayWord": "BARIŞ ALPER YILMAZ",
+   "word": "BARIS ALPER YILMAZ",
+   "normalizedAnswer": "BARISALPERYILMAZ",
+   "letterCount": 16,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "16 harf, üç kelime.",
+   "ambiguityNote": "YILMAZ birçok oyuncuda ortak (Burak, Rıdvan, Kartal Yılmaz); üç kelimelik tam ad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Galatasaray kadro sayfası: Barış Alper Yılmaz, oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Barış Alper Yılmaz MP 5"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-abdulkerimbardakci",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Abdülkerim Bardakcı",
+   "displayWord": "ABDÜLKERİM BARDAKCI",
+   "word": "ABDULKERIM BARDAKCI",
+   "normalizedAnswer": "ABDULKERIMBARDAKCI",
+   "letterCount": 18,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "18 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Galatasaray kadro sayfası: Abdülkerim Bardakcı, oynanan maç (MP) 3. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Abdülkerim Bardakcı MP 3"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-semihkilicsoy",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Semih Kılıçsoy",
+   "displayWord": "SEMİH KILIÇSOY",
+   "word": "SEMIH KILICSOY",
+   "normalizedAnswer": "SEMIHKILICSOY",
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "13 harf.",
+   "ambiguityNote": "SEMİH tek başına Semih Şentürk ile çakışır; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Europa League 2026/27 Beşiktaş kadro sayfası: Semih Kılıçsoy, oynanan maç (MP) 4. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Semih Kılıçsoy MP 4"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-ridvanyilmaz",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Rıdvan Yılmaz",
+   "displayWord": "RIDVAN YILMAZ",
+   "word": "RIDVAN YILMAZ",
+   "normalizedAnswer": "RIDVANYILMAZ",
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "12 harf.",
+   "ambiguityNote": "YILMAZ ortak soyad; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Europa League 2026/27 Beşiktaş kadro sayfası: Rıdvan Yılmaz, oynanan maç (MP) 7. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Rıdvan Yılmaz MP 7"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-cenkozkacar",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Cenk Özkacar",
+   "displayWord": "CENK ÖZKACAR",
+   "word": "CENK OZKACAR",
+   "normalizedAnswer": "CENKOZKACAR",
+   "letterCount": 11,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "11 harf; daha az tanınır.",
+   "ambiguityNote": "CENK tek başına Cenk Tosun ile çakışır.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaconferenceleague/clubs/52731--trabzonspor/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Conference League 2026/27 Trabzonspor kadro sayfası: Cenk Özkacar, oynanan maç (MP) 4. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Cenk Özkacar MP 4"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-julianalvarez",
+   "playerId": "uzat-1128-julian-alvarez",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Julián Alvarez",
+   "displayWord": "JULIÁN ALVAREZ",
+   "word": "JULIAN ALVAREZ",
+   "normalizedAnswer": "JULIANALVAREZ",
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "13 harf.",
+   "ambiguityNote": "ALVAREZ yaygın soyad; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL gol tablosu (grup/lig aşamasından finale). Satır: 25: Julián Alvarez (Manchester City, Atlético de Madrid)",
+     "shortQuote": "25: Julián Alvarez (Manchester City, Atlético de Madrid)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-vertonghen",
+   "playerId": "uzat-1128-jan-vertonghen",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Jan Vertonghen",
+   "displayWord": "VERTONGHEN",
+   "word": "VERTONGHEN",
+   "normalizedAnswer": "VERTONGHEN",
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "10 harf, sessiz harf yoğun.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6fef0308a-a94c20776e4a-1000--thibaut-courtois-kevin-de-bruyne-romelu-lukaku-dries-mertens/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Belçikalı oyuncular makalesi, UEFA kulüp turnuvaları maç tablosu (tüm turlar). Satır: 132: Jan Vertonghen (Ajax, Tottenham, Benfica, Anderlecht)",
+     "shortQuote": "132: Jan Vertonghen (Ajax, Tottenham, Benfica, Anderlecht)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-alderweireld",
+   "playerId": "uzat-1128-toby-alderweireld",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Toby Alderweireld",
+   "displayWord": "ALDERWEIRELD",
+   "word": "ALDERWEIRELD",
+   "normalizedAnswer": "ALDERWEIRELD",
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "12 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6fef0308a-a94c20776e4a-1000--thibaut-courtois-kevin-de-bruyne-romelu-lukaku-dries-mertens/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Belçikalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 50: Toby Alderweireld (Ajax, Atlético de Madrid, Tottenham, Antwerp)",
+     "shortQuote": "50: Toby Alderweireld (Ajax, Atlético de Madrid, Tottenham, Antwerp)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-dejanstankovic",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Dejan Stanković",
+   "displayWord": "DEJAN STANKOVIĆ",
+   "word": "DEJAN STANKOVIC",
+   "normalizedAnswer": "DEJANSTANKOVIC",
+   "letterCount": 14,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "14 harf.",
+   "ambiguityNote": "Oğlu Aleksandar Stanković de Inter'de oynuyor; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a8f95859c6-27af3a73a1bb-1000--nemanja-matic-dusan-tadic-dusan-vlahovic-andrija-zivkovi/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Sırp oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 87: Dejan Stanković (Lazio, Inter)",
+     "shortQuote": "87: Dejan Stanković (Lazio, Inter)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-peterschmeichel",
+   "playerId": "wd-Q182314",
+   "playerIdSource": "pool",
+   "playerName": "Peter Schmeichel",
+   "displayWord": "PETER SCHMEICHEL",
+   "word": "PETER SCHMEICHEL",
+   "normalizedAnswer": "PETERSCHMEICHEL",
+   "letterCount": 15,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "15 harf.",
+   "ambiguityNote": "Oğlu Kasper Schmeichel de kaleci; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6ff226b59-8028733cb02a-1000--christian-eriksen-rasmus-hojlund-andreas-christensen-andreas/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Danimarkalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 38: Peter Schmeichel (Brøndby, Man United, Sporting CP)",
+     "shortQuote": "38: Peter Schmeichel (Brøndby, Man United, Sporting CP)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-szczesny",
+   "playerId": "wd-Q188997",
+   "playerIdSource": "pool",
+   "playerName": "Wojciech Szczęsny",
+   "displayWord": "SZCZĘSNY",
+   "word": "SZCZESNY",
+   "normalizedAnswer": "SZCZESNY",
+   "letterCount": 8,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "8 harf ama yazımı alışılmadık (SZCZ).",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0220-0e9019c8d76e-1bfa5aace2e6-1000--robert-lewandowski-wojciech-szczesny-piotr-zielinski-toma/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Polonyalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 80: Wojciech Szczęsny (Arsenal, Roma, Juventus, Barcelona)",
+     "shortQuote": "80: Wojciech Szczęsny (Arsenal, Roma, Juventus, Barcelona)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-arnautovic",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Marko Arnautović",
+   "displayWord": "ARNAUTOVIĆ",
+   "word": "ARNAUTOVIC",
+   "normalizedAnswer": "ARNAUTOVIC",
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "10 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d9b4c9e58a-b65320461e73-1000--david-alaba-marcel-sabitzer-konrad-laimer-marko-arnautovic/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Avusturyalı oyuncular makalesi, UCL gol tablosu (grup/lig aşamasından finale). Satır: 5: Marko Arnautović (Werder Bremen, Inter)",
+     "shortQuote": "5: Marko Arnautović (Werder Bremen, Inter)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-alexanderarnold",
+   "playerId": "uzat-1128-trent-alexander-arnold",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Trent Alexander-Arnold",
+   "displayWord": "ALEXANDER-ARNOLD",
+   "word": "ALEXANDER ARNOLD",
+   "normalizedAnswer": "ALEXANDERARNOLD",
+   "letterCount": 15,
+   "difficulty": "hard",
+   "timeLimitSeconds": 20,
+   "difficultyReason": "15 harf, birleşik soyad.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.liverpoolfc.com/trent-alexander-arnold",
+     "publisher": "Liverpool FC",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "clubs.Liverpool"
+     ],
+     "evidenceNote": "Liverpool resmi sitesi, eski oyuncu sayfası: 2016-2025, 354 maç, 23 gol.",
+     "shortQuote": "His Liverpool career therefore ended on 354 games"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-mascherano",
+   "playerId": "uzat-1128-javier-mascherano",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Javier Mascherano",
+   "displayWord": "MASCHERANO",
+   "word": "MASCHERANO",
+   "normalizedAnswer": "MASCHERANO",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf ama çok tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 96: Javier Mascherano (Liverpool, Barcelona)",
+     "shortQuote": "96: Javier Mascherano (Liverpool, Barcelona)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-cambiasso",
+   "playerId": "uzat-1128-esteban-cambiasso",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Esteban Cambiasso",
+   "displayWord": "CAMBIASSO",
+   "word": "CAMBIASSO",
+   "normalizedAnswer": "CAMBIASSO",
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "9 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 79: Esteban Cambiasso (Real Madrid, Inter, Olympiacos)",
+     "shortQuote": "79: Esteban Cambiasso (Real Madrid, Inter, Olympiacos)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-otamendi",
+   "playerId": "wd-Q182063",
+   "playerIdSource": "pool",
+   "playerName": "Nicolás Otamendi",
+   "displayWord": "OTAMENDİ",
+   "word": "OTAMENDI",
+   "normalizedAnswer": "OTAMENDI",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 102: Nicolás Otamendi (Porto, Manchester City, Benfica)",
+     "shortQuote": "102: Nicolás Otamendi (Porto, Manchester City, Benfica)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-dimaria",
+   "playerId": "wd-Q251683",
+   "playerIdSource": "pool",
+   "playerName": "Ángel Di María",
+   "displayWord": "DI MARÍA",
+   "word": "DI MARIA",
+   "normalizedAnswer": "DIMARIA",
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "7 harf, iki parçalı soyad.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 116: Ángel Di María (Benfica, Real Madrid, Paris, Juventus)",
+     "shortQuote": "116: Ángel Di María (Benfica, Real Madrid, Paris, Juventus)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-debruyne",
+   "playerId": "uzat-1128-kevin-de-bruyne",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Kevin De Bruyne",
+   "displayWord": "DE BRUYNE",
+   "word": "DE BRUYNE",
+   "normalizedAnswer": "DEBRUYNE",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf, iki parçalı soyad.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6fef0308a-a94c20776e4a-1000--thibaut-courtois-kevin-de-bruyne-romelu-lukaku-dries-mertens/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Belçikalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 82: Kevin De Bruyne (Genk, Chelsea, Manchester City, Napoli)",
+     "shortQuote": "82: Kevin De Bruyne (Genk, Chelsea, Manchester City, Napoli)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-edenhazard",
+   "playerId": "uzat-1128-eden-hazard",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Eden Hazard",
+   "displayWord": "EDEN HAZARD",
+   "word": "EDEN HAZARD",
+   "normalizedAnswer": "EDENHAZARD",
+   "letterCount": 10,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "10 harf.",
+   "ambiguityNote": "HAZARD üç kardeşte ortak (Eden, Thorgan, Kylian); ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6fef0308a-a94c20776e4a-1000--thibaut-courtois-kevin-de-bruyne-romelu-lukaku-dries-mertens/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Belçikalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 61: Eden Hazard (Lille, Chelsea, Real Madrid)",
+     "shortQuote": "61: Eden Hazard (Lille, Chelsea, Real Madrid)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-perisic",
+   "playerId": "wd-Q161054",
+   "playerIdSource": "pool",
+   "playerName": "Ivan Perišić",
+   "displayWord": "PERİŠİĆ",
+   "word": "PERISIC",
+   "normalizedAnswer": "PERISIC",
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "7 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d811774e433-bc41b14f342d-1000--luka-modric-ivan-perisic-ivan-rakitic-mislav-orsic-who-are-c/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Hırvat oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 60: Ivan Perišić (Dortmund, Inter, Bayern München, Tottenham, PSV Eindhoven)",
+     "shortQuote": "60: Ivan Perišić (Dortmund, Inter, Bayern München, Tottenham, PSV Eindhoven)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-brozovic",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Marcelo Brozović",
+   "displayWord": "BROZOVIĆ",
+   "word": "BROZOVIC",
+   "normalizedAnswer": "BROZOVIC",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d811774e433-bc41b14f342d-1000--luka-modric-ivan-perisic-ivan-rakitic-mislav-orsic-who-are-c/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Hırvat oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 40: Marcelo Brozović (GNK Dinamo, Inter)",
+     "shortQuote": "40: Marcelo Brozović (GNK Dinamo, Inter)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-kolarov",
+   "playerId": "wd-Q211451",
+   "playerIdSource": "pool",
+   "playerName": "Aleksandar Kolarov",
+   "displayWord": "KOLAROV",
+   "word": "KOLAROV",
+   "normalizedAnswer": "KOLAROV",
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "7 harf, orta tanınırlık.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a8f95859c6-27af3a73a1bb-1000--nemanja-matic-dusan-tadic-dusan-vlahovic-andrija-zivkovi/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Sırp oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 57: Aleksandar Kolarov (Lazio, Manchester City, Roma, Inter)",
+     "shortQuote": "57: Aleksandar Kolarov (Lazio, Manchester City, Roma, Inter)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-bendtner",
+   "playerId": "uzat-1128-nicklas-bendtner",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Nicklas Bendtner",
+   "displayWord": "BENDTNER",
+   "word": "BENDTNER",
+   "normalizedAnswer": "BENDTNER",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6ff226b59-8028733cb02a-1000--christian-eriksen-rasmus-hojlund-andreas-christensen-andreas/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Danimarkalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 33: Nicklas Bendtner (Arsenal, Juventus, Wolfsburg)",
+     "shortQuote": "33: Nicklas Bendtner (Arsenal, Juventus, Wolfsburg)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-tomasson",
+   "playerId": "wd-Q203657",
+   "playerIdSource": "pool",
+   "playerName": "Jon Dahl Tomasson",
+   "displayWord": "TOMASSON",
+   "word": "TOMASSON",
+   "normalizedAnswer": "TOMASSON",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6ff226b59-8028733cb02a-1000--christian-eriksen-rasmus-hojlund-andreas-christensen-andreas/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Danimarkalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 42: Jon Dahl Tomasson (Newcastle, Feyenoord, AC Milan)",
+     "shortQuote": "42: Jon Dahl Tomasson (Newcastle, Feyenoord, AC Milan)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-solskjr",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ole Gunnar Solskjær",
+   "displayWord": "SOLSKJÆR",
+   "word": "SOLSKJR",
+   "normalizedAnswer": "SOLSKJR",
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "9 harf (Æ→AE).",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d61c8095ff-483520f0ae73-1000--erling-haaland-ole-gunnar-solskj%C3%A6r-john-arne-riise-/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Norveçli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 77: Ole Gunnar Solskjær (Manchester United)",
+     "shortQuote": "77: Ole Gunnar Solskjær (Manchester United)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-keylornavas",
+   "playerId": "uzat-1128-keylor-navas",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Keylor Navas",
+   "displayWord": "KEYLOR NAVAS",
+   "word": "KEYLOR NAVAS",
+   "normalizedAnswer": "KEYLORNAVAS",
+   "letterCount": 11,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "11 harf.",
+   "ambiguityNote": "NAVAS tek başına Jesús Navas ile çakışır; ad-soyad kullanıldı.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0e99c98c8b37-3d63b084a710-1000--christian-pulisic-jonathan-david-keylor-navas-javier-hernand/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-30",
+     "statsCutoff": "22:00 CET 30/05/2026 (sayfa altı: 30/06/2026)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Orta ve Kuzey Amerikalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 63: Keylor Navas (CRC – Real Madrid, Paris)",
+     "shortQuote": "63: Keylor Navas (CRC – Real Madrid, Paris)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-trossard",
+   "playerId": "uzat-1128-leandro-trossard",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Leandro Trossard",
+   "displayWord": "TROSSARD",
+   "word": "TROSSARD",
+   "normalizedAnswer": "TROSSARD",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Europa League 2026/27 Beşiktaş kadro sayfası: Leandro Trossard, oynanan maç (MP) 6. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Leandro Trossard MP 6"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-vlahovic",
+   "playerId": "uzat-1128-dusan-vlahovic",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Dušan Vlahović",
+   "displayWord": "VLAHOVIĆ",
+   "word": "VLAHOVIC",
+   "normalizedAnswer": "VLAHOVIC",
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSeconds": 10,
+   "difficultyReason": "8 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Europa League 2026/27 Beşiktaş kadro sayfası: Dušan Vlahović, oynanan maç (MP) 6. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Dušan Vlahović MP 6"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-dybala",
+   "playerId": "uzat-1128-paulo-dybala",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Paulo Dybala",
+   "displayWord": "DYBALA",
+   "word": "DYBALA",
+   "normalizedAnswer": "DYBALA",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf, çok tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UEFA kulüp turnuvaları gol tablosu (tüm turlar). Satır: 29: Paulo Dybala (Juventus, Roma)",
+     "shortQuote": "29: Paulo Dybala (Juventus, Roma)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-witsel",
+   "playerId": "wd-Q151838",
+   "playerIdSource": "pool",
+   "playerName": "Axel Witsel",
+   "displayWord": "WITSEL",
+   "word": "WITSEL",
+   "normalizedAnswer": "WITSEL",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6fef0308a-a94c20776e4a-1000--thibaut-courtois-kevin-de-bruyne-romelu-lukaku-dries-mertens/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Belçikalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 85: Axel Witsel (Standard Liège, Benfica, Zenit, Dortmund, Atlético de Madrid)",
+     "shortQuote": "85: Axel Witsel (Standard Liège, Benfica, Zenit, Dortmund, Atlético de Madrid)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-modric",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Luka Modrić",
+   "displayWord": "MODRIĆ",
+   "word": "MODRIC",
+   "normalizedAnswer": "MODRIC",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf, çok tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d811774e433-bc41b14f342d-1000--luka-modric-ivan-perisic-ivan-rakitic-mislav-orsic-who-are-c/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Hırvat oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 142: Luka Modrić (Tottenham, Real Madrid)",
+     "shortQuote": "142: Luka Modrić (Tottenham, Real Madrid)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-rakitic",
+   "playerId": "uzat-1128-ivan-rakitic",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Ivan Rakitić",
+   "displayWord": "RAKITIĆ",
+   "word": "RAKITIC",
+   "normalizedAnswer": "RAKITIC",
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "7 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d811774e433-bc41b14f342d-1000--luka-modric-ivan-perisic-ivan-rakitic-mislav-orsic-who-are-c/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Hırvat oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 97: Ivan Rakitić (Schalke, Barcelona, Sevilla)",
+     "shortQuote": "97: Ivan Rakitić (Schalke, Barcelona, Sevilla)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-lovren",
+   "playerId": "uzat-1128-dejan-lovren",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Dejan Lovren",
+   "displayWord": "LOVREN",
+   "word": "LOVREN",
+   "normalizedAnswer": "LOVREN",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d811774e433-bc41b14f342d-1000--luka-modric-ivan-perisic-ivan-rakitic-mislav-orsic-who-are-c/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-02",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Hırvat oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 43: Dejan Lovren (Lyon, Liverpool, Zenit)",
+     "shortQuote": "43: Dejan Lovren (Lyon, Liverpool, Zenit)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-matic",
+   "playerId": "wd-Q297603",
+   "playerIdSource": "pool",
+   "playerName": "Nemanja Matić",
+   "displayWord": "MATIĆ",
+   "word": "MATIC",
+   "normalizedAnswer": "MATIC",
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "5 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a8f95859c6-27af3a73a1bb-1000--nemanja-matic-dusan-tadic-dusan-vlahovic-andrija-zivkovi/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Sırp oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 56: Nemanja Matić (Benfica, Chelsea, Manchester United)",
+     "shortQuote": "56: Nemanja Matić (Benfica, Chelsea, Manchester United)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-vidic",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Nemanja Vidić",
+   "displayWord": "VIDIĆ",
+   "word": "VIDIC",
+   "normalizedAnswer": "VIDIC",
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "5 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a8f95859c6-27af3a73a1bb-1000--nemanja-matic-dusan-tadic-dusan-vlahovic-andrija-zivkovi/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Sırp oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 52: Nemanja Vidić (Manchester United)",
+     "shortQuote": "52: Nemanja Vidić (Manchester United)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-eriksen",
+   "playerId": "wd-Q294951",
+   "playerIdSource": "pool",
+   "playerName": "Christian Eriksen",
+   "displayWord": "ERIKSEN",
+   "word": "ERIKSEN",
+   "normalizedAnswer": "ERIKSEN",
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "7 harf, çok tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a6ff226b59-8028733cb02a-1000--christian-eriksen-rasmus-hojlund-andreas-christensen-andreas/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Danimarkalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 53: Christian Eriksen (Ajax, Tottenham, Inter, Manchester United)",
+     "shortQuote": "53: Christian Eriksen (Ajax, Tottenham, Inter, Manchester United)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-haaland",
+   "playerId": "uzat-1128-erling-haaland",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Erling Haaland",
+   "displayWord": "HAALAND",
+   "word": "HAALAND",
+   "normalizedAnswer": "HAALAND",
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "7 harf, çok tanınır.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d61c8095ff-483520f0ae73-1000--erling-haaland-ole-gunnar-solskj%C3%A6r-john-arne-riise-/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Norveçli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 58: Erling Haaland (Salzburg, Dortmund, Manchester City)",
+     "shortQuote": "58: Erling Haaland (Salzburg, Dortmund, Manchester City)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-riise",
+   "playerId": "uzat-1128-john-arne-riise",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "John Arne Riise",
+   "displayWord": "RIISE",
+   "word": "RIISE",
+   "normalizedAnswer": "RIISE",
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "5 harf.",
+   "ambiguityNote": "Kardeşi Bjørn Helge Riise de futbolcu; cevap John Arne Riise için.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d61c8095ff-483520f0ae73-1000--erling-haaland-ole-gunnar-solskj%C3%A6r-john-arne-riise-/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-10",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Norveçli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 74: John Arne Riise (Monaco, Liverpool, Roma, APOEL)",
+     "shortQuote": "74: John Arne Riise (Monaco, Liverpool, Roma, APOEL)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-bale",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Gareth Bale",
+   "displayWord": "BALE",
+   "word": "BALE",
+   "normalizedAnswer": "BALE",
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "4 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0252-0d044f6077ee-47b26eb0f30c-1000--gareth-bale-ryan-giggs-aaron-ramsey-ben-davies-who-are-wale/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Galli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 66: Gareth Bale (Tottenham Hotspur, Real Madrid)",
+     "shortQuote": "66: Gareth Bale (Tottenham Hotspur, Real Madrid)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-giggs",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Ryan Giggs",
+   "displayWord": "GIGGS",
+   "word": "GIGGS",
+   "normalizedAnswer": "GIGGS",
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "5 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0252-0d044f6077ee-47b26eb0f30c-1000--gareth-bale-ryan-giggs-aaron-ramsey-ben-davies-who-are-wale/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Galli oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 145: Ryan Giggs (Manchester United)",
+     "shortQuote": "145: Ryan Giggs (Manchester United)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-kanu",
+   "playerId": "uzat-1128-nwankwo-kanu",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Nwankwo Kanu",
+   "displayWord": "KANU",
+   "word": "KANU",
+   "normalizedAnswer": "KANU",
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "4 harf.",
+   "ambiguityNote": "KANU başka oyuncuların da kullandığı bir ad; cevap Nwankwo Kanu için.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0227-0e9256d3f31f-2c54224782ca-1000--mohamed-salah-sadio-mane-didier-drogba-pierre-emerick-auba/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-09",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Afrikalı oyuncular makalesi, ülke ülke UEFA kulüp turnuvaları satırı. Satır: 81: Nwankwo Kanu (NGA – Ajax, Inter, Arsenal, Portsmouth)",
+     "shortQuote": "81: Nwankwo Kanu (NGA – Ajax, Inter, Arsenal, Portsmouth)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-essien",
+   "playerId": "wd-Q969520",
+   "playerIdSource": "pool",
+   "playerName": "Michael Essien",
+   "displayWord": "ESSIEN",
+   "word": "ESSIEN",
+   "normalizedAnswer": "ESSIEN",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0227-0e9256d3f31f-2c54224782ca-1000--mohamed-salah-sadio-mane-didier-drogba-pierre-emerick-auba/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-07-09",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Afrikalı oyuncular makalesi, ülke ülke UEFA kulüp turnuvaları satırı. Satır: 76: Michael Essien (GHA – Lyon, Chelsea, Real Madrid, Milan)",
+     "shortQuote": "76: Michael Essien (GHA – Lyon, Chelsea, Real Madrid, Milan)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-konate",
+   "playerId": "uzat-1128-ibrahima-konate",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Ibrahima Konaté",
+   "displayWord": "KONATÉ",
+   "word": "KONATE",
+   "normalizedAnswer": "KONATE",
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "6 harf.",
+   "ambiguityNote": "KONATE soyadını taşıyan başka futbolcular var; cevap Ibrahima Konaté için.",
+   "evidence": [
+    {
+     "url": "https://www.liverpoolfc.com/info/ibrahima-konate",
+     "publisher": "Liverpool FC",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "clubs.Liverpool"
+     ],
+     "evidenceNote": "Liverpool resmi sitesi, eski oyuncu sayfası: 2021-2026, 183 maç, 7 gol.",
+     "shortQuote": "183 appearances"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-fabinho",
+   "playerId": "uzat-1128-fabinho",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Fabinho",
+   "displayWord": "FABINHO",
+   "word": "FABINHO",
+   "normalizedAnswer": "FABINHO",
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "7 harf.",
+   "ambiguityNote": "Birden çok Fabinho var; cevap Liverpool/Trabzonspor orta sahası için.",
+   "evidence": [
+    {
+     "url": "https://www.liverpoolfc.com/fabinho",
+     "publisher": "Liverpool FC",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "clubs.Liverpool"
+     ],
+     "evidenceNote": "Liverpool resmi sitesi, eski oyuncu sayfası: 2018-2023, 219 maç, 11 gol.",
+     "shortQuote": "219 appearances in all competitions"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-ederson",
+   "playerId": "uzat-1128-ederson",
+   "playerIdSource": "two_clubs_batch_next",
+   "playerName": "Ederson",
+   "displayWord": "EDERSON",
+   "word": "EDERSON",
+   "normalizedAnswer": "EDERSON",
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "7 harf.",
+   "ambiguityNote": "Orta saha Ederson (Atalanta) ile ad ortak; cevap kaleci Ederson için.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16dec5d3607f-e40e8954f229-1000--neymar-roberto-carlos-thiago-silva-who-are-brazil-s-top-ue/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-19",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Brezilyalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 86: Ederson (Benfica, Manchester City)",
+     "shortQuote": "86: Ederson (Benfica, Manchester City)"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-saka",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Bukayo Saka",
+   "displayWord": "SAKA",
+   "word": "SAKA",
+   "normalizedAnswer": "SAKA",
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "4 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Arsenal kadro sayfası: Bukayo Saka, oynanan maç (MP) 3. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Bukayo Saka MP 3"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-pedri",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Pedri",
+   "displayWord": "PEDRI",
+   "word": "PEDRI",
+   "normalizedAnswer": "PEDRI",
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "5 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Barcelona kadro sayfası: Pedri, oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Pedri MP 5"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  },
+  {
+   "id": "uzat-1128-ana-gavi",
+   "playerId": null,
+   "playerIdSource": null,
+   "playerName": "Gavi",
+   "displayWord": "GAVI",
+   "word": "GAVI",
+   "normalizedAnswer": "GAVI",
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSeconds": 5,
+   "difficultyReason": "4 harf.",
+   "ambiguityNote": null,
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Barcelona kadro sayfası: Gavi, oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Gavi MP 5"
+    }
+   ],
+   "sourceType": "official",
+   "checkedAt": "2026-11-28"
+  }
+ ],
+ "needsReview": []
+}

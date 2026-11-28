@@ -1313,5 +1313,305 @@
     "word": "ILKAY GUNDOGAN",
     "playerName": "İlkay Gündoğan",
     "difficulty": "hard"
+  },
+  {
+    "word": "ARIF ERDEM",
+    "playerName": "Arif Erdem",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ERGUN PENBE",
+    "playerName": "Ergün Penbe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "HASAN SAS",
+    "playerName": "Hasan Şaş",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OMER TOPRAK",
+    "playerName": "Ömer Toprak",
+    "difficulty": "medium"
+  },
+  {
+    "word": "UMIT KARAN",
+    "playerName": "Ümit Karan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "METIN OKTAY",
+    "playerName": "Metin Oktay",
+    "difficulty": "medium"
+  },
+  {
+    "word": "YUNUS AKGUN",
+    "playerName": "Yunus Akgün",
+    "difficulty": "medium"
+  },
+  {
+    "word": "EREN ELMALI",
+    "playerName": "Eren Elmalı",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SALIH OZCAN",
+    "playerName": "Salih Özcan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OZAN TUFAN",
+    "playerName": "Ozan Tufan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "HAMI MANDIRALI",
+    "playerName": "Hami Mandıralı",
+    "difficulty": "hard"
+  },
+  {
+    "word": "IRFAN CAN KAHVECI",
+    "playerName": "İrfan Can Kahveci",
+    "difficulty": "hard"
+  },
+  {
+    "word": "BARIS ALPER YILMAZ",
+    "playerName": "Barış Alper Yılmaz",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ABDULKERIM BARDAKCI",
+    "playerName": "Abdülkerim Bardakcı",
+    "difficulty": "hard"
+  },
+  {
+    "word": "SEMIH KILICSOY",
+    "playerName": "Semih Kılıçsoy",
+    "difficulty": "hard"
+  },
+  {
+    "word": "RIDVAN YILMAZ",
+    "playerName": "Rıdvan Yılmaz",
+    "difficulty": "hard"
+  },
+  {
+    "word": "CENK OZKACAR",
+    "playerName": "Cenk Özkacar",
+    "difficulty": "hard"
+  },
+  {
+    "word": "JULIAN ALVAREZ",
+    "playerName": "Julián Alvarez",
+    "difficulty": "hard"
+  },
+  {
+    "word": "VERTONGHEN",
+    "playerName": "Jan Vertonghen",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ALDERWEIRELD",
+    "playerName": "Toby Alderweireld",
+    "difficulty": "hard"
+  },
+  {
+    "word": "DEJAN STANKOVIC",
+    "playerName": "Dejan Stanković",
+    "difficulty": "hard"
+  },
+  {
+    "word": "PETER SCHMEICHEL",
+    "playerName": "Peter Schmeichel",
+    "difficulty": "hard"
+  },
+  {
+    "word": "SZCZESNY",
+    "playerName": "Wojciech Szczęsny",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ARNAUTOVIC",
+    "playerName": "Marko Arnautović",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ALEXANDER ARNOLD",
+    "playerName": "Trent Alexander-Arnold",
+    "difficulty": "hard"
+  },
+  {
+    "word": "MASCHERANO",
+    "playerName": "Javier Mascherano",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CAMBIASSO",
+    "playerName": "Esteban Cambiasso",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OTAMENDI",
+    "playerName": "Nicolás Otamendi",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DI MARIA",
+    "playerName": "Ángel Di María",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DE BRUYNE",
+    "playerName": "Kevin De Bruyne",
+    "difficulty": "medium"
+  },
+  {
+    "word": "EDEN HAZARD",
+    "playerName": "Eden Hazard",
+    "difficulty": "medium"
+  },
+  {
+    "word": "PERISIC",
+    "playerName": "Ivan Perišić",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BROZOVIC",
+    "playerName": "Marcelo Brozović",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KOLAROV",
+    "playerName": "Aleksandar Kolarov",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BENDTNER",
+    "playerName": "Nicklas Bendtner",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TOMASSON",
+    "playerName": "Jon Dahl Tomasson",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SOLSKJR",
+    "playerName": "Ole Gunnar Solskjær",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KEYLOR NAVAS",
+    "playerName": "Keylor Navas",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TROSSARD",
+    "playerName": "Leandro Trossard",
+    "difficulty": "medium"
+  },
+  {
+    "word": "VLAHOVIC",
+    "playerName": "Dušan Vlahović",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DYBALA",
+    "playerName": "Paulo Dybala",
+    "difficulty": "easy"
+  },
+  {
+    "word": "WITSEL",
+    "playerName": "Axel Witsel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MODRIC",
+    "playerName": "Luka Modrić",
+    "difficulty": "easy"
+  },
+  {
+    "word": "RAKITIC",
+    "playerName": "Ivan Rakitić",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LOVREN",
+    "playerName": "Dejan Lovren",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MATIC",
+    "playerName": "Nemanja Matić",
+    "difficulty": "easy"
+  },
+  {
+    "word": "VIDIC",
+    "playerName": "Nemanja Vidić",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ERIKSEN",
+    "playerName": "Christian Eriksen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "HAALAND",
+    "playerName": "Erling Haaland",
+    "difficulty": "easy"
+  },
+  {
+    "word": "RIISE",
+    "playerName": "John Arne Riise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BALE",
+    "playerName": "Gareth Bale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "GIGGS",
+    "playerName": "Ryan Giggs",
+    "difficulty": "easy"
+  },
+  {
+    "word": "KANU",
+    "playerName": "Nwankwo Kanu",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ESSIEN",
+    "playerName": "Michael Essien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "KONATE",
+    "playerName": "Ibrahima Konaté",
+    "difficulty": "easy"
+  },
+  {
+    "word": "FABINHO",
+    "playerName": "Fabinho",
+    "difficulty": "easy"
+  },
+  {
+    "word": "EDERSON",
+    "playerName": "Ederson",
+    "difficulty": "easy"
+  },
+  {
+    "word": "SAKA",
+    "playerName": "Bukayo Saka",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PEDRI",
+    "playerName": "Pedri",
+    "difficulty": "easy"
+  },
+  {
+    "word": "GAVI",
+    "playerName": "Gavi",
+    "difficulty": "easy"
   }
 ]

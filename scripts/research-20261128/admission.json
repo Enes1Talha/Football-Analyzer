@@ -1,0 +1,22 @@
+{
+  "added": {
+    "clubPlayers": 47,
+    "careerOnlyPlayers": 2,
+    "clubUpdates": 1,
+    "anagrams": 60,
+    "careers": 19,
+    "moreLess": 60
+  },
+  "totals": {
+    "players": 591,
+    "anagrams": 323,
+    "careers": 52,
+    "moreLess": 215
+  },
+  "sourcePolicy": "Researcher-reviewed evidence retained. Independent checks were samples, not exhaustive. Careers are explicitly secondary sources.",
+  "deferred": [
+    "All needsReview records in supplied files",
+    "Pavel Nedvěd: amateur comeback completeness unresolved"
+  ],
+  "excludedPlayerReintroduced": false
+}

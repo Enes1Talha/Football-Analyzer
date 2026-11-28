@@ -1,0 +1,2217 @@
+{
+ "meta": {
+  "file": "career_routes_batch_next.json",
+  "createdAt": "2026-11-28",
+  "game": "Kariyer Rotası",
+  "sourcePolicy": "Havuzdaki 34 rotayla aynı standart: Wikipedia infobox 'Senior career' (sourceType secondary). Resmi kaynaklı rota yok; officialStageSupport alanı yalnız UEFA tablolarının desteklediği durakları gösterir. Tüm kabul edilen oyuncular emekli; aktif oyuncu alınmadı.",
+  "rules": "Kronolojik sıra (başlangıç yılına göre; kiralıklar ana sözleşmenin içinde kaynak sırasıyla). Kulübe dönüşler ayrı durak. Kaynakta 0 maç görünen ve resmi maç kanıtı olmayan kulüpler eklenmedi (reviewNotes).",
+  "counts": {
+   "accepted": 20,
+   "needsReview": 2,
+   "stages": 160
+  }
+ },
+ "accepted": [
+  {
+   "id": "uzat-1128-route-hernan-crespo",
+   "playerName": "Hernán Crespo",
+   "existingPlayerId": "wd-Q160206",
+   "stages": [
+    {
+     "club": "River Plate",
+     "startYear": 1993,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Parma",
+     "startYear": 1996,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Lazio",
+     "startYear": 2000,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2002,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2003,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2004,
+     "endYear": 2005,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2006,
+     "endYear": 2008,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2008,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Genoa",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Parma",
+     "startYear": 2010,
+     "endYear": 2012,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+   "sourceType": "secondary",
+   "officialStageSupport": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "stages.Parma",
+      "stages.Lazio",
+      "stages.Inter",
+      "stages.Chelsea",
+      "stages.AC Milan"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UCL gol tablosu (grup/lig aşamasından finale). Satır: 25: Hernán Crespo (Parma, Lazio, Inter, Chelsea, AC Milan)",
+     "shortQuote": "25: Hernán Crespo (Parma, Lazio, Inter, Chelsea, AC Milan)"
+    }
+   ],
+   "isComplete": true,
+   "completenessBasis": "Makale futbolculuk kariyerinin Kasım 2012'de bittiğini yazıyor.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-javier-saviola",
+   "playerName": "Javier Saviola",
+   "existingPlayerId": "wd-Q186071",
+   "stages": [
+    {
+     "club": "River Plate",
+     "startYear": 1998,
+     "endYear": 2001,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2001,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Monaco",
+     "startYear": 2004,
+     "endYear": 2005,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Sevilla",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2007,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2009,
+     "endYear": 2012,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Málaga",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Olympiacos",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Verona",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "River Plate",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Javier_Saviola",
+   "sourceType": "secondary",
+   "officialStageSupport": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16debf964576-881d0b79a095-1000--lionel-messi-lautaro-martinez-angel-di-maria-julian-alva/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-08-30",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "stages.Barcelona",
+      "stages.Monaco",
+      "stages.Sevilla",
+      "stages.Real Madrid",
+      "stages.Benfica",
+      "stages.Málaga",
+      "stages.Olympiacos"
+     ],
+     "evidenceNote": "UEFA Arjantinli oyuncular makalesi, UEFA kulüp turnuvaları maç tablosu (tüm turlar). Satır: 99: Javier Saviola (Barcelona, Monaco, Sevilla, Real Madrid, Benfica, Málaga, Olympiacos)",
+     "shortQuote": "99: Javier Saviola (Barcelona, Monaco, Sevilla, Real Madrid, Benfica, Málaga, Olympiacos)"
+    }
+   ],
+   "isComplete": true,
+   "completenessBasis": "Makale Ocak 2016'da River Plate'ten ayrılıp 34 yaşında profesyonel futbolu bıraktığını yazıyor.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Javier_Saviola",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-michael-owen",
+   "playerName": "Michael Owen",
+   "existingPlayerId": "wd-Q128829",
+   "stages": [
+    {
+     "club": "Liverpool",
+     "startYear": 1996,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2004,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Newcastle United",
+     "startYear": 2005,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2009,
+     "endYear": 2012,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Stoke City",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Michael_Owen",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 19 Mart 2013'te sezon sonunda bırakacağını açıkladı; son maçı 19 Mayıs 2013.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Michael_Owen",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-christian-vieri",
+   "playerName": "Christian Vieri",
+   "existingPlayerId": "wd-Q188696",
+   "stages": [
+    {
+     "club": "Torino",
+     "startYear": 1991,
+     "endYear": 1992,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Pisa",
+     "startYear": 1992,
+     "endYear": 1993,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Ravenna",
+     "startYear": 1993,
+     "endYear": 1994,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Venezia",
+     "startYear": 1994,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Atalanta",
+     "startYear": 1995,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Juventus",
+     "startYear": 1996,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 1997,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Lazio",
+     "startYear": 1998,
+     "endYear": 1999,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 1999,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Monaco",
+     "startYear": 2006,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Atalanta",
+     "startYear": 2006,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 2007,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Atalanta",
+     "startYear": 2008,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Christian_Vieri",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 20 Ekim 2009'da profesyonel futbolu bıraktığını açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Sampdoria (2006) infobox'ta 0 maç; resmi maç kanıtı olmadığı için durak eklenmedi."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Christian_Vieri",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-adrian-mutu",
+   "playerName": "Adrian Mutu",
+   "existingPlayerId": "wd-Q202645",
+   "stages": [
+    {
+     "club": "Argeș Pitești",
+     "startYear": 1996,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Dinamo București",
+     "startYear": 1999,
+     "endYear": 1999,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2000,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Hellas Verona",
+     "startYear": 2000,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Parma",
+     "startYear": 2002,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2003,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Juventus",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 2006,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Cesena",
+     "startYear": 2011,
+     "endYear": 2012,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Ajaccio",
+     "startYear": 2012,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Petrolul Ploiești",
+     "startYear": 2014,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Pune City",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "ASA Târgu Mureș",
+     "startYear": 2016,
+     "endYear": 2016,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2016'da profesyonel futbolu bıraktı.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Livorno (2005) infobox'ta 0 maç; resmi maç kanıtı olmadığı için durak eklenmedi."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Adrian_Mutu",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-roberto-baggio",
+   "playerName": "Roberto Baggio",
+   "existingPlayerId": "research-robertobaggio-batch3",
+   "stages": [
+    {
+     "club": "Vicenza",
+     "startYear": 1982,
+     "endYear": 1985,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 1985,
+     "endYear": 1990,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Juventus",
+     "startYear": 1990,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 1995,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Bologna",
+     "startYear": 1997,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 1998,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Brescia",
+     "startYear": 2000,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2003-04 kariyerinin son sezonu; son maçı 16 Mayıs 2004.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-patrick-vieira",
+   "playerName": "Patrick Vieira",
+   "existingPlayerId": "wd-Q46347",
+   "stages": [
+    {
+     "club": "Cannes",
+     "startYear": 1993,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 1995,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Arsenal",
+     "startYear": 1996,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Juventus",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2006,
+     "endYear": 2010,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2010,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 14 Temmuz 2011'de oyunculuğu bıraktığını açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-kaka",
+   "playerName": "Kaká",
+   "existingPlayerId": "research-kaka-batch3",
+   "stages": [
+    {
+     "club": "São Paulo",
+     "startYear": 2000,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2003,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2009,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Orlando City",
+     "startYear": 2014,
+     "endYear": 2017,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "São Paulo",
+     "startYear": 2014,
+     "endYear": 2014,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+   "sourceType": "secondary",
+   "officialStageSupport": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16dec5d3607f-e40e8954f229-1000--neymar-roberto-carlos-thiago-silva-who-are-brazil-s-top-ue/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-19",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "stages.AC Milan",
+      "stages.Real Madrid"
+     ],
+     "evidenceNote": "UEFA Brezilyalı oyuncular makalesi, UCL maç tablosu (grup/lig aşamasından finale). Satır: 86: Kaká (AC Milan, Real Madrid)",
+     "shortQuote": "86: Kaká (AC Milan, Real Madrid)"
+    }
+   ],
+   "isComplete": true,
+   "completenessBasis": "Makale: 17 Aralık 2017'de emekliliğini açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "São Paulo kiralığı (2014) Orlando City sözleşmesinin içinde; kaynak sırası korundu."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-ronaldo",
+   "playerName": "Ronaldo",
+   "existingPlayerId": "wd-Q529207",
+   "stages": [
+    {
+     "club": "Cruzeiro",
+     "startYear": 1993,
+     "endYear": 1994,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "PSV",
+     "startYear": 1994,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 1996,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 1997,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2002,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2007,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Corinthians",
+     "startYear": 2009,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+   "sourceType": "secondary",
+   "officialStageSupport": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027c-16dec5d3607f-e40e8954f229-1000--neymar-roberto-carlos-thiago-silva-who-are-brazil-s-top-ue/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-06-19",
+     "statsCutoff": "22:00 CET 30/05/2026",
+     "supports": [
+      "stages.PSV",
+      "stages.Barcelona",
+      "stages.Inter",
+      "stages.Real Madrid"
+     ],
+     "evidenceNote": "UEFA Brezilyalı oyuncular makalesi, UEFA kulüp turnuvaları gol tablosu (tüm turlar). Satır: 37: Ronaldo (PSV Eindhoven, Barcelona, Inter, Real Madrid)",
+     "shortQuote": "37: Ronaldo (PSV Eindhoven, Barcelona, Inter, Real Madrid)"
+    }
+   ],
+   "isComplete": true,
+   "completenessBasis": "Makale: Şubat 2011'de emekliliğini açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-luis-figo",
+   "playerName": "Luís Figo",
+   "existingPlayerId": "wd-Q483145",
+   "stages": [
+    {
+     "club": "Sporting CP",
+     "startYear": 1989,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 1995,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2000,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2005,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 16 Mayıs 2009'da açıkladı; son maçı 31 Mayıs 2009.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-david-beckham",
+   "playerName": "David Beckham",
+   "existingPlayerId": "beckham",
+   "stages": [
+    {
+     "club": "Manchester United",
+     "startYear": 1992,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Preston North End",
+     "startYear": 1995,
+     "endYear": 1995,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2003,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "LA Galaxy",
+     "startYear": 2007,
+     "endYear": 2012,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2009,
+     "endYear": 2009,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2010,
+     "endYear": 2010,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2013,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/David_Beckham",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/David_Beckham",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: Mayıs 2013'te bıraktı; son maçı 18 Mayıs 2013.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "AC Milan'a iki ayrı kiralık dönem (2009 ve 2010) ayrı durak olarak tutuldu."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/David_Beckham",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-jay-jay-okocha",
+   "playerName": "Jay-Jay Okocha",
+   "existingPlayerId": "research-jayjayokocha-1973-08-14",
+   "stages": [
+    {
+     "club": "Borussia Neunkirchen",
+     "startYear": 1990,
+     "endYear": 1992,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "startYear": 1992,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 1996,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 1998,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Bolton Wanderers",
+     "startYear": 2002,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Qatar SC",
+     "startYear": 2006,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Hull City",
+     "startYear": 2007,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2008'de bıraktı.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Durgapur Vox Champions (2012) 0 maç; makale ligin kapandığını ve hiç maça çıkmadığını yazıyor. Durak eklenmedi."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-mateja-kezman",
+   "playerName": "Mateja Kežman",
+   "existingPlayerId": "wd-Q204059",
+   "stages": [
+    {
+     "club": "Radnički Pirot",
+     "startYear": 1996,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Loznica",
+     "startYear": 1997,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Sartid Smederevo",
+     "startYear": 1998,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Partizan",
+     "startYear": 1998,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "PSV",
+     "startYear": 2000,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2004,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2006,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2008,
+     "endYear": 2009,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Zenit Saint Petersburg",
+     "startYear": 2009,
+     "endYear": 2009,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "South China",
+     "startYear": 2011,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "BATE Borisov",
+     "startYear": 2011,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+   "sourceType": "secondary",
+   "officialStageSupport": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/027b-16a8f95859c6-27af3a73a1bb-1000--nemanja-matic-dusan-tadic-dusan-vlahovic-andrija-zivkovi/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": "2026-05-30",
+     "statsCutoff": "30/05/2026 (saat yok)",
+     "supports": [
+      "stages.Partizan",
+      "stages.PSV",
+      "stages.Chelsea",
+      "stages.Fenerbahçe",
+      "stages.Paris Saint-Germain",
+      "stages.BATE Borisov"
+     ],
+     "evidenceNote": "UEFA Sırp oyuncular makalesi, UEFA kulüp turnuvaları maç tablosu (tüm turlar). Satır: 91: Mateja Kežman (Partizan, PSV Eindhoven, Chelsea, Fenerbahçe, Paris, BATE Borisov)",
+     "shortQuote": "91: Mateja Kežman (Partizan, PSV Eindhoven, Chelsea, Fenerbahçe, Paris, BATE Borisov)"
+    }
+   ],
+   "isComplete": true,
+   "completenessBasis": "Makale açık emeklilik tarihi vermiyor; son profesyonel maçının 26 Ocak 2012 olduğunu yazıyor.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "South China'ya 2012 dönüşü infobox'ta 0 maç; son maçı Asian Challenge Cup adlı turnuvada. Resmi maç sayılmadığı için 2012 durağı eklenmedi.",
+    "Zenit kiralığı kaynakta '2009' olarak yazıyor; PSG 2009-2010 sözleşmesi içinde."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-elvir-baljic",
+   "playerName": "Elvir Baljić",
+   "existingPlayerId": "research-elvirbaljic-1974-07-08",
+   "stages": [
+    {
+     "club": "Sarajevo",
+     "startYear": 1993,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Bursaspor",
+     "startYear": 1995,
+     "endYear": 1998,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 1998,
+     "endYear": 1999,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 1999,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2000,
+     "endYear": 2001,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Rayo Vallecano",
+     "startYear": 2001,
+     "endYear": 2002,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2002,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Konyaspor",
+     "startYear": 2005,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Ankaragücü",
+     "startYear": 2006,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "İstanbulspor",
+     "startYear": 2006,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale açık tarih vermiyor; Şubat 2010'daki görevini 'oyunculuğu bitirdikten neredeyse iki yıl sonra' diye anlatıyor.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Fenerbahçe'ye kiralık dönüş ayrı durak olarak tutuldu."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Elvir_Balji%C4%87",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-mehmet-aurelio",
+   "playerName": "Mehmet Aurélio",
+   "existingPlayerId": "research-mehmetaurelio-1977-12-15",
+   "stages": [
+    {
+     "club": "Flamengo",
+     "startYear": 1995,
+     "endYear": 2001,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Olaria",
+     "startYear": 2001,
+     "endYear": 2001,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2001,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2003,
+     "endYear": 2008,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Betis",
+     "startYear": 2008,
+     "endYear": 2010,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2010,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Olaria",
+     "startYear": 2013,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 1 Mart 2013'te Olaria'ya imza attı ve sezon sonunda bıraktı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mehmet_Aur%C3%A9lio",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-diego-lugano",
+   "playerName": "Diego Lugano",
+   "existingPlayerId": "wd-Q373547",
+   "stages": [
+    {
+     "club": "Nacional",
+     "startYear": 1999,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Plaza Colonia",
+     "startYear": 2001,
+     "endYear": 2002,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "São Paulo",
+     "startYear": 2003,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2006,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2011,
+     "endYear": 2013,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Málaga",
+     "startYear": 2013,
+     "endYear": 2013,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "West Bromwich Albion",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "BK Häcken",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Cerro Porteño",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "São Paulo",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Diego_Lugano",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: Ocak 2018'de São Paulo'da yöneticilik görevini kabul ederek oyunculuğu bıraktığını doğruladı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Diego_Lugano",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-gabriel-batistuta",
+   "playerName": "Gabriel Batistuta",
+   "existingPlayerId": null,
+   "stages": [
+    {
+     "club": "Newell's Old Boys",
+     "startYear": 1988,
+     "endYear": 1989,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "River Plate",
+     "startYear": 1989,
+     "endYear": 1990,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Boca Juniors",
+     "startYear": 1990,
+     "endYear": 1991,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 1991,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Roma",
+     "startYear": 2000,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2003,
+     "endYear": 2003,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Al-Arabi",
+     "startYear": 2003,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2005'te emekliliğini açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-pavel-nedved",
+   "playerName": "Pavel Nedvěd",
+   "existingPlayerId": null,
+   "stages": [
+    {
+     "club": "Dukla Prague",
+     "startYear": 1990,
+     "endYear": 1992,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Sparta Prague",
+     "startYear": 1992,
+     "endYear": 1996,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Lazio",
+     "startYear": 1996,
+     "endYear": 2001,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Juventus",
+     "startYear": 2001,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2008-09 sezonundan sonra bıraktı; kararı Şubat 2009'da açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Škoda Plzeň (1990-1992) infobox'ta 0 maç; oyuncu bu dönemde Dukla Prag'a kiralık. Plzeň durağı eklenmedi, Dukla kiralık olarak tutuldu."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-frank-de-boer",
+   "playerName": "Frank de Boer",
+   "existingPlayerId": "wd-Q219657",
+   "stages": [
+    {
+     "club": "Ajax",
+     "startYear": 1988,
+     "endYear": 1999,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 1999,
+     "endYear": 2003,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2003,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Rangers",
+     "startYear": 2004,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Al-Rayyan",
+     "startYear": 2004,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Al-Shamal",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: Nisan 2006'da emekliliğini açıkladı.",
+   "careerCutoff": null,
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Frank_de_Boer",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-route-juan-roman-riquelme",
+   "playerName": "Juan Román Riquelme",
+   "existingPlayerId": null,
+   "stages": [
+    {
+     "club": "Boca Juniors",
+     "startYear": 1996,
+     "endYear": 2002,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2002,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Villarreal",
+     "startYear": 2003,
+     "endYear": 2005,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Villarreal",
+     "startYear": 2005,
+     "endYear": 2007,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Boca Juniors",
+     "startYear": 2007,
+     "endYear": 2007,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Boca Juniors",
+     "startYear": 2007,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Argentinos Juniors",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": true,
+   "completenessBasis": "Makale: 2015'te Argentinos Juniors'ta bıraktı; resmi açıklama 25 Ocak 2015.",
+   "careerCutoff": null,
+   "reviewNotes": [
+    "Villarreal ve Boca Juniors'ta kiralıktan kalıcıya geçiş ayrı durak olarak kaynak sırasıyla tutuldu."
+   ],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ]
+  }
+ ],
+ "needsReview": [
+  {
+   "id": "uzat-1128-route-fernando-morientes",
+   "playerName": "Fernando Morientes",
+   "existingPlayerId": "wd-Q45567",
+   "stages": [
+    {
+     "club": "Albacete",
+     "startYear": 1993,
+     "endYear": 1995,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Zaragoza",
+     "startYear": 1995,
+     "endYear": 1997,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 1997,
+     "endYear": 2005,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Monaco",
+     "startYear": 2003,
+     "endYear": 2004,
+     "loan": true,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Liverpool",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Valencia",
+     "startYear": 2006,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Marseille",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Santa Ana",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": false,
+   "completenessBasis": null,
+   "careerCutoff": "2026-11-28",
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fernando_Morientes",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ],
+   "reviewReasons": [
+    "Makale 31 Ağustos 2010'da bıraktığını, Ocak 2015'te bölgesel ligde DAV Santa Ana ile döndüğünü yazıyor; 2015 sonrası durum belirtilmiyor. Rota tamamlanmış kabul edilemez.",
+    "Santa Ana bölgesel amatör lig; oyunda sayılıp sayılmayacağına karar gerekiyor."
+   ]
+  },
+  {
+   "id": "uzat-1128-route-didier-zokora",
+   "playerName": "Didier Zokora",
+   "existingPlayerId": "wd-Q207397",
+   "stages": [
+    {
+     "club": "ASEC Mimosas",
+     "startYear": 1999,
+     "endYear": 2000,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Genk",
+     "startYear": 2000,
+     "endYear": 2004,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Saint-Étienne",
+     "startYear": 2004,
+     "endYear": 2006,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "startYear": 2006,
+     "endYear": 2009,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Sevilla",
+     "startYear": 2009,
+     "endYear": 2011,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2011,
+     "endYear": 2014,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Akhisarspor",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Pune City",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "NorthEast United",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    },
+    {
+     "club": "Semen Padang",
+     "startYear": 2017,
+     "endYear": 2017,
+     "loan": false,
+     "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "sourceType": "secondary"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Didier_Zokora",
+   "sourceType": "secondary",
+   "officialStageSupport": [],
+   "isComplete": false,
+   "completenessBasis": null,
+   "careerCutoff": "2026-11-28",
+   "reviewNotes": [],
+   "checkedAt": "2026-11-28",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Didier_Zokora",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "stages",
+      "completeness"
+     ],
+     "evidenceNote": "Infobox 'Senior career' satırları bugün açılıp kontrol edildi; altyapı, yedek ve milli takım satırları alınmadı.",
+     "shortQuote": null
+    }
+   ],
+   "reviewReasons": [
+    "Makale kulüp kariyerinin bittiğini veya emeklilik tarihini yazmıyor; son kayıt Semen Padang 2017. Tamlık doğrulanamadı."
+   ]
+  }
+ ]
+}

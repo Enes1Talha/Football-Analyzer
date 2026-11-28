@@ -26,7 +26,7 @@ const snapshot={
  deferredFromBatchOne:pending.map((p:any)=>({name:p.name,id:p.id,reason:p.reason})),
  caveats:['Zero known answers means missing coverage, not proof that no such player exists.','Names and aliases are search hints; different players can share names.','Existing club lists are partial. New independently supported links may still be useful.']
 };
-if(players.length!==542 || words.size!==263 || careerTrails.length!==33) throw new Error('Snapshot counts changed; review before sharing.');
+if(players.length!==591 || words.size!==323 || careerTrails.length!==52) throw new Error('Snapshot counts changed; review before sharing.');
 writeFileSync(destination+'/mevcut-oyun-havuzu.json',JSON.stringify(snapshot,null,2)+'\n');
 writeFileSync(destination+'/mevcut-oyuncular.txt',snapshot.players.map(p=>p.name+' | '+p.clubs.join(', ')).join('\n')+'\n');
 console.log(JSON.stringify({destination,...snapshot.counts}));

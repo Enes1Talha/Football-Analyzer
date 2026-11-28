@@ -1,0 +1,315 @@
+{
+ "meta": {
+  "file": "research_summary.json",
+  "createdAt": "2026-11-28",
+  "basedOnPool": {
+   "file": "uzat-havuz-2026-11-28.json",
+   "snapshotDate": "2026-11-28",
+   "counts": {
+    "players": 543,
+    "clubs": 29,
+    "anagrams": 264,
+    "careerTrails": 34,
+    "moreLess": 160
+   }
+  },
+  "poolReadMethod": "Havuz dosyası Python json modülüyle tamamen yüklendi; oyuncu, alias, anagram, rota ve soru tekrar kontrolleri tüm kayıtlar üzerinde yapıldı."
+ },
+ "newRecordCounts": {
+  "twoClubs": {
+   "newPlayers": 47,
+   "newPlayerClubLinks": 100,
+   "existingPlayerNewLinks": 1,
+   "needsReview": 19,
+   "target": {
+    "newPlayers": 40,
+    "existingPlayerNewLinks": 20
+   }
+  },
+  "anagrams": {
+   "accepted": 60,
+   "byDifficulty": {
+    "medium": 25,
+    "hard": 15,
+    "easy": 20
+   },
+   "target": 60
+  },
+  "careerRoutes": {
+   "accepted": 20,
+   "needsReview": 2,
+   "target": 20
+  },
+  "moreLess": {
+   "accepted": 60,
+   "answers": {
+    "equal": 5,
+    "A": 26,
+    "B": 29
+   },
+   "difficulty": {
+    "hard": 18,
+    "medium": 24,
+    "easy": 18
+   },
+   "metricFamilies": {
+    "assists": 18,
+    "goals": 16,
+    "appearances": 16,
+    "saves": 6,
+    "tackles": 3,
+    "balls_recovered": 1
+   },
+   "target": 60
+  }
+ },
+ "duplicatesFound": {
+  "twoClubsCandidatesAlreadyInPool": [
+   "Ángel Di María",
+   "Nicolás Otamendi",
+   "Gonzalo Higuaín",
+   "Sergio Agüero",
+   "Walter Samuel",
+   "Javier Saviola",
+   "Hernán Crespo",
+   "Thibaut Courtois",
+   "Axel Witsel",
+   "Romelu Lukaku",
+   "Michy Batshuayi",
+   "Mateo Kovačić",
+   "Mario Mandžukić",
+   "Ivan Perišić",
+   "Robert Kovač",
+   "Aleksandar Kolarov",
+   "Nemanja Matić",
+   "Mateja Kežman",
+   "Dušan Tadić",
+   "Luka Jović",
+   "Christian Eriksen",
+   "Jon Dahl Tomasson",
+   "Peter Schmeichel",
+   "Christian Poulsen",
+   "Michael Laudrup",
+   "Robert Lewandowski",
+   "Wojciech Szczęsny",
+   "Jerzy Dudek",
+   "Arkadiusz Milik",
+   "John Carew",
+   "Alexander Sørloth",
+   "David Alaba",
+   "Leroy Sané",
+   "İlkay Gündoğan",
+   "Lucas Torreira",
+   "Mario Lemina",
+   "Orkun Kökçü",
+   "André Onana",
+   "Stefan Savić",
+   "Uğurcan Çakır"
+  ],
+  "squadPlayersAlreadyLinkedInPool": "16 kadro sayfasındaki MP>0 oyunculardan havuzda olanların tamamında ilgili kulüp zaten kayıtlı (tek istisna kimlik farkı: Luis Suárez COL).",
+  "anagramPoolDuplicates": [],
+  "routePoolDuplicates": [],
+  "moreLessPoolDuplicates": [],
+  "moreLessPairReuseWithPool": []
+ },
+ "openedClubPairs": {
+  "fromZero": [
+   {
+    "clubs": [
+     "Feyenoord",
+     "Inter"
+    ],
+    "before": 0,
+    "added": 1,
+    "after": 1
+   },
+   {
+    "clubs": [
+     "Feyenoord",
+     "Porto"
+    ],
+    "before": 0,
+    "added": 1,
+    "after": 1
+   }
+  ],
+  "priorityPairsTouched": [
+   {
+    "clubs": [
+     "Beşiktaş",
+     "Juventus"
+    ],
+    "before": 2,
+    "added": 1,
+    "after": 3,
+    "priorityKnownAnswers": 2
+   },
+   {
+    "clubs": [
+     "Fenerbahçe",
+     "Manchester City"
+    ],
+    "before": 2,
+    "added": 1,
+    "after": 3,
+    "priorityKnownAnswers": 2
+   },
+   {
+    "clubs": [
+     "Arsenal",
+     "Beşiktaş"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priorityKnownAnswers": 3
+   }
+  ]
+ },
+ "sourceDistribution": {
+  "twoClubsEvidence": {
+   "official": 100
+  },
+  "twoClubsPublishers": {
+   "UEFA": 96,
+   "Liverpool FC": 4
+  },
+  "anagramEvidence": {
+   "UEFA": 57,
+   "Liverpool FC": 3
+  },
+  "careerRoutes": {
+   "secondary(Wikipedia)": 22,
+   "routesWithSomeOfficialStageSupport": 5
+  },
+  "moreLess": {
+   "official(UEFA)": 60
+  }
+ },
+ "gaps": [
+  "İki Kulüp: mevcut oyunculara 1 yeni bağlantı (hedef 20). Açılan resmi kaynaklar havuzun eksik kulübünü göstermedi.",
+  "İki Kulüp: Trabzonspor'lu sıfır cevaplı çiftler (Feyenoord, Juventus, Newcastle, Real Madrid ile) yine açılamadı.",
+  "İki Kulüp: 17 güncel transfer oyuncusunun yalnız yeni kulübü resmi kadro sayfasıyla kanıtlandı; önceki kulüp için resmi sayfa açılmadı (needsReview).",
+  "Kariyer Rotası: resmi kaynaklı tam rota bulunamadı; 20 rota Wikipedia (ikincil) kaynaklı.",
+  "Hangisi Daha Fazla?: UEFA sezon tabloları yalnız ilk 6'yı gösteriyor ve eleme kapsamını belirtmiyor.",
+  "Erişilemeyen/yüklenmeyen sayfalar: Chelsea, Juventus, AC Milan, Benfica, Ajax, Newcastle 2026/27 UCL kadro sayfaları ('Official squad list not available yet'); İsviçre makalesi tablo satırlarını vermedi; UEFA kulüp tarihçe sayfaları yalnız soyad veriyor."
+ ],
+ "poolCorrectionProposals": [
+  {
+   "id": "uzat-1128-corr-luis-suarez-identity",
+   "type": "identityCaution",
+   "existingPlayerId": "wd-Q26517",
+   "name": "Luis Suárez",
+   "detail": "Sporting CP 2026/27 UCL kadro sayfasında 'Luis Suárez (COL)' MP 5 görünüyor. Havuzdaki Luis Suárez (Uruguaylı; Liverpool, Barcelona, Ajax, Atlético) farklı kişi. Ad eşleşmesiyle Sporting CP bağlantısı eklenmemeli.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50149--sporting-cp/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "identity"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Sporting CP kadro sayfası: Luis Suárez (COL), oynanan maç (MP) 5. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Luis Suárez (COL) MP 5"
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-corr-lukaku-fenerbahce-confirmed",
+   "type": "confirmation",
+   "existingPlayerId": "wd-Q313316",
+   "name": "Romelu Lukaku",
+   "detail": "Havuzdaki Fenerbahçe bağlantısı 2026/27 UCL kadro sayfasında MP 7 ile destekleniyor. Değişiklik gerekmez.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52692--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "clubs.Fenerbahçe"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Fenerbahçe kadro sayfası: Romelu Lukaku (BEL, 33), oynanan maç (MP) 7. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Romelu Lukaku (BEL, 33) MP 7"
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-corr-onana-alias",
+   "type": "aliasTypo",
+   "existingPlayerId": "wd-Q19116103",
+   "name": "André Onana",
+   "detail": "Alias listesinde 'Andrcu Onana' yazım hatası gibi görünüyor; normalize tekrar kontrolünde yanlış eşleşme üretmez ama temizlenebilir. UEFA kadro sayfası adı 'André Onana' olarak veriyor.",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaconferenceleague/clubs/52731--trabzonspor/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "name"
+     ],
+     "evidenceNote": "UEFA Conference League 2026/27 Trabzonspor kadro sayfası: André Onana, oynanan maç (MP) 4. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "André Onana MP 4"
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-corr-mkhitaryan-name",
+   "type": "displayName",
+   "existingPlayerId": "wd-Q196219",
+   "name": "Henrih Mhitaryan",
+   "detail": "Havuz adı 'Henrih Mhitaryan'. UEFA Inter kadro sayfası 'Henrikh Mkhitaryan' yazıyor; gösterim adı olarak bu biçim önerilir (alias olarak zaten var).",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50138--inter/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-11-28",
+     "sourceUpdatedAt": null,
+     "supports": [
+      "name"
+     ],
+     "evidenceNote": "UEFA Champions League 2026/27 Inter kadro sayfası: Henrikh Mkhitaryan, oynanan maç (MP) 4. 'Current club' bilgisine değil, MP>0 değerine dayanır.",
+     "shortQuote": "Henrikh Mkhitaryan MP 4"
+    }
+   ]
+  },
+  {
+   "id": "uzat-1128-corr-sanmartean",
+   "type": "needsReview",
+   "existingPlayerId": "wd-Q10490646",
+   "name": "Dinu Sânmărtean",
+   "detail": "Havuzda Real Madrid, Bayern Munich ve Manchester City bağlantılarıyla duruyor; tek kaynağı Wikidata. Bu oturumda bu üç kulüp için hiçbir resmi kaynakta (UEFA ülke tabloları, 2026/27 kadro sayfaları) adı görülmedi. Kanıt bulunana kadar oyunda kullanılmaması önerilir. Bu bir silme kanıtı değildir.",
+   "evidence": []
+  }
+ ],
+ "checksRun": {
+  "jsonValid.two": true,
+  "jsonValid.ana": true,
+  "jsonValid.routes": true,
+  "jsonValid.ml": true,
+  "uniqueIds": true,
+  "newPlayersNotInPool": true,
+  "newPlayersUniqueNormalized": true,
+  "newPlayersAtLeastTwoSupportedClubs": true,
+  "everyClubHasOfficialEvidence": true,
+  "existingLinksReferencePoolIds": true,
+  "anagramNoPoolDuplicate": true,
+  "anagramUniqueNormalized": true,
+  "anagramEasyMax7Letters": true,
+  "routesChronological": true,
+  "routesNotInPool": true,
+  "mlAnswerMatchesValues": true,
+  "mlNoPoolDuplicate": true,
+  "mlNoInternalOrReversedDuplicate": true,
+  "mlPlayerRefsResolve": true,
+  "mlFamilyMax30pct": true,
+  "mlMaxPerPlayerInBatch": 3
+ },
+ "checksNote": "Kontroller build_all.py içinde çalıştırıldı (assert). Uygulama testleri çalıştırılmadı. Sayıların kaynak sayfayla eşleşmesi WebFetch çıktısından elle girildi; betik yalnız dosya içi tutarlılığı denetler."
+}

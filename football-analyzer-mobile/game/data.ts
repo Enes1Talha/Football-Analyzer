@@ -1,3 +1,4 @@
+import batchFivePlayers from "./batch-five-players.json";
 import importedPlayers from "./imported-players.json";
 import reviewedPlayers from "./reviewed-players.json";
 import batchTwoPlayers from "./batch-two-players.json";
@@ -36,7 +37,9 @@ const beforeBatchFour: GamePlayer[] = [
   ...batchTwoPlayers.filter(p=>!basePlayers.some(existing=>existing.id===p.id)),
   ...batchThreePlayers,
 ];
-export const players: GamePlayer[] = [...beforeBatchFour.map(p=>batchFourPlayers.find(next=>next.id===p.id)||p),...batchFourPlayers.filter(p=>!beforeBatchFour.some(old=>old.id===p.id))];
+const beforeBatchFive: GamePlayer[] = [...beforeBatchFour.map(p=>batchFourPlayers.find(next=>next.id===p.id)||p),...batchFourPlayers.filter(p=>!beforeBatchFour.some(old=>old.id===p.id))];
+
+export const players: GamePlayer[] = [...beforeBatchFive.map(p=>batchFivePlayers.find(n=>n.id===p.id)||p),...batchFivePlayers.filter(p=>!beforeBatchFive.some(n=>n.id===p.id))];
 
 export const pairs = [
   ["Manchester United", "Real Madrid"],
