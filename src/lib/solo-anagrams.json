@@ -105,11 +105,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "OZIL",
-    "playerName": "Mesut Özil",
-    "difficulty": "easy"
-  },
-  {
     "word": "PERSIE",
     "playerName": "Robin van Persie",
     "difficulty": "medium"
@@ -155,21 +150,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "TURAN",
-    "playerName": "Arda Turan",
-    "difficulty": "easy"
-  },
-  {
-    "word": "EMRE",
-    "playerName": "Emre Belözoğlu",
-    "difficulty": "easy"
-  },
-  {
-    "word": "SUKUR",
-    "playerName": "Hakan Şükür",
-    "difficulty": "easy"
-  },
-  {
     "word": "POPESCU",
     "playerName": "Gheorghe Popescu",
     "difficulty": "medium"
@@ -213,11 +193,6 @@
     "word": "SANE",
     "playerName": "Leroy Sané",
     "difficulty": "easy"
-  },
-  {
-    "word": "GUNDOGAN",
-    "playerName": "İlkay Gündoğan",
-    "difficulty": "medium"
   },
   {
     "word": "IMMOBILE",
@@ -290,53 +265,8 @@
     "difficulty": "medium"
   },
   {
-    "word": "GULER",
-    "playerName": "Arda Güler",
-    "difficulty": "easy"
-  },
-  {
-    "word": "KOKCU",
-    "playerName": "Orkun Kökçü",
-    "difficulty": "easy"
-  },
-  {
-    "word": "KABAK",
-    "playerName": "Ozan Kabak",
-    "difficulty": "easy"
-  },
-  {
-    "word": "SOYUNCU",
-    "playerName": "Çağlar Söyüncü",
-    "difficulty": "medium"
-  },
-  {
-    "word": "UGURCAN",
-    "playerName": "Uğurcan Çakır",
-    "difficulty": "medium"
-  },
-  {
-    "word": "ERKIN",
-    "playerName": "Caner Erkin",
-    "difficulty": "easy"
-  },
-  {
-    "word": "INAN",
-    "playerName": "Selçuk İnan",
-    "difficulty": "easy"
-  },
-  {
-    "word": "TUMER",
-    "playerName": "Tümer Metin",
-    "difficulty": "easy"
-  },
-  {
     "word": "ALMEIDA",
     "playerName": "Hugo Almeida",
-    "difficulty": "medium"
-  },
-  {
-    "word": "AURELIO",
-    "playerName": "Mehmet Aurélio",
     "difficulty": "medium"
   },
   {
@@ -365,11 +295,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "UCAN",
-    "playerName": "Salih Uçan",
-    "difficulty": "easy"
-  },
-  {
     "word": "GEDSON",
     "playerName": "Gedson Fernandes",
     "difficulty": "medium"
@@ -388,16 +313,6 @@
     "word": "WEGHORST",
     "playerName": "Wout Weghorst",
     "difficulty": "medium"
-  },
-  {
-    "word": "TOSUN",
-    "playerName": "Cenk Tosun",
-    "difficulty": "easy"
-  },
-  {
-    "word": "KEREM",
-    "playerName": "Kerem Aktürkoğlu",
-    "difficulty": "easy"
   },
   {
     "word": "RAFA",
@@ -470,21 +385,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "DAVALA",
-    "playerName": "Ümit Davala",
-    "difficulty": "medium"
-  },
-  {
-    "word": "BURUK",
-    "playerName": "Okan Buruk",
-    "difficulty": "easy"
-  },
-  {
-    "word": "ALTINTOP",
-    "playerName": "Hamit Altıntop",
-    "difficulty": "medium"
-  },
-  {
     "word": "KEWELL",
     "playerName": "Harry Kewell",
     "difficulty": "medium"
@@ -533,11 +433,6 @@
     "word": "ELMANDER",
     "playerName": "Johan Elmander",
     "difficulty": "medium"
-  },
-  {
-    "word": "OKTAY",
-    "playerName": "Oktay Derelioğlu",
-    "difficulty": "easy"
   },
   {
     "word": "HAKIMI",
@@ -610,21 +505,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "RUSTU",
-    "playerName": "Rüştü Reçber",
-    "difficulty": "easy"
-  },
-  {
-    "word": "SERGEN",
-    "playerName": "Sergen Yalçın",
-    "difficulty": "medium"
-  },
-  {
-    "word": "CENGIZ",
-    "playerName": "Cengiz Ünder",
-    "difficulty": "medium"
-  },
-  {
     "word": "AGUERO",
     "playerName": "Sergio Agüero",
     "difficulty": "medium"
@@ -633,11 +513,6 @@
     "word": "DEMBELE",
     "playerName": "Ousmane Dembélé",
     "difficulty": "medium"
-  },
-  {
-    "word": "TOPAL",
-    "playerName": "Mehmet Topal",
-    "difficulty": "easy"
   },
   {
     "word": "PEPE",
@@ -1100,21 +975,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "TANJU",
-    "playerName": "Tanju Çolak",
-    "difficulty": "easy"
-  },
-  {
-    "word": "KOCAMAN",
-    "playerName": "Aykut Kocaman",
-    "difficulty": "easy"
-  },
-  {
-    "word": "DEMIREL",
-    "playerName": "Volkan Demirel",
-    "difficulty": "easy"
-  },
-  {
     "word": "YAMAL",
     "playerName": "Lamine Yamal",
     "difficulty": "easy"
@@ -1220,31 +1080,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "KORKMAZ",
-    "playerName": "Bülent Korkmaz",
-    "difficulty": "medium"
-  },
-  {
-    "word": "TUNCAY",
-    "playerName": "Tuncay Şanlı",
-    "difficulty": "medium"
-  },
-  {
-    "word": "FEYYAZ",
-    "playerName": "Feyyaz Uçar",
-    "difficulty": "medium"
-  },
-  {
-    "word": "TEKKE",
-    "playerName": "Fatih Tekke",
-    "difficulty": "medium"
-  },
-  {
-    "word": "SENTURK",
-    "playerName": "Semih Şentürk",
-    "difficulty": "medium"
-  },
-  {
     "word": "SANTILLANA",
     "playerName": "Carlos Santillana",
     "difficulty": "hard"
@@ -1310,13 +1145,173 @@
     "difficulty": "hard"
   },
   {
-    "word": "CALHANOGLU",
+    "word": "SHOMURODOV",
+    "playerName": "Eldor Shomurodov",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ARDA TURAN",
+    "playerName": "Arda Turan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "EMRE BELOZOGLU",
+    "playerName": "Emre Belözoğlu",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ARDA GULER",
+    "playerName": "Arda Güler",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ORKUN KOKCU",
+    "playerName": "Orkun Kökçü",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OZAN KABAK",
+    "playerName": "Ozan Kabak",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CAGLAR SOYUNCU",
+    "playerName": "Çağlar Söyüncü",
+    "difficulty": "hard"
+  },
+  {
+    "word": "UGURCAN CAKIR",
+    "playerName": "Uğurcan Çakır",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CANER ERKIN",
+    "playerName": "Caner Erkin",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SELCUK INAN",
+    "playerName": "Selçuk İnan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TUMER METIN",
+    "playerName": "Tümer Metin",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MEHMET AURELIO",
+    "playerName": "Mehmet Aurélio",
+    "difficulty": "hard"
+  },
+  {
+    "word": "SALIH UCAN",
+    "playerName": "Salih Uçan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CENK TOSUN",
+    "playerName": "Cenk Tosun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KEREM AKTURKOGLU",
+    "playerName": "Kerem Aktürkoğlu",
+    "difficulty": "hard"
+  },
+  {
+    "word": "UMIT DAVALA",
+    "playerName": "Ümit Davala",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OKAN BURUK",
+    "playerName": "Okan Buruk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "HAMIT ALTINTOP",
+    "playerName": "Hamit Altıntop",
+    "difficulty": "hard"
+  },
+  {
+    "word": "OKTAY DERELIOGLU",
+    "playerName": "Oktay Derelioğlu",
+    "difficulty": "hard"
+  },
+  {
+    "word": "RUSTU RECBER",
+    "playerName": "Rüştü Reçber",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SERGEN YALCIN",
+    "playerName": "Sergen Yalçın",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CENGIZ UNDER",
+    "playerName": "Cengiz Ünder",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MEHMET TOPAL",
+    "playerName": "Mehmet Topal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TANJU COLAK",
+    "playerName": "Tanju Çolak",
+    "difficulty": "medium"
+  },
+  {
+    "word": "AYKUT KOCAMAN",
+    "playerName": "Aykut Kocaman",
+    "difficulty": "medium"
+  },
+  {
+    "word": "VOLKAN DEMIREL",
+    "playerName": "Volkan Demirel",
+    "difficulty": "hard"
+  },
+  {
+    "word": "BULENT KORKMAZ",
+    "playerName": "Bülent Korkmaz",
+    "difficulty": "hard"
+  },
+  {
+    "word": "TUNCAY SANLI",
+    "playerName": "Tuncay Şanlı",
+    "difficulty": "medium"
+  },
+  {
+    "word": "FEYYAZ UCAR",
+    "playerName": "Feyyaz Uçar",
+    "difficulty": "medium"
+  },
+  {
+    "word": "FATIH TEKKE",
+    "playerName": "Fatih Tekke",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SEMIH SENTURK",
+    "playerName": "Semih Şentürk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "HAKAN CALHANOGLU",
     "playerName": "Hakan Çalhanoğlu",
     "difficulty": "hard"
   },
   {
-    "word": "SHOMURODOV",
-    "playerName": "Eldor Shomurodov",
+    "word": "MESUT OZIL",
+    "playerName": "Mesut Özil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ILKAY GUNDOGAN",
+    "playerName": "İlkay Gündoğan",
     "difficulty": "hard"
   }
 ]

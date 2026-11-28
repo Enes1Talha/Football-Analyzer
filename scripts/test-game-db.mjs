@@ -28,7 +28,7 @@ for (const role of ['anon','authenticated']) {
  await db.exec('reset role');
 }
 assert.equal((await db.query("select relrowsecurity from pg_class where oid='public.matches'::regclass")).rows[0].relrowsecurity,true);
-const catalog = await db.query('select id,name,clubs from public.game_players order by id');
+const catalog = await db.query('select id,name,clubs from public.game_players where id <> $$wd-Q192974$$ order by id');
 assert.equal((await db.query("select public.game_answer_key('Sørloth') as key")).rows[0].key,'sorloth');
 assert.ok(answersFor(['Beşiktaş','Feyenoord']).some(p=>p.name==='Orkun Kökçü'));
 assert.ok(answersFor(['Fenerbahçe','Juventus']).some(p=>p.id==='wd-Q109428'));
@@ -37,7 +37,15 @@ assert.ok(players.find(p=>p.name==='Fernando Muslera').clubs.length===1);
 const expansionPlayers=JSON.parse(readFileSync(new URL('../football-analyzer-mobile/game/batch-four-players.json',import.meta.url),'utf8'));
 const expansionIds=new Set(expansionPlayers.filter(p=>p.id!=='wd-Q1354960').map(p=>p.id));
 const expansionWords=new Set(JSON.parse(readFileSync(new URL('./research-20261119/anagram_batch_next.json',import.meta.url),'utf8')).accepted.map(w=>w.normalizedAnswer));
-const practiceWords=JSON.parse(readFileSync(new URL('../src/lib/solo-anagrams.json',import.meta.url),'utf8'));
+const legacyWords=new Map();
+for(const f of readdirSync(migrations).filter(f=>/anagram.*\.sql$/.test(f)).sort()) {
+ const inserts=readFileSync(new URL(f,migrations),'utf8').match(/insert into public\.game_anagrams\b[^;]+;/g)?.join('\n')||'';
+ for(const m of inserts.matchAll(/\('((?:''|[^'])*)','((?:''|[^'])*)','(easy|medium|hard)'\)/g)) {
+  const word=m[1].replace(/''/g,"'");
+  if(!legacyWords.has(word))legacyWords.set(word,{word,playerName:m[2].replace(/''/g,"'"),difficulty:m[3]});
+ }
+}
+const practiceWords=Array.from(legacyWords.values());
 assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,
  practiceWords.filter(w=>!expansionWords.has(w.word)).map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
 assert.deepEqual(catalog.rows, players.filter(p=>!expansionIds.has(p.id)).map(({id,name,clubs}) => ({id,name,clubs:clubs.filter(c=>id!=='wd-Q1354960'||c!=='Trabzonspor')})).sort((a,b) => a.id.localeCompare(b.id)));
@@ -199,7 +207,7 @@ await as(0);const careerExpired=await rpc('answer',careerNext.code,'x');assert.e
 await db.exec('reset role');
 const careerFixture=JSON.parse(readFileSync(new URL('../src/lib/career-trails.json',import.meta.url),'utf8'));
 await db.exec(readFileSync(new URL('202611180004_career_emre_answer.sql',migrations),'utf8'));
-assert.deepEqual((await db.query('select data from public.game_careers order by id')).rows.map(r=>r.data),careerFixture.filter(t=>t.reviewedAt!=='2026-11-19').sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0));
+assert.deepEqual((await db.query('select data from public.game_careers where id <> $$wd-Q192974$$ order by id')).rows.map(r=>r.data),careerFixture.filter(t=>t.reviewedAt!=='2026-11-19').sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0));
 console.log('PASS: career shared clues, countdown secrecy, reveal progression, early/late answers, single score, rematch isolation and full route reveal.');
 await db.exec(readFileSync(new URL('202611180001_career_match_scoring.sql',migrations),'utf8'));
 await db.exec(readFileSync(new URL('202611180002_career_fixed_point_steps.sql',migrations),'utf8'));
@@ -370,13 +378,20 @@ console.log('PASS: more-less hidden answers, simultaneous start, immutable choic
 }
 await db.exec('reset role');
 await db.exec(readFileSync(new URL('202611190001_research_expansion_anagrams.sql',migrations),'utf8'));
-assert.deepEqual((await db.query('select id,name,clubs from public.game_players order by id')).rows,players.map(({id,name,clubs})=>({id,name,clubs:[...clubs]})).sort((a,b)=>a.id.localeCompare(b.id)));
+assert.deepEqual((await db.query('select id,name,clubs from public.game_players where id <> $$wd-Q192974$$ order by id')).rows,players.map(({id,name,clubs})=>({id,name,clubs:[...clubs]})).sort((a,b)=>a.id.localeCompare(b.id)));
 assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,practiceWords.map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
-assert.deepEqual((await db.query('select data from public.game_careers order by id')).rows.map(r=>r.data),careerFixture.sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0));
+assert.deepEqual((await db.query('select data from public.game_careers where id <> $$wd-Q192974$$ order by id')).rows.map(r=>r.data),careerFixture.sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0));
 const comparisonFixture=JSON.parse(readFileSync(new URL('../src/lib/more-less-questions.json',import.meta.url),'utf8'));
-assert.deepEqual((await db.query('select data from public.game_more_less_questions order by id')).rows.map(r=>r.data),comparisonFixture.sort((a,b)=>a.id.localeCompare(b.id)));
-assert.equal(players.length,543);assert.equal(practiceWords.length,264);assert.equal(careerFixture.length,34);assert.equal(comparisonFixture.length,160);
+assert.deepEqual((await db.query('select data from public.game_more_less_questions where data->>$$playerA$$ <> $$Hakan Şükür$$ and data->>$$playerB$$ <> $$Hakan Şükür$$ order by id')).rows.map(r=>r.data),comparisonFixture.sort((a,b)=>a.id.localeCompare(b.id)));
+assert.equal(players.length,542);assert.equal(practiceWords.length,264);assert.equal(careerFixture.length,33);assert.equal(comparisonFixture.length,155);
 assert.ok(answersFor(['Liverpool','Trabzonspor']).some(p=>p.id==='wd-Q1354960'));
 for(const route of careerFixture)assert.ok(searchPlayers(route.playerName).some(p=>p.id===route.id));
 console.log('PASS: expanded server/client catalogs match: 543 players, 264 anagrams, 34 career trails, 160 comparison questions; all career identities selectable.');
+await db.exec(readFileSync(new URL('202611280001_anagram_full_names.sql',migrations),'utf8'));
+await db.exec(readFileSync(new URL('202611280002_remove_excluded_player.sql',migrations),'utf8'));
+assert.equal((await db.query('select id from public.game_players where id = $$wd-Q192974$$')).rows.length,0);
+const currentWords=JSON.parse(readFileSync(new URL('../src/lib/solo-anagrams.json',import.meta.url),'utf8'));
+assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,currentWords.map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
+assert.equal((await db.query("select word from public.game_anagrams where player_name='Selçuk İnan'")).rows[0].word,'SELCUK INAN');
+console.log('PASS: full-name migration matches practice catalog; Selçuk İnan is no longer INAN.');
 await db.close();

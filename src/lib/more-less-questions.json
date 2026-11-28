@@ -454,32 +454,6 @@
     "verification": "researcher-reviewed-official-tables"
   },
   {
-    "id": "more-less-001-009",
-    "prompt": "UEFA Şampiyonlar Ligi'nde (grup/lig aşamasından finale) hangisi daha fazla maça çıktı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
-    "playerA": "Hakan Şükür",
-    "playerB": "Hamit Altıntop",
-    "valueA": 42,
-    "valueB": 41,
-    "correctAnswer": "A",
-    "unit": "maç",
-    "period": "30 Mayıs 2026 itibarıyla",
-    "source": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
-    "sources": [
-      "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/"
-    ],
-    "scope": {
-      "competition": "UEFA Champions League",
-      "season": null,
-      "edition": null,
-      "startDate": null,
-      "endDate": "2026-05-30",
-      "stage": "group_stage_to_final",
-      "team": null,
-      "definition": "UEFA Şampiyonlar Ligi ana turnuvası, grup aşaması/lig aşamasından finale; eleme turları hariç. Maç sayısı. Veri kesim tarihi: 30/05/2026."
-    },
-    "verification": "researcher-reviewed-official-tables"
-  },
-  {
     "id": "more-less-001-010",
     "prompt": "UEFA Şampiyonlar Ligi'nde (grup/lig aşamasından finale) hangisi daha fazla maça çıktı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
     "playerA": "Bülent Korkmaz",
@@ -1217,33 +1191,6 @@
     "verification": "researcher-reviewed-official-tables"
   },
   {
-    "id": "more-less-001-038",
-    "prompt": "UEFA Şampiyonlar Ligi'nde (grup/lig aşamasından finale) hangisi daha fazla gol attı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
-    "playerA": "Michael Ballack",
-    "playerB": "Hakan Şükür",
-    "valueA": 16,
-    "valueB": 13,
-    "correctAnswer": "A",
-    "unit": "gol",
-    "period": "30 Mayıs 2026 itibarıyla",
-    "source": "https://www.uefa.com/uefachampionsleague/news/0266-118920ae91ee-a1079c47e9e0-1000--thomas-muller-toni-kroos-manuel-neuer-who-are-germany-s-t/",
-    "sources": [
-      "https://www.uefa.com/uefachampionsleague/news/0266-118920ae91ee-a1079c47e9e0-1000--thomas-muller-toni-kroos-manuel-neuer-who-are-germany-s-t/",
-      "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/"
-    ],
-    "scope": {
-      "competition": "UEFA Champions League",
-      "season": null,
-      "edition": null,
-      "startDate": null,
-      "endDate": "2026-05-30",
-      "stage": "group_stage_to_final",
-      "team": null,
-      "definition": "UEFA Şampiyonlar Ligi ana turnuvası, grup aşaması/lig aşamasından finale; eleme turları hariç. Gol sayısı. Veri kesim tarihi: 30/05/2026."
-    },
-    "verification": "researcher-reviewed-official-tables"
-  },
-  {
     "id": "more-less-001-039",
     "prompt": "UEFA Şampiyonlar Ligi'nde (grup/lig aşamasından finale) hangisi daha fazla gol attı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
     "playerA": "Arda Turan",
@@ -1587,32 +1534,6 @@
     "verification": "researcher-reviewed-official-tables"
   },
   {
-    "id": "more-less-001-052",
-    "prompt": "UEFA Şampiyonlar Ligi'nde (grup/lig aşamasından finale) hangisi daha fazla gol attı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
-    "playerA": "Hakan Şükür",
-    "playerB": "Burak Yılmaz",
-    "valueA": 13,
-    "valueB": 13,
-    "correctAnswer": "equal",
-    "unit": "gol",
-    "period": "30 Mayıs 2026 itibarıyla",
-    "source": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
-    "sources": [
-      "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/"
-    ],
-    "scope": {
-      "competition": "UEFA Champions League",
-      "season": null,
-      "edition": null,
-      "startDate": null,
-      "endDate": "2026-05-30",
-      "stage": "group_stage_to_final",
-      "team": null,
-      "definition": "UEFA Şampiyonlar Ligi ana turnuvası, grup aşaması/lig aşamasından finale; eleme turları hariç. Gol sayısı. Veri kesim tarihi: 30/05/2026."
-    },
-    "verification": "researcher-reviewed-official-tables"
-  },
-  {
     "id": "more-less-001-053",
     "prompt": "Tüm UEFA kulüp turnuvalarında (eleme turları dahil) hangisi daha fazla maça çıktı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
     "playerA": "Paolo Maldini",
@@ -1647,32 +1568,6 @@
     "valueA": 114,
     "valueB": 105,
     "correctAnswer": "A",
-    "unit": "maç",
-    "period": "30 Mayıs 2026 itibarıyla",
-    "source": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
-    "sources": [
-      "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/"
-    ],
-    "scope": {
-      "competition": "UEFA club competitions",
-      "season": null,
-      "edition": null,
-      "startDate": null,
-      "endDate": "2026-05-30",
-      "stage": "all_rounds",
-      "team": null,
-      "definition": "Tüm UEFA kulüp turnuvaları, tüm turlar (eleme dahil): Şampiyonlar Ligi/Avrupa Kupası, Avrupa Ligi/UEFA Kupası, Konferans Ligi, Kupa Galipleri Kupası, Süper Kupa, Intertoto. Maç sayısı. Veri kesim tarihi: 30/05/2026."
-    },
-    "verification": "researcher-reviewed-official-tables"
-  },
-  {
-    "id": "more-less-001-055",
-    "prompt": "Tüm UEFA kulüp turnuvalarında (eleme turları dahil) hangisi daha fazla maça çıktı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
-    "playerA": "Hakan Şükür",
-    "playerB": "Bülent Korkmaz",
-    "valueA": 94,
-    "valueB": 101,
-    "correctAnswer": "B",
     "unit": "maç",
     "period": "30 Mayıs 2026 itibarıyla",
     "source": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
@@ -1977,32 +1872,6 @@
       "stage": "all_rounds",
       "team": null,
       "definition": "Tüm UEFA kulüp turnuvaları, tüm turlar (eleme dahil): Şampiyonlar Ligi/Avrupa Kupası, Avrupa Ligi/UEFA Kupası, Konferans Ligi, Kupa Galipleri Kupası, Süper Kupa, Intertoto. Maç sayısı. Veri kesim tarihi: 30/05/2026."
-    },
-    "verification": "researcher-reviewed-official-tables"
-  },
-  {
-    "id": "more-less-001-067",
-    "prompt": "Tüm UEFA kulüp turnuvalarında (eleme turları dahil) hangisi daha fazla gol attı (UEFA verisi, 30 Mayıs 2026 itibarıyla)?",
-    "playerA": "Hami Mandıralı",
-    "playerB": "Hakan Şükür",
-    "valueA": 24,
-    "valueB": 38,
-    "correctAnswer": "B",
-    "unit": "gol",
-    "period": "30 Mayıs 2026 itibarıyla",
-    "source": "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/",
-    "sources": [
-      "https://www.uefa.com/uefachampionsleague/news/021f-0e8fa1bf34c8-19dac14734d8-1000--arda-guler-hakan-calhanoglu-burak-yilmaz-who-are-turkiye-s-t/"
-    ],
-    "scope": {
-      "competition": "UEFA club competitions",
-      "season": null,
-      "edition": null,
-      "startDate": null,
-      "endDate": "2026-05-30",
-      "stage": "all_rounds",
-      "team": null,
-      "definition": "Tüm UEFA kulüp turnuvaları, tüm turlar (eleme dahil): Şampiyonlar Ligi/Avrupa Kupası, Avrupa Ligi/UEFA Kupası, Konferans Ligi, Kupa Galipleri Kupası, Süper Kupa, Intertoto. Gol sayısı. Veri kesim tarihi: 30/05/2026."
     },
     "verification": "researcher-reviewed-official-tables"
   },
