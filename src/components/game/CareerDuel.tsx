@@ -3,24 +3,25 @@ import {useEffect,useRef,useState} from 'react';
 import {roomAction,type RoomState} from '@/lib/game';
 import CareerRoute from './CareerRoute';
 import CareerPlayerPicker from './CareerPlayerPicker';
+import useRoomClock from './useRoomClock';
 const primary='rounded-lg bg-neon-green px-5 py-3 font-bold text-black disabled:opacity-40';
 export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;onExit:()=>void;onNext:(room:RoomState)=>void}) {
  const [state,setState]=useState(initial),[error,setError]=useState(''),[busy,setBusy]=useState(false),[leave,setLeave]=useState(false);
- const [now,setNow]=useState(initial.serverMs||Date.now());
- const anchor=useRef({server:initial.serverMs||Date.now(),local:performance.now()}),latest=useRef(initial.serverMs||0);
+ const latest=useRef(initial.serverMs||0);
  const finished=state.status==='finished'||state.status==='void';
+ const now=useRoomClock(state,!finished);
  const waiting=state.status==='waiting'||!!state.roundDone;
  const open=!finished&&!waiting&&!!state.career?.length;
  const seconds=Math.max(0,Math.ceil(((state.endsAt||now)-now)/1000));
  function accept(next:RoomState){if(next.matchId!==initial.matchId){onNext(next);return;}
   if((next.serverMs||0)<latest.current)return;
-  latest.current=next.serverMs||0;anchor.current={server:next.serverMs||Date.now(),local:performance.now()};
-  setState(old=>old.status==='finished'||old.status==='void'?old:next);setNow(anchor.current.server);
+  latest.current=next.serverMs||0;
+  setState(old=>old.status==='finished'||old.status==='void'?old:next);
  }
  useEffect(()=>{if(finished)return;let active=true;let timer:ReturnType<typeof setTimeout>;
   async function poll(){try{const next=await roomAction('state',initial.code);if(active)accept(next);}catch(e){if(active)setError((e as Error).message);}if(active)timer=setTimeout(poll,250);}
-  void poll();const clock=setInterval(()=>setNow(anchor.current.server+performance.now()-anchor.current.local),100);
-  return()=>{active=false;clearTimeout(timer);clearInterval(clock);};
+  void poll();
+  return()=>{active=false;clearTimeout(timer);};
  },[initial.code,finished]);
  useEffect(()=>{setError('');},[state.round]);
  async function act(action:string,value=''){

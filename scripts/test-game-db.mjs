@@ -413,6 +413,7 @@ assert.equal(currentPlayers.length,591);assert.equal(allWords.length,323);
 assert.ok(!currentPlayers.some(p=>p.id==='wd-Q192974'));
 console.log('PASS: 591 players, 323 anagrams, 52 careers, 215 questions; server/client parity, selectable identities, idempotence and exclusions.');
 await db.exec(readFileSync(new URL('202611280004_room_sessions_club_series.sql',migrations),'utf8'));
+await db.exec(readFileSync(new URL('202611290001_room_countdown_timestamp.sql',migrations),'utf8'));
 await db.exec('reset role');await db.exec("update public.game_rooms set status='void' where status in ('waiting','playing')");
 const session=async(action,room,value='')=>(await db.query('select public.game_session($1,$2,$3,$4,$5) as x',[action,room?.code||'',value,room?.matchId||'',room?.clubsMatch?room.round:null])).rows[0].x;
 await as(0);let series=await session('create');const stable=series.code;
@@ -422,6 +423,10 @@ await as(0);const winsBefore=(await dash()).profile.wins;
 for(let round=1;round<=3;round++){
  await as(0);series=await session('ready',series,'Chelsea');assert.equal(series.opponentTeam,null);
  await as(1);series=await session('ready',series,'Arsenal');assert.ok(series.remaining>0);assert.equal(series.opponentTeam,null);
+ assert.equal(series.startsAt-series.serverMs,3000);
+ const deadline=series.startsAt;
+ await as(0);const peerClock=await session('state',series);assert.equal(peerClock.startsAt,deadline);assert.equal(peerClock.opponentTeam,null);
+ await as(1);
  await assert.rejects(session('answer',series,'cech'),/Geri/);
  await db.exec('reset role');await db.query("update public.game_rooms set starts_at=clock_timestamp()-interval '1 second' where code=$1",[series.matchId]);
  await as(round===2?1:0);series=await session('answer',series,'cech');assert.equal(series.round,round);assert.equal(series.roundDone,true);

@@ -1,8 +1,10 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { players, searchPlayers, resolveClub } from "../../../football-analyzer-mobile/game/data";
 import { roomAction, RoomState } from "@/lib/game";
 import { mergeRoomState } from "@/lib/game-room-state";
+import { clubStartsAt, countdownSeconds } from "@/lib/room-clock";
+import useRoomClock from "./useRoomClock";
 const clubs = Array.from(new Set(players.flatMap((player) => [...player.clubs]))).sort();
 const button = "rounded-lg bg-neon-green px-5 py-3 font-mono text-sm font-bold text-black disabled:opacity-40";
 const input = "w-full rounded-lg border border-pitch-border bg-pitch-dark p-4 text-white focus:outline-none focus:ring-1 focus:ring-neon-green";
@@ -17,6 +19,12 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
   const [copied, setCopied] = useState(false);
   const [confirmLeave, setConfirmLeave] = useState(false);
   const finished = state.status === "finished" || state.status === "void";
+  const now = useRoomClock(state, !finished);
+  const deadline = useRef<{ round?: number; at: number | null }>({ round: state.round, at: clubStartsAt(state) });
+  if (deadline.current.round !== state.round || state.remaining === null) deadline.current = { round: state.round, at: clubStartsAt(state) };
+  else if (state.startsAt != null) deadline.current.at = state.startsAt;
+  else if (deadline.current.at === null) deadline.current.at = clubStartsAt(state);
+  const remaining = deadline.current.at === null ? state.remaining : countdownSeconds(deadline.current.at, now);
   function accept(next: RoomState) {
     if(next.matchId!==initial.matchId){onNext(next);return;}
     setState((previous) => mergeRoomState(previous, next));
@@ -28,7 +36,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     async function poll() {
       try { const next = await roomAction("state", initial.code); if (active) { accept(next); setError(""); } }
       catch (e) { if (active) setError((e as Error).message); }
-      if (active) timer = setTimeout(poll, 1000);
+      if (active) timer = setTimeout(poll, 250);
     }
     void poll();
     return () => { active = false; clearTimeout(timer); };
@@ -45,7 +53,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     finally { setBusy(false); }
   }
   const suggestions = searchPlayers(query);
-  const open = state.remaining === 0 && Boolean(state.opponentTeam);
+  const open = Boolean(state.opponentTeam) && (remaining === 0 || state.remaining === 0);
   return <section className="card-glow p-5 sm:p-8 space-y-6">
     <div className="flex justify-between gap-4 font-mono text-xs text-zinc-400">
       <span>{state.opponent ? `RAKİP: @${state.opponent}` : "RAKİBİN BEKLENİYOR"}</span>
@@ -78,7 +86,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
       <p className="text-sm text-zinc-400">{state.opponentReady ? "Rakibin hazır · Takımı gizli" : "Rakibin seçimi bekleniyor · Takımı gizli"}</p>
       <p className="text-xs text-zinc-500">{clubs.length} kulüp · {players.length} futbolcu. Cevapsız veya aynı takım eşleşmeleri tur sayılmaz; yeniden takım seçersiniz.</p>
     </>}
-    {!finished && state.remaining !== null && !open && <div aria-live="polite" className="py-12 text-center"><p className="font-mono text-neon-cyan">TAKIMLAR AÇILIYOR</p><p className="text-8xl font-black neon-text-green mt-6">{state.remaining || "…"}</p></div>}
+    {!finished && state.remaining !== null && !open && <div aria-live="polite" className="py-12 text-center"><p className="font-mono text-neon-cyan">TAKIMLAR AÇILIYOR</p><p className="text-8xl font-black neon-text-green mt-6">{remaining || "…"}</p>{remaining === 0 && <p className="mt-3 text-sm text-zinc-400">Sunucuyla eşitleniyor…</p>}</div>}
     {open && <div className="text-center space-y-3"><h2 className="text-2xl font-black">{state.team}</h2><p className="text-neon-cyan">×</p><h2 className="text-2xl font-black">{state.opponentTeam}</h2></div>}
     {open && !finished && !state.roundDone && <>
       <label htmlFor="answer" className="block text-sm">İki takımda da oynamış futbolcuyu ilk sen bul</label>

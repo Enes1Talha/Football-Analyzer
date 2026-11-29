@@ -17,8 +17,19 @@ export function gameError(error: { message?: string; code?: string }) {
   if (error.message?.includes("Failed to fetch")) return "Bağlantı kurulamadı. Tekrar dene.";
   return error.message || "İşlem tamamlanamadı. Tekrar dene.";
 }
-export async function roomAction(action: string, code = "", value = "", expected?: RoomState): Promise<RoomState> {
+const pendingStates = new Map<string, Promise<RoomState>>();
+export function roomAction(action: string, code = "", value = "", expected?: RoomState): Promise<RoomState> {
+  // The duel and room-switch panel share only in-flight reads, never mutations.
+  if (action !== "state") return requestRoom(action, code, value, expected);
+  const pending = pendingStates.get(code);
+  if (pending) return pending;
+  const request = requestRoom(action, code, value, expected).finally(() => pendingStates.delete(code));
+  pendingStates.set(code, request);
+  return request;
+}
+async function requestRoom(action: string, code: string, value: string, expected?: RoomState): Promise<RoomState> {
+  const sent = performance.now();
   const { data, error } = await supabase.rpc("game_session", { p_action: action, p_code: code, p_value: value, p_match: expected?.matchId || "", p_round: expected?.clubsMatch ? expected.round : null });
   if (error) throw new Error(gameError(error));
-  return data as RoomState;
+  return { ...data, timing: { sent, received: performance.now() } } as RoomState;
 }

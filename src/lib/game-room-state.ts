@@ -1,4 +1,5 @@
 export interface RoomState {
+  timing?: { sent: number; received: number };
   session?:boolean; matchId?:string; clubsMatch?:boolean; proposal?:{id:string;mine:boolean;kind:"clubs"|"anagram"|"career"|"more_less";difficulty:"easy"|"medium"|"hard"}|null;
   question?:import('@/components/game/MoreLess').ComparisonQuestion|null; myChoice?:string|null; opponentChoice?:string|null; opponentAnswered?:boolean;
   careerMatch?:boolean; round?:number; roundDone?:boolean; myScore?:number; opponentScore?:number; targetScore?:number;
