@@ -11,6 +11,8 @@ const input = "w-full rounded-lg border border-pitch-border bg-pitch-dark p-4 te
 
 export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomState; onExit: () => void; onNext:(room:RoomState)=>void }) {
   const [state, setState] = useState(initial);
+ const [connectionError,setConnectionError]=useState('');
+ const pending=useRef(false);
   const [team, setTeam] = useState(initial.team || "");
   const [query, setQuery] = useState("");
   const [error, setError] = useState("");
@@ -34,8 +36,8 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     let active = true;
     let timer: ReturnType<typeof setTimeout>;
     async function poll() {
-      try { const next = await roomAction("state", initial.code); if (active) { accept(next); setError(""); } }
-      catch (e) { if (active) setError((e as Error).message); }
+      try { const next = await roomAction("state", initial.code); if (active) { accept(next); setConnectionError(""); } }
+      catch (e) { if (active) setConnectionError('Bağlantı bekleniyor. Oda kodun korundu; otomatik yeniden deneniyor.'); }
       if (active) timer = setTimeout(poll, 250);
     }
     void poll();
@@ -43,6 +45,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
   }, [initial.code, finished]);
   useEffect(()=>{setTeam("");setQuery("");setFeedback("");setConfirmLeave(false);},[state.round]);
   async function act(action: string, value = "") {
+    if(pending.current)return; pending.current=true;
     setBusy(true); setError("");
     try {
       const next = await roomAction(action, state.code, value, state);
@@ -50,7 +53,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
       if (next.incorrect) setFeedback("Bu eşleşme için başka bir futbolcu dene.");
       else { accept(next); setFeedback(""); }
     } catch (e) { setError((e as Error).message); }
-    finally { setBusy(false); }
+    finally { pending.current=false; setBusy(false); }
   }
   const suggestions = searchPlayers(query);
   const open = Boolean(state.opponentTeam) && (remaining === 0 || state.remaining === 0);
@@ -106,5 +109,5 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
       <button className="block mx-auto text-sm text-zinc-400" onClick={onExit}>Lobiye dön</button>
     </div>}
     {!!error && <p role="alert" className="text-neon-yellow text-sm">{error}</p>}
-  </section>;
+  {connectionError&&<p role="status" className="text-sm text-neon-yellow">{connectionError}</p>}</section>;
 }

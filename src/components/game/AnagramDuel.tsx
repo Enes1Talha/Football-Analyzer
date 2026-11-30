@@ -1,4 +1,5 @@
 "use client";
+import useRoomClock from "./useRoomClock";
 import { useEffect, useRef, useState } from "react";
 import { roomAction, type RoomState } from "@/lib/game";
 import AnagramSuggestions from './AnagramSuggestions';
@@ -8,16 +9,17 @@ const labels={easy:"Kolay · 5 saniye",medium:"Orta · 10 saniye",hard:"Zor · 2
 
 export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;onExit:()=>void;onNext:(room:RoomState)=>void}) {
   const [state,setState]=useState(initial);
+ const [connectionError,setConnectionError]=useState('');
+ const pending=useRef(false);
   const [answer,setAnswer]=useState("");
   const [error,setError]=useState("");
   const [feedback,setFeedback]=useState("");
   const [busy,setBusy]=useState(false);
   const [confirmLeave,setConfirmLeave]=useState(false);
-  const [now,setNow]=useState(initial.serverMs||Date.now());
-  const anchor=useRef({server:initial.serverMs||Date.now(),local:performance.now()});
   const latest=useRef(initial.serverMs||0);
   const field=useRef<HTMLInputElement>(null);
   const finished=state.status==='finished'||state.status==='void';
+  const now=useRoomClock(state,!finished);
   const career=state.gameKind==='career';
   const open=(career?!!state.career?.length:!!state.puzzle)&&!finished;
   const seconds=Math.max(0,Math.ceil(((state.endsAt||now)-now)/1000));
@@ -26,28 +28,28 @@ export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;
     if(next.matchId!==initial.matchId){onNext(next);return;}
     if((next.serverMs||0)<latest.current) return;
     latest.current=next.serverMs||0;
-    anchor.current={server:next.serverMs||Date.now(),local:performance.now()};
+
     setState(previous=>previous.status==='finished'||previous.status==='void'?previous:next);
-    setNow(next.serverMs||Date.now());
+
   }
   useEffect(()=>{
     if(finished)return;
     let active=true;let timer:ReturnType<typeof setTimeout>;
     async function poll(){
-      try{const next=await roomAction('state',initial.code);if(active)accept(next);}
-      catch(e){if(active)setError((e as Error).message);}
+      try{const next=await roomAction('state',initial.code);if(active){accept(next);setConnectionError('');}}
+      catch(e){if(active)setConnectionError('Bağlantı bekleniyor. Oda kodun korundu; otomatik yeniden deneniyor.');}
       if(active)timer=setTimeout(poll,250);
     }
     void poll();
-    const clock=setInterval(()=>setNow(anchor.current.server+performance.now()-anchor.current.local),100);
-    return()=>{active=false;clearTimeout(timer);clearInterval(clock);};
+
+    return()=>{active=false;clearTimeout(timer);};
   },[initial.code,finished]);
   useEffect(()=>{if(open)field.current?.focus();},[open]);
-  async function act(action:string,value=''){
+  async function act(action:string,value=''){if(pending.current)return;pending.current=true;
     setBusy(true);setError('');
     try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);setFeedback(next.incorrect?'Doğru değil, tekrar dene.':'');}
     catch(e){setError((e as Error).message);}
-    finally{setBusy(false);}
+    finally{pending.current=false;setBusy(false);}
   }
   return <section className="card-glow p-5 sm:p-8 space-y-5">
     <div className="flex justify-between gap-3 text-sm text-zinc-400"><span>{career?'Kariyer Rotası':`Karışık Harfler · ${labels[state.difficulty||'easy']}`}</span><button onClick={()=>finished?onExit():setConfirmLeave(true)}>Odadan çık</button></div>
@@ -61,5 +63,5 @@ export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;
     {confirmLeave&&!finished&&<div className="rounded-lg border border-neon-yellow/30 p-4 space-y-3"><p className="text-sm">Oyun açıldıktan sonra çıkmak mağlubiyet sayılır. Öncesinde oda puansız kapanır.</p><button disabled={busy} onClick={()=>void act('leave')} className="mr-5 text-neon-yellow">Çıkışı onayla</button><button onClick={()=>setConfirmLeave(false)}>Vazgeç</button></div>}
     {finished&&<div className="rounded-xl border border-pitch-border p-5 text-center space-y-4" aria-live="polite"><h2 className="text-3xl font-black text-neon-green">{state.status==='void'?'Puan değişmedi':state.won?'Kazandın! +3 puan':'Rakibin kazandı'}</h2>{state.answer&&<p className="text-2xl font-bold">{state.answer}</p>}<p className="text-sm text-zinc-400">{state.reason}</p>{career&&!!state.career?.length&&<div className="space-y-3 text-left"><CareerRoute stages={state.career} total={state.career.length}/><p className="text-xs text-zinc-500">Kaynakta yer alan A takım kulüp dönemleri; kiralık dönemlerde yıllar örtüşebilir. {state.careerSource&&<a href={state.careerSource} target="_blank" rel="noreferrer" className="underline">Kariyer kaynağı</a>}</p></div>}{state.opponent&&<button disabled={busy} className={button} onClick={()=>void act('rematch')}>Aynı rakiple tekrar oyna</button>}<button className="block mx-auto text-sm text-zinc-400" onClick={onExit}>Lobiye dön</button></div>}
     {feedback&&<p role="status" className="text-neon-cyan text-sm">{feedback}</p>}{error&&<p role="alert" className="text-neon-yellow text-sm">{error}</p>}
-  </section>;
+  {connectionError&&<p role="status" className="text-sm text-neon-yellow">{connectionError}</p>}</section>;
 }

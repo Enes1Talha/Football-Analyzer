@@ -7,6 +7,8 @@ import useRoomClock from './useRoomClock';
 const primary='rounded-lg bg-neon-green px-5 py-3 font-bold text-black disabled:opacity-40';
 export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;onExit:()=>void;onNext:(room:RoomState)=>void}) {
  const [state,setState]=useState(initial),[error,setError]=useState(''),[busy,setBusy]=useState(false),[leave,setLeave]=useState(false);
+ const [connectionError,setConnectionError]=useState('');
+ const pending=useRef(false);
  const latest=useRef(initial.serverMs||0);
  const finished=state.status==='finished'||state.status==='void';
  const now=useRoomClock(state,!finished);
@@ -19,14 +21,14 @@ export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;on
   setState(old=>old.status==='finished'||old.status==='void'?old:next);
  }
  useEffect(()=>{if(finished)return;let active=true;let timer:ReturnType<typeof setTimeout>;
-  async function poll(){try{const next=await roomAction('state',initial.code);if(active)accept(next);}catch(e){if(active)setError((e as Error).message);}if(active)timer=setTimeout(poll,250);}
+  async function poll(){try{const next=await roomAction('state',initial.code);if(active){accept(next);setConnectionError('');}}catch(e){if(active)setConnectionError('Bağlantı bekleniyor. Oda kodun korundu; otomatik yeniden deneniyor.');}if(active)timer=setTimeout(poll,250);}
   void poll();
   return()=>{active=false;clearTimeout(timer);};
  },[initial.code,finished]);
  useEffect(()=>{setError('');},[state.round]);
- async function act(action:string,value=''){
+ async function act(action:string,value=''){if(pending.current)return;pending.current=true;
   setBusy(true);setError('');try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)setError('Bu oyuncu değil. Tekrar dene.');}
-  catch(e){setError((e as Error).message);}finally{setBusy(false);}
+  catch(e){setError((e as Error).message);}finally{pending.current=false;setBusy(false);}
  }
  return <section className="card-glow p-5 sm:p-8 space-y-5">
   <div className="flex justify-between gap-4"><h2 className="text-xl font-bold">Kariyer Rotası</h2><button className="text-sm text-zinc-400" onClick={()=>finished?onExit():setLeave(true)}>Odadan çık</button></div>
@@ -52,5 +54,5 @@ export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;on
   {finished&&<div className="flex flex-wrap gap-4">{state.opponent&&<button className={primary} disabled={busy} onClick={()=>void act('rematch')}>Yeni maç · Skorlar sıfırlanır</button>}<button onClick={onExit}>Lobiye dön</button></div>}
   {leave&&!finished&&<div className="space-y-3 border border-neon-yellow/30 rounded-lg p-4"><p className="text-sm">Başlamış maçı bırakmak, tur arasında da olsan mağlubiyet sayılır.</p><button className="text-neon-yellow mr-4" disabled={busy} onClick={()=>void act('leave')}>Maçı bırak</button><button onClick={()=>setLeave(false)}>Devam et</button></div>}
   {error&&<p role="alert" className="text-sm text-neon-yellow">{error}</p>}
- </section>;
+ {connectionError&&<p role="status" className="text-sm text-neon-yellow">{connectionError}</p>}</section>;
 }
