@@ -34,11 +34,11 @@ export default function SoloCareer({onBack,onActive}:{onBack:()=>void;onActive:(
    <CareerRoute stages={phase==='result'?trail.stages:trail.stages.slice(0,revealed)} total={trail.stages.length}/>
    {phase==='playing'?<>
     <p className="font-bold text-neon-green">{careerPoints(trail.stages.length,revealed)===0?'Puan kalmadı · Oyuncuyu bulmaya devam et':`Şimdi bilirsen +${careerPoints(trail.stages.length,revealed)} puan`}</p>
-    <CareerPlayerPicker key={trail.id} id="career-solo-answer" onSelect={playerId=>{if(finished.current)return;if(playerId===trail.id)finish(true);else setFeedback('Bu oyuncu değil. Tekrar seç veya bir ipucu aç.');}}/>
+    <CareerPlayerPicker key={trail.id} id="career-solo-answer" feedback={feedback} onEdit={()=>setFeedback('')} onSelect={playerId=>{if(finished.current)return;if(playerId===trail.id)finish(true);else setFeedback('Başka bir oyuncu dene veya bir ipucu aç.');}}/>
     <div className="flex flex-wrap gap-3"><button disabled={revealed>=trail.stages.length} className={`${secondary} disabled:opacity-40`} onClick={()=>setRevealed(n=>Math.min(n+1,trail.stages.length))}>{revealed>=trail.stages.length?'Tüm kulüpler açık':revealed===trail.stages.length-1?'Tüm rotayı aç · 0 puan':careerPoints(trail.stages.length,revealed)===0?'Sonraki kulübü aç · 0 puan':`Sonraki kulübü aç · ${careerPoints(trail.stages.length,revealed+1)} puana düşer`}</button><button className={secondary} onClick={()=>finish(false)}>Pas geç · Cevabı gör</button></div>
    </>:<div className="space-y-3"><p className="text-neon-cyan">{won?`Doğru cevap! +${careerPoints(trail.stages.length,revealed)} puan`:'Pas · 0 puan'}</p><h3 className="text-2xl font-bold">{trail.playerName}</h3><p className="text-xs text-zinc-500">{trail.note} <a href={trail.source} target="_blank" rel="noreferrer" className="underline">Kariyer kaynağı</a></p><button onClick={begin} className={`${primary} w-full`}>Sonraki oyuncu</button></div>}
   </>}
-  {feedback&&<p role="status" className="text-sm text-neon-cyan">{feedback}</p>}
+
   {confirm?<div className="space-y-3"><p className="text-sm text-zinc-400">Turu bırakmak serini sıfırlar.</p><button onClick={back} className={secondary}>Turu bırak</button><button onClick={()=>setConfirm(false)} className="ml-4 text-sm">Devam et</button></div>:<button onClick={()=>finished.current?back():setConfirm(true)} className="text-sm text-zinc-400">Oyun seçimine dön</button>}
   <p className="text-xs text-zinc-500">{stats.points} antrenman puanı · {stats.correct} doğru / {stats.played} tur · Rekorlar bu tarayıcıda saklanır. Arkadaş maçlarının puanını etkilemez.</p>
   {warning&&<p role="alert" className="text-xs text-neon-yellow">{warning}</p>}
