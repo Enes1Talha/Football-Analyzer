@@ -1,4 +1,5 @@
 "use client";
+import AnswerFeedback from "./AnswerFeedback";
 import { useEffect, useRef, useState } from "react";
 import { players, searchPlayers, resolveClub } from "../../../football-analyzer-mobile/game/data";
 import { roomAction, RoomState } from "@/lib/game";
@@ -15,6 +16,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
  const pending=useRef(false);
   const [team, setTeam] = useState(initial.team || "");
   const [query, setQuery] = useState("");
+  const [dismissed,setDismissed]=useState(false);
   const [error, setError] = useState("");
   const [feedback, setFeedback] = useState("");
   const [busy, setBusy] = useState(false);
@@ -43,7 +45,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     void poll();
     return () => { active = false; clearTimeout(timer); };
   }, [initial.code, finished]);
-  useEffect(()=>{setTeam("");setQuery("");setFeedback("");setConfirmLeave(false);},[state.round]);
+  useEffect(()=>{setTeam("");setQuery("");setDismissed(false);setFeedback("");setConfirmLeave(false);},[state.round]);
   async function act(action: string, value = "") {
     if(pending.current)return; pending.current=true;
     setBusy(true); setError("");
@@ -55,7 +57,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     } catch (e) { setError((e as Error).message); }
     finally { pending.current=false; setBusy(false); }
   }
-  const suggestions = searchPlayers(query);
+  const suggestions = dismissed?[]:searchPlayers(query);
   const open = Boolean(state.opponentTeam) && (remaining === 0 || state.remaining === 0);
   return <section className="card-glow p-5 sm:p-8 space-y-6">
     <div className="flex justify-between gap-4 font-mono text-xs text-zinc-400">
@@ -93,10 +95,11 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     {open && <div className="text-center space-y-3"><h2 className="text-2xl font-black">{state.team}</h2><p className="text-neon-cyan">×</p><h2 className="text-2xl font-black">{state.opponentTeam}</h2></div>}
     {open && !finished && !state.roundDone && <>
       <label htmlFor="answer" className="block text-sm">İki takımda da oynamış futbolcuyu ilk sen bul</label>
-      <input id="answer" className={input} value={query} onChange={(e) => { setQuery(e.target.value); setFeedback(""); }} placeholder="Futbolcu adı" />
-      {suggestions.map((player) => <button key={player.id} disabled={busy} className="block w-full text-left rounded-lg bg-pitch-muted p-3 disabled:opacity-40" onClick={() => void act("answer", player.id)}>{player.name}</button>)}
-      {query.length >= 2 && suggestions.length === 0 && <p className="text-zinc-400">Bu isim henüz oyuncu havuzunda yok.</p>}
-      <p role="status" className="text-neon-yellow text-sm">{feedback}</p>
+      <input id="answer" aria-invalid={!!feedback} aria-describedby={feedback?"clubs-feedback":undefined} className={`${input} ${feedback?"answer-wrong":""}`} value={query} onChange={(e) => { setQuery(e.target.value); setFeedback("");setDismissed(false); }} placeholder="Futbolcu adı" />
+      {feedback&&<AnswerFeedback id="clubs-feedback" message={feedback} disabled={busy} onRetry={()=>{setQuery("");setFeedback("");setDismissed(false);document.getElementById("answer")?.focus();}}/>}
+      {suggestions.map((player) => <button key={player.id} disabled={busy} className="block w-full text-left rounded-lg bg-pitch-muted p-3 disabled:opacity-40" onClick={() => {setQuery(player.name);setDismissed(true);void act("answer", player.id);}}>{player.name}</button>)}
+      {!dismissed && query.length >= 2 && suggestions.length === 0 && <p className="text-zinc-400">Bu isim henüz oyuncu havuzunda yok.</p>}
+
       <button onClick={() => setConfirmLeave(true)} className="text-sm text-zinc-400">Pes et</button>
     </>}
     {state.roundDone&&!finished&&<div className="rounded-xl border border-neon-cyan/30 p-5 space-y-3 text-center"><h2 className="text-xl font-bold text-neon-green">{state.roundWon?"Turu kazandın!":"Rakibin turu kazandı"}</h2><p>{state.answer}</p><button className={button} disabled={busy||state.ready} onClick={()=>void act("next_round",String(state.round))}>{state.ready?"Rakibin bekleniyor…":"Sonraki tur"}</button><p className="text-xs text-zinc-400">İkiniz de devam edince yeni takımlar seçilir.</p></div>}

@@ -156,3 +156,10 @@
 /* Shared, decorative game symbols in both solo and friend selectors. */
 .game-icon { color: #39ff14; opacity: .55; transition: opacity .15s, filter .15s; }
 .game-icon-selected { opacity: 1; filter: drop-shadow(0 0 5px #39ff1480); }
+
+.neon-text-red { color: #ff416b; text-shadow: 0 0 5px #ff0044, 0 0 16px #ff004480; }
+.answer-feedback, .answer-wrong {
+  border-color: #ff0044 !important;
+  background-color: #ff004412;
+  box-shadow: 0 0 8px #ff004455, inset 0 0 12px #ff004412;
+}
