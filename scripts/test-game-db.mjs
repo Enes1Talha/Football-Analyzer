@@ -465,4 +465,46 @@ await db.exec('reset role');assert.equal((await db.query('select status from pub
 await db.exec('set role anon');await assert.rejects(db.query("select public.game_session('create','','','',null)"),/permission denied/);
 await db.exec('set role authenticated');await assert.rejects(db.query('select * from public.game_sessions'),/permission denied/);
 console.log('PASS: three-round club match, single match result, hidden selections, invalid-pair retry, stable room code, mutual switch/rematch consent, all four games, history preservation and stale/non-member rejection.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612020001_solo_daily_rankings.sql',migrations),'utf8'));
+async function solo(kind,action='state',day='',answer=''){return (await db.query('select public.game_solo_daily($1,$2,$3,$4) as data',[kind,action,day,answer])).rows[0].data;}
+async function soloBoard(kind,period='week'){return (await db.query('select public.game_solo_board($1,$2) as data',[kind,period])).rows[0].data;}
+await as(0);
+assert.equal((await solo('clubs')).points,(await daily()).points);
+for(const kind of ['career','anagram','more_less']) {
+ const initial=await solo(kind);assert.equal(initial.started,false);assert.equal(initial.question,null);
+ await assert.rejects(solo(kind,'start','2000-01-01'),/Yeni gün/);
+ await assert.rejects(solo(kind,'answer',initial.day,'A'),/Önce/);
+ const started=await solo(kind,'start',initial.day);assert.equal(started.started,true);
+ const wire=JSON.stringify(started.question);assert.ok(!wire.includes('correctAnswer'));assert.ok(!wire.includes('playerName'));assert.ok(!wire.includes('valueA'));assert.ok(!wire.includes('aliases'));
+ await as(1);const other=await solo(kind,'start',initial.day);assert.deepEqual(other.question,started.question);
+ await db.exec('reset role');const q=(await db.query('select question from public.game_solo_daily_questions where day=$1 and kind=$2',[initial.day,kind])).rows[0].question;
+ await as(0);
+ if(kind==='career') {
+  assert.equal(started.availablePoints,100);
+  const hint=await solo(kind,'hint',initial.day);assert.equal(hint.question.stages.length,3);assert.equal(hint.availablePoints,q.stages.length===3?0:80);
+  const right=await solo(kind,'answer',initial.day,q.id);assert.equal(right.correct,true);assert.equal(right.points,hint.availablePoints);
+  await as(1);for(let i=2;i<q.stages.length;i++)await solo(kind,'hint',initial.day);
+  const all=await solo(kind,'answer',initial.day,q.id);assert.equal(all.points,0);assert.equal(all.correct,true);
+ } else if(kind==='anagram') {
+  const right=await solo(kind,'answer',initial.day,q.word);assert.equal(right.points,100);
+  await db.exec('reset role');await db.query("update public.game_solo_daily_entries set started_at=clock_timestamp()-interval '21 seconds' where user_id=$1 and kind='anagram'",[users[1]]);
+  await as(1);const expired=await solo(kind,'answer',initial.day,q.word);assert.equal(expired.points,0);assert.equal(expired.completed,true);
+ } else {
+  await assert.rejects(solo(kind,'answer',initial.day,'invalid'),/Geçerli/);
+  assert.equal((await solo(kind,'answer',initial.day,q.correctAnswer)).points,100);
+  await as(1);assert.equal((await solo(kind,'answer',initial.day,q.correctAnswer)).points,100);
+ }
+ await as(0);const result=await solo(kind);assert.equal(result.completed,true);
+ assert.equal((await solo(kind,'pass',initial.day)).points,result.points);assert.equal((await solo(kind,'start',initial.day)).points,result.points);
+ const board=await soloBoard(kind);assert.equal(board.me.points,result.points);assert.equal(board.me.played,1);assert.equal(board.participants,2);
+ assert.equal((await soloBoard(kind,'day')).me.points,result.points);assert.equal((await soloBoard(kind,'previous')).participants,0);
+ if(kind==='more_less'){assert.equal(board.rows[0].rank,1);assert.equal(board.rows[1].rank,1);}
+ assert.ok(!JSON.stringify(board).includes(users[0]));
+}
+await db.exec('reset role');await db.exec('set role anon');
+await assert.rejects(solo('clubs'),/permission denied/);await assert.rejects(soloBoard('clubs'),/permission denied/);
+await as(0);for(const table of ['game_solo_daily_questions','game_solo_daily_entries'])await assert.rejects(db.query('select * from public.'+table),/permission denied/);
+await assert.rejects(soloBoard('invalid'),/Geçersiz/);
+console.log('PASS: four-game daily competition, private snapshots, immutable results, career hint scores, server anagram expiry, separate daily/weekly rankings, shared ranks and anonymous denial.');
 await db.close();
