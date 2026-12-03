@@ -507,4 +507,24 @@ await assert.rejects(solo('clubs'),/permission denied/);await assert.rejects(sol
 await as(0);for(const table of ['game_solo_daily_questions','game_solo_daily_entries'])await assert.rejects(db.query('select * from public.'+table),/permission denied/);
 await assert.rejects(soloBoard('invalid'),/Geçersiz/);
 console.log('PASS: four-game daily competition, private snapshots, immutable results, career hint scores, server anagram expiry, separate daily/weekly rankings, shared ranks and anonymous denial.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612030001_group_daily_games.sql',migrations),'utf8'));
+async function groupDaily(action='board',code='',value='',game='clubs',previous=false){return (await db.query('select public.game_group_daily($1,$2,$3,$4,$5) as data',[action,code,value,game,previous])).rows[0].data;}
+await as(0);const dailyLeague=await groupDaily('create','','Daily test','career');
+assert.equal(dailyLeague.game,'career');assert.equal(dailyLeague.board[0].points,0);
+await as(1);await groupDaily('join',dailyLeague.code,'','career');
+await as(2);await assert.rejects(groupDaily('board',dailyLeague.code),/üyesi/);
+await db.exec('reset role');await db.query("update public.game_group_members set joined_at=clock_timestamp()-interval '1 day' where group_code=$1",[dailyLeague.code]);
+await as(0);
+for(const game of ['clubs','anagram','career','more_less']) {
+ const board=await groupDaily('board',dailyLeague.code,'',game);
+ assert.equal(board.board.length,2);assert.equal(board.game,game);
+ const own=board.board.find(p=>p.id===users[0]);const general=await soloBoard(game);
+ assert.equal(own.points,general.me.points);
+ const old=await groupDaily('board',dailyLeague.code,'',game,true);assert.ok(old.board.every(p=>p.points===0));
+}
+const tied=await groupDaily('board',dailyLeague.code,'','more_less');assert.equal(tied.board[0].rank,tied.board[1].rank);
+await assert.rejects(groupDaily('board',dailyLeague.code,'','invalid'),/Geçersiz/);
+await db.exec('reset role');await db.exec('set role anon');await assert.rejects(groupDaily('board',dailyLeague.code),/permission denied/);
+console.log('PASS: friend daily leagues for all four games, membership isolation, join-time boundary, separate points, shared ranks and previous week.');
 await db.close();
