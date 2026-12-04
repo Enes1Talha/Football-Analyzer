@@ -1,4 +1,5 @@
 "use client";
+import RoomAtmosphere from "./RoomAtmosphere";
 import RoomGames from "./RoomGames";
 import GameIcon from "./GameIcon";
 import { useCallback, useEffect, useState } from "react";
@@ -17,12 +18,13 @@ import DifficultyPicker, {type GameDifficulty} from './DifficultyPicker';
 const input = "w-full rounded-lg border border-pitch-border bg-pitch-dark p-3 text-white focus:outline-none focus:ring-1 focus:ring-neon-green";
 const button = "rounded-lg bg-neon-green p-3 font-bold text-black disabled:opacity-40";
 
-export default function GameLobby() {
+export default function GameLobby({onActive}:{onActive?:(active:boolean)=>void}) {
   const [user, setUser] = useState<User | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [dashboard, setDashboard] = useState<GameDashboard | null>(null);
   const [details, setDetails] = useState<PlayerDetails | null>(null);
   const [room, setRoom] = useState<RoomState | null>(null);
+  useEffect(()=>{onActive?.(!!room);},[!!room,onActive]);
   const [mode, setMode] = useState<"login" | "signup" | "reset" | "recovery">("login");
   const [tab, setTab] = useState<"play" | "rivals" | "leaderboard" | "history" | "profile" | "groups">("play");
   const [email, setEmail] = useState("");
@@ -113,12 +115,13 @@ export default function GameLobby() {
   const profile = dashboard?.profile;
   const level = levelFor(profile?.wins || 0);
   if (!loaded) return <p className="text-zinc-400">Oturum kontrol ediliyor…</p>;
+  function openRoom(next:RoomState) { setRoom(next); history.replaceState(null,"","/oyna?room="+next.code); }
   function exitRoom() {
-    setRoom(null); setCode(""); setJoining(false); history.replaceState(null, "", "/oyna"); void refresh();
+    const league=room?.league; setRoom(null); setCode(""); setJoining(false); if(league)setTab("groups"); history.replaceState(null, "", league?"/oyna?group="+league.code:"/oyna"); void refresh();
   }
   if(room&&user) {
     const Duel=room.gameKind==='more_less'?MoreLessDuel:room.careerMatch?CareerDuel:AnagramDuel;
-    return <div className="space-y-4">{(room.gameKind==='anagram'||room.gameKind==='career'||room.gameKind==='more_less')?<Duel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>:<RankedDuel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>}<RoomGames key={'session-'+room.code+'-'+room.matchId} initial={room} onNext={setRoom}/></div>;
+    return <div className="room-stage space-y-4"><RoomAtmosphere room={room} username={profile?.username||username}/>{(room.gameKind==='anagram'||room.gameKind==='career'||room.gameKind==='more_less')?<Duel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>:<RankedDuel key={room.matchId||room.code} initial={room} onExit={exitRoom} onNext={next=>{setRoom(next);history.replaceState(null,'','/oyna?room='+next.code);}}/>}<RoomGames key={'session-'+room.code+'-'+room.matchId} initial={room} onNext={openRoom} onState={next=>setRoom(old=>old&&old.matchId===next.matchId&&(next.serverMs||0)>=(old.serverMs||0)?next:old)}/></div>;
   }
 
   return <div className="space-y-5">
@@ -154,7 +157,7 @@ export default function GameLobby() {
       <nav aria-label="Oyuncu menüsü" className="grid grid-cols-3 sm:grid-cols-6 gap-2">
         {([['play','Oyna'],['rivals','Arkadaş rekabeti'],['groups','Arkadaş ligi'],['leaderboard','Sıralama'],['history','Geçmiş'],['profile','Profilim']] as const).map(([id,label]) => <button key={id} aria-pressed={tab===id} onClick={() => { setTab(id); void refresh(); }} className={`min-w-0 rounded-lg px-2 py-3 text-xs sm:text-sm ${tab===id ? 'bg-neon-green text-black font-bold' : 'bg-pitch-dark text-zinc-400'}`}>{label}</button>)}
       </nav>
-      {tab==='groups'&&<FriendGroups userId={user.id}/>}
+      {tab==='groups'&&<FriendGroups userId={user.id} onEnter={openRoom}/>}
       {tab==='profile' && (details ? <ProfileEditor key={user.id} details={details} email={user.email} onSaved={(saved) => { setDetails(saved); setDashboard((previous) => previous && ({ ...previous, profile: previous.profile && { ...previous.profile, username: saved.username } })); void refresh(); }} /> : <section className="card-glow p-5"><p className="text-zinc-400">Profil bilgileri henüz yüklenemedi.</p><button className={`${button} mt-3`} onClick={() => void refresh()}>Tekrar dene</button></section>)}
       {tab==='play' && <section className="card-glow p-6 space-y-5">
         <h2 className="text-xl font-bold">Hangi oyunu oynayalım?</h2>

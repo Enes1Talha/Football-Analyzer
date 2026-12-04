@@ -467,6 +467,7 @@ await db.exec('set role authenticated');await assert.rejects(db.query('select * 
 console.log('PASS: three-round club match, single match result, hidden selections, invalid-pair retry, stable room code, mutual switch/rematch consent, all four games, history preservation and stale/non-member rejection.');
 await db.exec('reset role');
 await db.exec(readFileSync(new URL('202612020001_solo_daily_rankings.sql',migrations),'utf8'));
+await db.exec(readFileSync(new URL('202612050002_daily_question_visibility.sql',migrations),'utf8'));
 async function solo(kind,action='state',day='',answer=''){return (await db.query('select public.game_solo_daily($1,$2,$3,$4) as data',[kind,action,day,answer])).rows[0].data;}
 async function soloBoard(kind,period='week'){return (await db.query('select public.game_solo_board($1,$2) as data',[kind,period])).rows[0].data;}
 await as(0);
@@ -476,7 +477,7 @@ for(const kind of ['career','anagram','more_less']) {
  await assert.rejects(solo(kind,'start','2000-01-01'),/Yeni gün/);
  await assert.rejects(solo(kind,'answer',initial.day,'A'),/Önce/);
  const started=await solo(kind,'start',initial.day);assert.equal(started.started,true);
- const wire=JSON.stringify(started.question);assert.ok(!wire.includes('correctAnswer'));assert.ok(!wire.includes('playerName'));assert.ok(!wire.includes('valueA'));assert.ok(!wire.includes('aliases'));
+ const wire=JSON.stringify(started.question);assert.ok(!wire.includes('correctAnswer'));assert.ok(!wire.includes('playerName'));assert.ok(!wire.includes('valueA'),wire);assert.ok(!wire.includes('aliases'));
  await as(1);const other=await solo(kind,'start',initial.day);assert.deepEqual(other.question,started.question);
  await db.exec('reset role');const q=(await db.query('select question from public.game_solo_daily_questions where day=$1 and kind=$2',[initial.day,kind])).rows[0].question;
  await as(0);
@@ -527,4 +528,28 @@ const tied=await groupDaily('board',dailyLeague.code,'','more_less');assert.equa
 await assert.rejects(groupDaily('board',dailyLeague.code,'','invalid'),/Geçersiz/);
 await db.exec('reset role');await db.exec('set role anon');await assert.rejects(groupDaily('board',dailyLeague.code),/permission denied/);
 console.log('PASS: friend daily leagues for all four games, membership isolation, join-time boundary, separate points, shared ranks and previous week.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612050001_league_rooms.sql',migrations),'utf8'));
+const leagueRoom=async(action='list',kind='clubs')=>(await db.query('select public.game_group_room($1,$2,$3,$4) as x',[action,dailyLeague.code,kind,'easy'])).rows[0].x;
+await as(0);const lr=await leagueRoom('create');
+assert.equal(lr.league.code,dailyLeague.code);
+assert.equal((await leagueRoom('create')).code,lr.code);
+assert.ok((await leagueRoom()).rooms.some(r=>r.code===lr.code&&r.mine&&r.available));
+await as(2);await assert.rejects(leagueRoom(),/lige katıl/);
+await assert.rejects(session('join',lr),/lige katıl/);
+await assert.rejects(rpc('join',lr.matchId),/lige katıl/);
+await assert.rejects(db.query("select public.game_session_before_leagues('join',$1)",[lr.code]),/permission denied/);
+await assert.rejects(db.query("select public.game_room_before_leagues('join',$1)",[lr.matchId]),/permission denied/);
+await as(1);let lg=await session('join',lr);assert.equal(lg.league.code,dailyLeague.code);
+assert.equal((await leagueRoom()).rooms.find(r=>r.code===lr.code).available,false);
+await as(0);const proposed=await session('propose_game',lr,'anagram:easy');
+await as(1);lg=await session('accept_game',lg,proposed.proposal.id);
+assert.equal(lg.code,lr.code);assert.equal(lg.gameKind,'anagram');assert.equal(lg.league.code,dailyLeague.code);
+assert.equal((await leagueRoom()).rooms.find(r=>r.code===lr.code).kind,'anagram');
+await as(2);await assert.rejects(rpc('join',lg.matchId),/lige katıl/);
+await as(1);await session('leave',lg);
+assert.ok(!(await leagueRoom()).rooms.some(r=>r.code===lr.code));
+await as(0);const normal=await session('create');assert.equal(normal.league,null);await session('leave',normal);
+await db.exec('reset role');await db.exec('set role anon');await assert.rejects(leagueRoom(),/permission denied/);
+console.log('PASS: league rooms, membership gates including legacy RPC, re-entry, room reuse, game switching and private tables.');
 await db.close();

@@ -20,6 +20,6 @@ export default function PlayModes() {
   {mode==='solo'&&<SoloGame onActive={setActive}/>}
   {!active&&mode!=='daily'&&<button onClick={()=>setMode('daily')} className="w-full rounded-xl border border-neon-cyan/40 p-4 text-left"><span className="block font-bold text-neon-cyan">Günlük yarış ve sıralama →</span><span className="text-sm text-zinc-400">Dört oyun · Günlük puan · Haftalık rekabet</span></button>}
   {mode==='daily'&&<DailyChallenge onLogin={()=>setMode('friends')}/>}
-  <div hidden={mode!=='friends'}><GameLobby/></div>
+  <div hidden={mode!=='friends'}><GameLobby onActive={setActive}/></div>
  </div>;
 }

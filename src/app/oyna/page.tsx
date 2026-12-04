@@ -12,11 +12,11 @@ export default function PlayPage() {
       </nav>
     </header>
     <div className="max-w-5xl mx-auto px-4 py-5 sm:px-6 sm:py-10 space-y-5">
-      <div className="flex items-center gap-4 sm:gap-6">
+      <div className="play-intro flex items-center gap-4 sm:gap-6">
         <GameMark className="h-16 w-[88px] sm:h-24 sm:w-32 shrink-0" />
         <div><p className="text-xs uppercase tracking-[0.2em] text-neon-cyan mb-2">Dört oyun. Tek tutku.</p><h1 className="text-2xl sm:text-4xl font-black tracking-tight leading-tight">Son düdük <span className="text-neon-green">senden.</span></h1></div>
       </div>
-      <p className="text-zinc-400 text-sm">Tek başına rekorunu kır veya arkadaşına meydan oku.</p>
+      <p className="play-intro text-zinc-400 text-sm">Tek başına rekorunu kır veya arkadaşına meydan oku.</p>
       <PlayModes />
     </div>
   </main>;

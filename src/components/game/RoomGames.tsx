@@ -3,12 +3,13 @@ import {useEffect,useRef,useState} from 'react';
 import {roomAction,type RoomState} from '@/lib/game';
 import GameIcon from './GameIcon';
 const games=[['clubs','İki Kulüp, Bir İsim'],['anagram','Karışık Harfler'],['career','Kariyer Rotası'],['more_less','Hangisi Daha Fazla?']] as const;
-export default function RoomGames({initial,onNext}:{initial:RoomState;onNext:(room:RoomState)=>void}){
+export default function RoomGames({initial,onNext,onState}:{initial:RoomState;onNext:(room:RoomState)=>void;onState?:(room:RoomState)=>void}){
  const [state,setState]=useState(initial),[error,setError]=useState(''),[busy,setBusy]=useState(false),[expanded,setExpanded]=useState(false),[difficulty,setDifficulty]=useState('medium');
  const pending=useRef(false);
+ const stateCallback=useRef(onState);stateCallback.current=onState;
  const callback=useRef(onNext);callback.current=onNext;
  useEffect(()=>{let alive=true;let timer:ReturnType<typeof setTimeout>;
-  async function poll(){try{const next=await roomAction('state',initial.code);if(alive){if(next.matchId!==initial.matchId){callback.current(next);return;}setState(old=>(next.serverMs||0)<(old.serverMs||0)?old:next);setError('');}}catch(e){if(alive)setError((e as Error).message);}if(alive)timer=setTimeout(poll,1000);}
+  async function poll(){try{const next=await roomAction('state',initial.code);if(alive){if(next.matchId!==initial.matchId){callback.current(next);return;}setState(old=>(next.serverMs||0)<(old.serverMs||0)?old:next);stateCallback.current?.(next);setError('');}}catch(e){if(alive)setError((e as Error).message);}if(alive)timer=setTimeout(poll,1000);}
   void poll();return()=>{alive=false;clearTimeout(timer);};
  },[initial.code,initial.matchId]);
  const finished=state.status==='finished'||state.status==='void';

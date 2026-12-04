@@ -1,17 +1,19 @@
 "use client";
 import {useEffect,useRef,useState} from 'react';
+import LeagueRooms from './LeagueRooms';
+import type {RoomState} from '@/lib/game';
 import {supabase} from '@/lib/supabase';
 type Kind='daily'|'clubs'|'anagram'|'career'|'more_less';
 interface Group {code:string;name:string}
 interface Board {groups:Group[];code:string;name:string;weekStart:string;weekEnd:string;board:{id:string;username:string;rank:number;points:number;played:number;wins:number;losses:number}[]}
 const button='rounded-lg bg-neon-green px-4 py-3 font-bold text-black disabled:opacity-40';
 const input='w-full rounded-lg border border-pitch-border bg-pitch-dark p-3';
-export default function FriendGroups({userId}:{userId:string}){
+export default function FriendGroups({userId,onEnter}:{userId:string;onEnter:(room:RoomState)=>void}){
  const [groups,setGroups]=useState<Group[]>([]),[code,setCode]=useState(''),[invite,setInvite]=useState(''),[name,setName]=useState(''),[kind,setKind]=useState<Kind>('daily'),[previous,setPrevious]=useState(false),[board,setBoard]=useState<Board|null>(null),[error,setError]=useState(''),[notice,setNotice]=useState(''),[busy,setBusy]=useState(false);
  const [dailyGame,setDailyGame]=useState<'clubs'|'anagram'|'career'|'more_less'>('clubs');
  const request=useRef(0);
  useEffect(()=>{const shared=new URLSearchParams(location.search).get('group');if(shared)setInvite(shared.toUpperCase());let active=true;
-  void supabase.rpc('game_group').then(({data,error})=>{if(!active)return;if(error)setError(error.message);else{setGroups(data.groups);if(data.groups.length)setCode(data.groups[0].code);}});return()=>{active=false;};},[]);
+  void supabase.rpc('game_group').then(({data,error})=>{if(!active)return;if(error)setError(error.message);else{setGroups(data.groups);if(data.groups.length)setCode(data.groups.some((g:Group)=>g.code===shared?.toUpperCase())?shared!.toUpperCase():data.groups[0].code);}});return()=>{active=false;};},[]);
  useEffect(()=>{if(!code){setBoard(null);return;}let active=true;
   async function refresh(){const id=++request.current;const result=await supabase.rpc(kind==='daily'?'game_group_daily':'game_group',{p_action:'board',p_code:code,...(kind==='daily'?{p_game:dailyGame}:{p_kind:kind}),p_previous:previous});if(!active||id!==request.current)return;if(result.error)setError(result.error.message);else{setBoard(result.data);setGroups(result.data.groups);setError('');}}
   setBoard(null);void refresh();const timer=setInterval(()=>{if(document.visibilityState==='visible')void refresh();},30000);
@@ -22,6 +24,7 @@ export default function FriendGroups({userId}:{userId:string}){
   <div><h2 className="text-xl font-bold">Arkadaş ligi</h2><p className="mt-2 text-sm text-zinc-400">Grubunu kur, kodu arkadaşlarına gönder. Her pazartesi yeni hafta başlar; geçen haftanın tablosu da burada kalır.</p></div>
   <div className="grid sm:grid-cols-2 gap-4"><form className="space-y-2" onSubmit={e=>{e.preventDefault();void act('create');}}><label htmlFor="group-name" className="text-sm">Yeni grup</label><input id="group-name" className={input} minLength={3} maxLength={32} required value={name} onChange={e=>setName(e.target.value)} placeholder="Örn. Halı Saha Ekibi"/><button className={button} disabled={busy}>Grup kur</button></form><form className="space-y-2" onSubmit={e=>{e.preventDefault();void act('join');}}><label htmlFor="group-invite" className="text-sm">Grup koduyla katıl</label><input id="group-invite" className={`${input} uppercase`} maxLength={8} pattern="[A-Za-z0-9]{8}" required value={invite} onChange={e=>setInvite(e.target.value.toUpperCase())} placeholder="8 karakterlik kod"/><button className={button} disabled={busy}>Gruba katıl</button></form></div>
   {!!groups.length&&<><label htmlFor="selected-group" className="block text-sm">Grubun</label><select id="selected-group" className={input} value={code} onChange={e=>setCode(e.target.value)}>{groups.map(g=><option key={g.code} value={g.code}>{g.name}</option>)}</select><div className="flex flex-wrap gap-3 items-center"><span className="font-mono text-neon-cyan">Grup kodu: {code}</span><button className="text-sm text-neon-cyan" onClick={async()=>{try{await navigator.clipboard.writeText(`${location.origin}/oyna?group=${code}`);setNotice('Davet bağlantısı kopyalandı.');}catch{setNotice('Kodu ekrandan kopyalayabilirsin.');}}}>Davet bağlantısını kopyala</button></div>
+   <LeagueRooms key={code} code={code} onEnter={onEnter}/>
    <div className="flex flex-wrap gap-2">{([['daily','Günlük yarışlar'],['clubs','İki Kulüp · Maçlar'],['anagram','Harfler · Maçlar'],['career','Kariyer · Maçlar'],['more_less','Daha Fazla · Maçlar']] as const).map(([id,label])=><button key={id} aria-pressed={kind===id} onClick={()=>setKind(id)} className={`rounded-lg px-3 py-2 text-sm ${kind===id?'bg-neon-green text-black':'bg-pitch-dark text-zinc-400'}`}>{label}</button>)}</div>
    {kind==='daily'&&<div className="space-y-2"><p className="text-sm text-zinc-400">Günlük yarış oyunu</p><div className="grid grid-cols-2 gap-2">{([['clubs','İki Kulüp, Bir İsim'],['anagram','Karışık Harfler'],['career','Kariyer Rotası'],['more_less','Hangisi Daha Fazla?']] as const).map(([id,label])=><button key={id} aria-pressed={dailyGame===id} onClick={()=>setDailyGame(id)} className={`rounded-lg border p-3 text-sm ${dailyGame===id?'border-neon-green text-neon-green':'border-pitch-border text-zinc-400'}`}>{label}</button>)}</div><a href="/oyna?daily=1" className="inline-block text-sm text-neon-cyan">Günlük yarışa git →</a></div>}
    <div className="flex gap-4 text-sm"><button aria-pressed={!previous} className={!previous?'text-neon-cyan':'text-zinc-400'} onClick={()=>setPrevious(false)}>Bu hafta</button><button aria-pressed={previous} className={previous?'text-neon-cyan':'text-zinc-400'} onClick={()=>setPrevious(true)}>Geçen hafta</button></div>
