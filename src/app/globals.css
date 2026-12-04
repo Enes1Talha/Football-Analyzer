@@ -168,6 +168,19 @@
   box-shadow: 0 0 40px #00ffff12;
 }
 .play-shell:has(.room-stage) .play-intro { display: none; }
+.play-shell:has(.solo-stage) .play-intro { display: none; }
+.solo-stage {
+  border: 1px solid #39ff1460;
+  border-radius: 24px;
+  padding: clamp(10px, 2vw, 24px);
+  background: radial-gradient(ellipse at top right, #39ff1418, transparent 65%), #0a140a;
+  box-shadow: 0 0 36px #39ff1414, inset 0 1px 0 #39ff1420;
+}
+.solo-stage-banner { padding: 8px 4px 16px; border-bottom: 1px solid #39ff1425; }
+.solo-stage-badge { border: 1px solid #39ff1440; border-radius: 999px; padding: 5px 10px; font-size: 11px; color: #b8efad; background: #39ff140a; }
+.solo-stage-symbol { display: grid; place-items: center; flex-shrink: 0; width: 48px; height: 48px; border: 1px solid #39ff1450; border-radius: 14px; background: #39ff1410; }
+.solo-stage-symbol .game-icon { width: 30px; height: 30px; }
+.solo-stage > section > .solo-game-intro { display: none; }
 .room-stage::before {
   content: '';
   position: fixed;
