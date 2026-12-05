@@ -105,7 +105,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     {state.roundDone&&!finished&&<div className="rounded-xl border border-neon-cyan/30 p-5 space-y-3 text-center"><h2 className="text-xl font-bold text-neon-green">{state.roundWon?"Turu kazandın!":"Rakibin turu kazandı"}</h2><p>{state.answer}</p><button className={button} disabled={busy||state.ready} onClick={()=>void act("next_round",String(state.round))}>{state.ready?"Rakibin bekleniyor…":"Sonraki tur"}</button><p className="text-xs text-zinc-400">İkiniz de devam edince yeni takımlar seçilir.</p></div>}
     {!finished&&state.reason&&!state.roundDone&&<p role="status" className="text-sm text-neon-yellow">{state.reason}</p>}
     {finished && <div aria-live="polite" className="rounded-xl border border-pitch-border p-5 text-center space-y-3">
-      <h2 className={`text-3xl font-black ${state.won ? "text-neon-green" : "text-neon-cyan"}`}>{state.status === "void" ? "Puan değişmedi" : state.won ? "Kazandın! +3 puan" : "Bu kez rakibin kazandı"}</h2>
+      <h2 className={`text-3xl font-black ${state.won ? "text-neon-green" : "text-neon-cyan"}`}>{state.status === "void" ? "Puan değişmedi" : state.won ? "Kazandın!" : "Bu kez rakibin kazandı"}</h2>
       <p className="text-sm text-zinc-400">{state.reason}{state.answer ? ` · ${state.answer}` : ""}</p>
       {state.status === "finished" && <p className="text-sm">Sonuç iki hesabın geçmişine kaydedildi.</p>}
       {state.opponent&&<button className={button} disabled={busy} onClick={()=>void act('rematch')}>Rövanş · Aynı rakiple tekrar oyna</button>}

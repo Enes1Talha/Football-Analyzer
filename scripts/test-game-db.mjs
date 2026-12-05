@@ -552,4 +552,40 @@ assert.ok(!(await leagueRoom()).rooms.some(r=>r.code===lr.code));
 await as(0);const normal=await session('create');assert.equal(normal.league,null);await session('leave',normal);
 await db.exec('reset role');await db.exec('set role anon');await assert.rejects(leagueRoom(),/permission denied/);
 console.log('PASS: league rooms, membership gates including legacy RPC, re-entry, room reuse, game switching and private tables.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612050003_unified_league_points.sql',migrations),'utf8'));
+const unifiedLeague=async(kind='all',previous=false)=>(await db.query("select public.game_league('board',$1,'',$2,'clubs',$3) as x",[dailyLeague.code,kind,previous])).rows[0].x;
+await as(0);const oldLeague=await unifiedLeague();
+if(oldLeague.weekStart<'2026-12-07') {assert.equal(oldLeague.unified,false);assert.deepEqual(oldLeague.board,(await groupDaily('board',dailyLeague.code)).board);}
+await as(2);await assert.rejects(unifiedLeague(),/üyesi/);
+await db.exec('reset role');
+await db.query("update public.game_group_members set joined_at='2026-12-07 00:01:00+03' where group_code=$1",[dailyLeague.code]);
+for(let n=0;n<10;n++)await db.query(`insert into public.game_rooms(code,host_id,guest_id,game_kind,career_match,status,winner_id,created_at,starts_at,finished_at)
+ values($1,$2,$3,$4,$5,'finished',$2,'2026-12-07 01:00:00+03','2026-12-07 01:01:00+03','2026-12-07 01:02:00+03')`,['LPTEST'+String(n).padStart(2,'0'),users[0],users[1],n<6?'clubs':'career',n>=6]);
+await db.query(`insert into public.game_rooms(code,host_id,guest_id,game_kind,status,reason,comparison_data,created_at,starts_at,finished_at)
+ values('LPDRAW01',$1,$2,'more_less','void','Berabere. Galibiyet ve mağlubiyet değişmedi.','{}','2026-12-07 01:00:00+03','2026-12-07 01:01:00+03','2026-12-07 01:02:00+03')`,[users[0],users[1]]);
+await db.query(`insert into public.game_rooms(code,host_id,guest_id,game_kind,status,winner_id,created_at,finished_at)
+ values('LPLOSS01',$1,$2,'anagram','finished',$2,'2026-12-07 01:00:00+03','2026-12-07 01:02:00+03'),
+ ('LPCLOSE1',$1,$2,'more_less','void',null,'2026-12-07 01:00:00+03','2026-12-07 01:02:00+03'),
+ ('LPEARLY1',$1,$2,'clubs','finished',$1,'2026-12-06 23:59:59+03','2026-12-07 01:02:00+03'),
+ ('LPPLAY01',$1,$2,'clubs','playing',null,'2026-12-07 01:00:00+03',null)`,[users[0],users[1]]);
+await db.exec(`insert into public.game_daily_questions select '2026-12-07',team_a,team_b,answer_ids,answers from public.game_daily_questions limit 1 on conflict do nothing;
+ insert into public.game_solo_daily_questions select '2026-12-07',kind,question from public.game_solo_daily_questions where kind='career' limit 1 on conflict do nothing;`);
+await db.query(`insert into public.game_daily_entries(user_id,day,completed_at,points) values($1,'2026-12-07','2026-12-07 02:00:00+03',100) on conflict(user_id,day) do update set points=100,completed_at=excluded.completed_at`,[users[0]]);
+await db.query(`insert into public.game_solo_daily_entries(user_id,day,kind,completed_at,points,correct) values($1,'2026-12-07','career','2026-12-07 02:00:00+03',80,true) on conflict(user_id,day,kind) do update set points=80,completed_at=excluded.completed_at`,[users[0]]);
+const scores=async(kind='all',week='2026-12-07')=>(await db.query('select public.game_league_scores($1,$2,$3,$4) as x',[dailyLeague.code,week,kind,'clubs'])).rows[0].x;
+let score=(await scores()).find(p=>p.id===users[0]);assert.equal(score.points,1230);assert.equal(score.wins,10);assert.equal(score.draws,1);assert.equal(score.losses,1);assert.equal(score.played,12);assert.equal(score.win_rate,83);assert.equal(score.daily_points,180);
+assert.equal((await scores()).find(p=>p.id===users[1]).points,150);
+assert.equal((await scores('clubs')).find(p=>p.id===users[0]).points,700);
+assert.equal((await scores('career')).find(p=>p.id===users[0]).points,480);
+assert.equal((await scores('daily')).find(p=>p.id===users[0]).points,100);
+assert.ok((await scores('all','2026-12-14')).every(p=>p.points===0));
+await db.query("update public.game_rooms set winner_id=$1 where code in ('LPTEST00','LPTEST01','LPTEST02','LPTEST03','LPTEST04')",[users[1]]);
+await db.query("update public.game_daily_entries set points=0 where user_id=$1 and day='2026-12-07'",[users[0]]);
+await db.query("update public.game_solo_daily_entries set points=0 where user_id=$1 and day='2026-12-07'",[users[0]]);
+await db.query("update public.game_rooms set status='void' where code='LPLOSS01'");
+assert.equal((await scores())[0].rank,(await scores())[1].rank);
+await as(0);await assert.rejects(scores(),/permission denied/);
+await db.exec('reset role');await db.exec('set role anon');await assert.rejects(unifiedLeague(),/permission denied/);
+console.log('PASS: unified league points, unlimited same-opponent matches, 100/50/0, daily sum, join boundary, closed/unfinished exclusion, weekly rollover, shared ranks and private aggregation.');
 await db.close();

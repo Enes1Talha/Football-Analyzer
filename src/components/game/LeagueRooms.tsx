@@ -29,7 +29,7 @@ export default function LeagueRooms({code,onEnter}:{code:string;onEnter:(room:Ro
   {kind==='anagram'&&<DifficultyPicker value={difficulty} onChange={setDifficulty}/>}
   <button disabled={busy||loading} onClick={()=>void enter()} className="rounded-xl bg-neon-green px-5 py-3 text-black font-bold disabled:opacity-40">{busy?'Odaya giriliyor…':'Lig için oda aç'}</button>
   <div className="space-y-2"><h4 className="text-sm font-bold">Lig odaları</h4>{loading?<p className="text-sm text-zinc-400">Odalar yükleniyor…</p>:!rooms.length?<p className="text-sm text-zinc-400">Henüz açık oda yok. İlk odayı sen aç.</p>:rooms.map(r=><div key={r.code} className="flex items-center justify-between gap-3 rounded-xl bg-pitch-dark p-3"><div className="min-w-0"><p className="font-bold break-words">@{r.host}</p><p className="text-xs text-zinc-400">{games.find(g=>g[0]===r.kind)?.[1]} · {r.available?'Rakip bekliyor':r.status==='finished'?'Maç bitti':'İki oyuncu odada'}</p></div><button disabled={busy||(!r.mine&&!r.available)} onClick={()=>void enter(r)} className="shrink-0 rounded-lg border border-neon-cyan/40 px-3 py-2 text-sm text-neon-cyan disabled:opacity-40">{r.mine?'Odama dön':r.available?'Katıl':'Dolu'}</button></div>)}</div>
-  <p className="text-xs text-zinc-400">Odalar 5 saniyede yenilenir. Tamamlanan karşılaşma seçili oyunun maç tablosuna sayılır. Günlük yarış tablosu ayrıdır.</p>
+  <p className="text-xs text-zinc-400">Odalar 5 saniyede yenilenir. 7 Aralık’tan itibaren galibiyet 100, beraberlik 50 lig puanı. Maç sınırı yok; günlük yarışlar da haftalık toplama eklenir.</p>
   {error&&<p role="alert" className="text-neon-red text-sm">{error}</p>}
  </section>;
 }
