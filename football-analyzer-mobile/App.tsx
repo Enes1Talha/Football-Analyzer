@@ -2,11 +2,16 @@ import {useEffect,useState} from 'react';
 import {Alert,BackHandler,KeyboardAvoidingView,Linking,Platform,Pressable,ScrollView,StyleSheet,Text,View} from 'react-native';
 import {StatusBar} from 'expo-status-bar';
 import {SafeAreaProvider,SafeAreaView} from 'react-native-safe-area-context';
+import SignIn from './account/SignIn';
+import Profile from './account/Profile';
+import League from './account/League';
+import {useSession} from './account/useSession';
 import GameScreen from './game/GameScreen';
 const games=[['clubs','⇄','İki Kulüp, Bir İsim','İki kulübün ortak futbolcusunu bul.'],['anagram','ABC','Karışık Harfler','Süre dolmadan futbolcunun adını çöz.'],['career','→','Kariyer Rotası','Kulüpleri aç, futbolcuyu tahmin et.'],['more_less','↑↓','Hangisi Daha Fazla?','İki futbolcu, tek seçim.']] as const;
 async function openWeb(){try{await Linking.openURL('https://football-analyzer-chi.vercel.app/oyna');}catch{Alert.alert('Bağlantı açılamadı','İnternet bağlantını kontrol edip tekrar dene.');}}
 export default function App(){return <SafeAreaProvider><MobileApp/></SafeAreaProvider>;}
 function MobileApp(){
+ const {session,loading:authLoading,error:authError}=useSession();
  const [tab,setTab]=useState('play'),[playing,setPlaying]=useState(false);
  function leave(){Alert.alert('Antrenmandan çık?','Bu eşleşmedeki ilerlemen sıfırlanır.',[{text:'Devam et',style:'cancel'},{text:'Çık',style:'destructive',onPress:()=>setPlaying(false)}]);}
  useEffect(()=>{const sub=BackHandler.addEventListener('hardwareBackPress',()=>{if(!playing)return false;leave();return true;});return()=>sub.remove();},[playing]);
@@ -15,7 +20,8 @@ function MobileApp(){
  {playing?<><Pressable accessibilityRole="button" style={s.back} onPress={leave}><Text style={s.cyan}>‹ Oyunlara dön</Text></Pressable><View style={s.stage}><Text style={s.tag}>TEK BAŞINA · SAHADASIN</Text><GameScreen/></View></>:tab==='play'?<>
  <Text style={s.title}>Son düdük <Text style={s.green}>senden.</Text></Text><Text style={s.muted}>Kendi rekorunu kır veya arkadaşlarına meydan oku.</Text><View style={s.panel}><Text style={s.heading}>Tek başına</Text><Text style={s.muted}>Serbest antrenman · Lig puanını etkilemez</Text></View>
  {games.map(([id,icon,name,description])=><Pressable key={id} accessibilityRole="button" accessibilityLabel={`${name}. ${id==='clubs'?'Antrenmanı başlat':'Web sürümünde aç'}`} style={({pressed})=>[s.card,pressed&&s.pressed]} onPress={()=>id==='clubs'?setPlaying(true):Alert.alert('Web sürümünde oyna','Bu oyunun mobil uyarlaması hazırlanıyor. Şimdilik tarayıcıda oyun menüsünü açabilirsin.',[{text:'Vazgeç',style:'cancel'},{text:'Tarayıcıda aç',onPress:()=>void openWeb()}])}><Text style={s.icon}>{icon}</Text><View style={s.fill}><Text style={s.heading}>{name}</Text><Text style={s.muted}>{description}</Text><Text style={s.caption}>{id==='clubs'?'TELEFONDA OYNA':'ŞİMDİLİK WEB SÜRÜMÜNDE'}</Text></View><Text style={s.cyan}>›</Text></Pressable>)}
- </>:<View style={s.panel}><Text style={s.title}>{tab==='league'?'Arkadaş ligi':'Profilim'}</Text><Text style={s.muted}>{tab==='league'?'Liglerin ve puanların web hesabında duruyor. Mobil lig ekranını aynı hesaba bağlayacağız.':'Mevcut hesabın ve oyun geçmişin korunuyor. Mobil giriş ekranı hazırlanıyor.'}</Text><Pressable accessibilityRole="link" style={s.primary} onPress={()=>void openWeb()}><Text style={s.primaryText}>Web sürümünü aç</Text></Pressable></View>}
+ </>:authLoading?<Text style={s.muted}>Oturum kontrol ediliyor…</Text>:!session?<>{!!authError&&<Text style={s.muted}>{authError}</Text>}<SignIn/></>:tab==='league'?<League key={session.user.id} userId={session.user.id}/>:<Profile key={session.user.id} email={session.user.email}/>}
+
  </ScrollView></KeyboardAvoidingView>
  {!playing&&<View accessibilityRole="tablist" style={s.tabs}>{[['play','Oyna'],['league','Ligim'],['profile','Profilim']].map(([id,label])=><Pressable key={id} accessibilityRole="tab" accessibilityState={{selected:tab===id}} style={[s.tab,tab===id&&s.selected]} onPress={()=>setTab(id)}><Text style={tab===id?s.primaryText:s.muted}>{label}</Text></Pressable>)}</View>}</SafeAreaView>;
 }
