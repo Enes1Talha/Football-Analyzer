@@ -12,7 +12,7 @@ export default function GameScreen() {
   const answers = answersFor(pair);
   const answer = players.find((player) => player.id === answerId);
   const search = normalizeName(query);
-  const suggestions = searchPlayers(query);
+  const suggestions = feedback && !resolved ? [] : searchPlayers(query);
 
   function choose(id: string) {
     Keyboard.dismiss();
@@ -44,7 +44,7 @@ export default function GameScreen() {
         <Text style={styles.cross}>×</Text>
         <Text style={styles.club}>{pair[1]}</Text>
       </View>
-      <Text style={styles.muted}>İlk deneme sürümü · {pairs.length} eşleşme. Oyuncu listesi henüz sınırlı.</Text>
+      <Text style={styles.muted}>{pairs.length} eşleşme · Serbest antrenman</Text>
       {!resolved && (
         <>
           <TextInput accessibilityLabel="Futbolcu ara" placeholder="Futbolcu adı veya soyadı"
@@ -60,7 +60,7 @@ export default function GameScreen() {
           )}
         </>
       )}
-      {!!feedback && <Text accessibilityLiveRegion="polite" style={styles.feedback}>{feedback}</Text>}
+      {!!feedback && <View style={[styles.notice,!resolved&&styles.errorBox]}><Text accessibilityLiveRegion="polite" style={[styles.feedback,!resolved&&styles.errorText]}>{feedback}</Text>{!resolved&&<Pressable accessibilityRole="button" onPress={()=>{setQuery("");setFeedback("");}} style={styles.option}><Text style={styles.text}>Tekrar dene</Text></Pressable>}</View>}
       {answer && (
         <View style={styles.option}>
           <Text style={styles.answer}>{answer.name}</Text>
@@ -91,19 +91,22 @@ export default function GameScreen() {
 }
 
 const styles = StyleSheet.create({
+  notice: {gap:12,padding:16,borderWidth:1,borderColor:'#39ff14',borderRadius:12},
+  errorBox:{borderColor:'#ff435b',backgroundColor:'#301016'},
+  errorText:{color:'#ff435b',fontWeight:'700',textShadowColor:'#ff435b',textShadowRadius:8,textShadowOffset:{width:0,height:0}},
   section: { gap: 16 },
-  kicker: { color: "#67e8f9", letterSpacing: 2, fontWeight: "700" },
+  kicker: { color: "#00f5ff", letterSpacing: 2, fontWeight: "700" },
   title: { color: "#f8fafc", fontSize: 30, fontWeight: "800" },
   muted: { color: "#a9b8cb", lineHeight: 22 },
-  clubs: { backgroundColor: "#111a28", padding: 24, borderRadius: 20, alignItems: "center", gap: 14 },
+  clubs: { backgroundColor: "#111b11", padding: 24, borderRadius: 20, alignItems: "center", gap: 14 },
   club: { color: "#f8fafc", fontSize: 24, fontWeight: "700", textAlign: "center" },
-  cross: { color: "#67e8f9", fontSize: 24 },
-  input: { backgroundColor: "#152030", color: "#f8fafc", padding: 16, borderRadius: 12, fontSize: 16 },
-  option: { backgroundColor: "#152030", padding: 16, borderRadius: 12, gap: 12 },
+  cross: { color: "#00f5ff", fontSize: 24 },
+  input: { backgroundColor: "#151b15", color: "#f8fafc", padding: 16, borderRadius: 12, fontSize: 16 },
+  option: { backgroundColor: "#151b15", padding: 16, borderRadius: 12, gap: 12 },
   text: { color: "#f8fafc", fontSize: 16 },
-  answer: { color: "#86efac", fontSize: 22, fontWeight: "700" },
-  feedback: { color: "#86efac", fontSize: 16 },
-  link: { color: "#67e8f9" },
-  button: { backgroundColor: "#86efac", alignItems: "center", padding: 16, borderRadius: 12 },
+  answer: { color: "#39ff14", fontSize: 22, fontWeight: "700" },
+  feedback: { color: "#39ff14", fontSize: 16 },
+  link: { color: "#00f5ff" },
+  button: { backgroundColor: "#39ff14", alignItems: "center", padding: 16, borderRadius: 12 },
   buttonText: { color: "#082313", fontSize: 16, fontWeight: "700" },
 });
