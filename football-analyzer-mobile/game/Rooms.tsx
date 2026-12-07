@@ -1,0 +1,611 @@
+import { useEffect, useRef, useState } from "react";
+import { Alert, AppState, Share, View } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { rpc } from "../account/api";
+import { inviteMessage } from "./invite";
+import { roomAction, type RoomState } from "./room-api";
+import {
+  RoomClock,
+  countdownSeconds,
+  clubStartsAt,
+} from "../../src/lib/room-clock";
+import { players, resolveClub, normalizeName } from "./data";
+import {
+  Button,
+  Choices,
+  Difficulties,
+  Field,
+  Feedback,
+  Txt,
+  s,
+  names,
+  type Kind,
+  type Difficulty,
+} from "../ui";
+import PlayerPicker from "./PlayerPicker";
+import { Comparison, Route } from "./Questions";
+const clubs = Array.from(new Set(players.flatMap((p) => [...p.clubs]))).sort();
+export function RoomLobby({
+  onEnter,
+  league,
+  initialCode = "",
+  userId,
+}: {
+  onEnter: (r: RoomState) => void;
+  league?: string;
+  initialCode?: string;
+  userId: string;
+}) {
+  const [kind, setKind] = useState<Kind>("clubs"),
+    [difficulty, setDifficulty] = useState<Difficulty>("easy"),
+    [code, setCode] = useState(initialCode),
+    [busy, setBusy] = useState(false),
+    [error, setError] = useState(""),
+    [resume, setResume] = useState("");
+  const [rooms, setRooms] = useState<
+    {
+      code: string;
+      host: string;
+      kind: Kind;
+      available: boolean;
+      mine: boolean;
+    }[]
+  >([]);
+  const pending = useRef(false);
+  useEffect(() => {
+    let alive = true;
+    void AsyncStorage.getItem(`uzat-room:${userId}`).then((v) => {
+      if (alive) setResume(v || "");
+    });
+    return () => {
+      alive = false;
+    };
+  }, [userId]);
+  useEffect(() => {
+    if (!league) return;
+    let alive = true,
+      reading = false;
+    async function load() {
+      if (reading) return;
+      reading = true;
+      try {
+        const r = await rpc<{ rooms: typeof rooms }>("game_group_room", {
+          p_group: league,
+        });
+        if (alive) {
+          setRooms(r.rooms);
+          setError("");
+        }
+      } catch (e) {
+        if (alive) setError((e as Error).message);
+      } finally {
+        reading = false;
+      }
+    }
+    void load();
+    const timer = setInterval(() => {
+      if (AppState.currentState === "active") void load();
+    }, 5000);
+    return () => {
+      alive = false;
+      clearInterval(timer);
+    };
+  }, [league]);
+  async function enter(join?: string) {
+    if (pending.current) return;
+    pending.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      let next: RoomState;
+      if (join) next = await roomAction("join", join.trim().toUpperCase());
+      else if (league) {
+        const sent = performance.now();
+        next = await rpc<RoomState>("game_group_room", {
+          p_action: "create",
+          p_group: league,
+          p_kind: kind,
+          p_difficulty: difficulty,
+        });
+        next.timing = { sent, received: performance.now() };
+      } else
+        next = await roomAction(
+          kind === "clubs"
+            ? "create"
+            : kind === "anagram"
+              ? "create_anagram"
+              : kind === "career"
+                ? "create_career_match"
+                : "create_more_less",
+          "",
+          kind === "anagram" ? difficulty : "",
+        );
+      await AsyncStorage.setItem(`uzat-room:${userId}`, next.code);
+      onEnter(next);
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      pending.current = false;
+      setBusy(false);
+    }
+  }
+  return (
+    <View style={s.gap}>
+      <Txt style={s.heading}>
+        {league ? "Lig maçı oyna" : "Arkadaşınla oyna"}
+      </Txt>
+      <Txt style={s.muted}>
+        {league
+          ? "Bu odadaki maçlar bu lige yazılır: galibiyet 100, beraberlik 50 puan. Maç sınırı yok."
+          : "Normal arkadaş maçı · Arkadaş rekabetine ve geçmişe yazılır. Lig puanı vermez."}
+      </Txt>
+      <Choices value={kind} onChange={setKind} disabled={busy} />
+      {kind === "anagram" && (
+        <Difficulties
+          value={difficulty}
+          onChange={setDifficulty}
+          disabled={busy}
+        />
+      )}
+      <Button
+        disabled={busy}
+        title={league ? "Lig maçı için oda aç" : "Oda aç"}
+        onPress={() => void enter()}
+      />
+      {!league && (
+        <>
+          <Field
+            placeholder="Oda kodu"
+            autoCapitalize="characters"
+            value={code}
+            onChangeText={setCode}
+          />
+          <Button
+            secondary
+            disabled={busy || !code.trim()}
+            title="Odaya katıl"
+            onPress={() => void enter(code)}
+          />
+          {!!resume && (
+            <Button
+              secondary
+              disabled={busy}
+              title={`Son odama dön · ${resume}`}
+              onPress={() => void enter(resume)}
+            />
+          )}
+        </>
+      )}
+      {league &&
+        rooms.map((r) => (
+          <View key={r.code} style={s.card}>
+            <Txt>
+              @{r.host} · {names[r.kind]}
+            </Txt>
+            <Button
+              secondary
+              disabled={busy || (!r.available && !r.mine)}
+              title={r.mine ? "Odama dön" : r.available ? "Katıl" : "Dolu"}
+              onPress={() => void enter(r.code)}
+            />
+          </View>
+        ))}
+      {!!error && <Feedback text={error} />}
+    </View>
+  );
+}
+export default function Room({
+  initial,
+  onExit,
+  onState,
+}: {
+  initial: RoomState;
+  onExit: () => void;
+  onState: (r: RoomState) => void;
+}) {
+  const [state, setState] = useState(initial),
+    [busy, setBusy] = useState(false),
+    [error, setError] = useState(""),
+    [feedback, setFeedback] = useState(""),
+    [connection, setConnection] = useState(""),
+    [team, setTeam] = useState(""),
+    [now, setNow] = useState(0),
+    [switching, setSwitching] = useState(false),
+    [kind, setKind] = useState<Kind>("clubs"),
+    [difficulty, setDifficulty] = useState<Difficulty>("medium");
+  const current = useRef(initial),
+    pending = useRef(false),
+    clock = useRef(new RoomClock()),
+    mounted = useRef(true);
+  const done = state.status === "finished" || state.status === "void";
+  const game = state.gameKind || "clubs";
+  function accept(next: RoomState) {
+    if (next.code !== current.current.code) return;
+    if ((next.serverMs || 0) < (current.current.serverMs || 0)) return;
+    const changed =
+      next.matchId !== current.current.matchId ||
+      next.round !== current.current.round;
+    if (changed) {
+      setFeedback("");
+      setTeam("");
+      setSwitching(false);
+    }
+    clock.current.observe(next, performance.now());
+    current.current = next;
+    setState(next);
+    onState(next);
+  }
+  useEffect(() => {
+    mounted.current = true;
+    let alive = true,
+      reading = false;
+    async function poll() {
+      if (reading || AppState.currentState !== "active") return;
+      reading = true;
+      try {
+        const next = await roomAction("state", initial.code);
+        if (alive) {
+          accept(next);
+          setConnection("");
+        }
+      } catch {
+        if (alive)
+          setConnection(
+            "Bağlantı bekleniyor. Oda kodun korundu; yeniden deneniyor.",
+          );
+      } finally {
+        reading = false;
+      }
+    }
+    void poll();
+    const timer = setInterval(() => void poll(), 350);
+    const ticks = setInterval(
+      () => setNow(clock.current.now(performance.now())),
+      100,
+    );
+    const sub = AppState.addEventListener("change", (st) => {
+      if (st === "active") void poll();
+    });
+    return () => {
+      alive = false;
+      mounted.current = false;
+      clearInterval(timer);
+      clearInterval(ticks);
+      sub.remove();
+    };
+  }, [initial.code]);
+  async function act(action: string, value = "") {
+    if (pending.current) return;
+    pending.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const next = await roomAction(
+        action,
+        current.current.code,
+        value,
+        current.current,
+      );
+      if (mounted.current) {
+        if (next.incorrect) setFeedback("Yanlış cevap. Başka bir oyuncu dene.");
+        else {
+          setFeedback("");
+          accept(next);
+        }
+      }
+    } catch (e) {
+      if (mounted.current) setError((e as Error).message);
+    } finally {
+      pending.current = false;
+      if (mounted.current) setBusy(false);
+    }
+  }
+  const waiting = state.status === "waiting" || !!state.roundDone;
+  const remaining = countdownSeconds(
+    clubStartsAt(state) || state.startsAt || now,
+    now,
+  );
+  const seconds = countdownSeconds(state.endsAt || now, now);
+  const open =
+    !done &&
+    !waiting &&
+    (game === "clubs"
+      ? !!state.opponentTeam && remaining === 0
+      : game === "career"
+        ? !!state.career?.length
+        : game === "anagram"
+          ? !!state.puzzle
+          : !!state.question);
+  const canSwitch =
+    !!state.opponent &&
+    (done ||
+      (state.status === "waiting" &&
+        !state.ready &&
+        !state.opponentReady &&
+        !state.team &&
+        !state.myScore &&
+        !state.opponentScore));
+  function exit() {
+    if (done) {
+      onExit();
+      return;
+    }
+    Alert.alert(
+      "Odadan çık?",
+      "Maç başladıysa veya turlar arasındaysan çıkmak mağlubiyet sayılır.",
+      [
+        { text: "Devam et", style: "cancel" },
+        {
+          text: "Maçı bırak",
+          style: "destructive",
+          onPress: () => void act("leave"),
+        },
+      ],
+    );
+  }
+  return (
+    <View style={[s.stage, s.room]}>
+      <Txt style={s.heading}>{names[game]}</Txt>
+      <Txt style={{ color: "#00ffff" }}>
+        {state.league
+          ? `LİG MAÇI · ${state.league.name}`
+          : "NORMAL ARKADAŞ MAÇI"}{" "}
+        · Oda {state.code}
+      </Txt>
+      <View style={s.row}>
+        <View style={s.stat}>
+          <Txt style={s.glow}>Sen · {state.myScore || 0}</Txt>
+        </View>
+        <View style={s.stat}>
+          <Txt>
+            @{state.opponent || "Rakip bekleniyor"} · {state.opponentScore || 0}
+          </Txt>
+        </View>
+      </View>
+      {(state.clubsMatch || state.careerMatch) && (
+        <Txt>
+          Tur {state.round || 1}
+          {state.clubsMatch ? "/3" : " · Hedef 300 puan"}
+        </Txt>
+      )}
+      <Button
+        secondary
+        title="Davet et / Oda kodunu paylaş"
+        onPress={() => {
+          void Share.share({ message: inviteMessage("room", state.code) });
+        }}
+      />
+      {!done && waiting && !state.roundDone && game === "clubs" && (
+        <>
+          <Txt>
+            Takımını gizli seç. İkiniz hazır olunca 3 saniye geri sayım başlar.
+          </Txt>
+          <Field
+            value={state.team || team}
+            editable={!state.team && !busy}
+            onChangeText={setTeam}
+            placeholder="Takım adı"
+          />
+          {!state.team &&
+            team.length >= 2 &&
+            clubs
+              .filter((c) => normalizeName(c).includes(normalizeName(team)))
+              .slice(0, 8)
+              .map((c) => (
+                <Button
+                  key={c}
+                  secondary
+                  title={c}
+                  onPress={() => setTeam(c)}
+                />
+              ))}
+          <Button
+            disabled={busy || !!state.team || !resolveClub(team)}
+            title={state.team ? "Seçimin kilitlendi" : "Hazırım"}
+            onPress={() => void act("ready", resolveClub(team) || "")}
+          />
+          <Txt style={s.muted}>
+            {state.opponentReady
+              ? "Rakibin hazır · Takımı gizli"
+              : "Rakibinin seçimi bekleniyor · Takımı gizli"}
+          </Txt>
+        </>
+      )}
+      {!done && waiting && (game !== "clubs" || state.roundDone) && (
+        <>
+          <Button
+            disabled={busy || state.ready}
+            title={
+              state.ready
+                ? "Rakibin bekleniyor…"
+                : state.roundDone
+                  ? "Sonraki tura hazırım"
+                  : "Hazırım"
+            }
+            onPress={() =>
+              void act(
+                game === "career"
+                  ? "career_ready"
+                  : state.clubsMatch && state.roundDone
+                    ? "next_round"
+                    : "ready",
+                String(state.round || 0),
+              )
+            }
+          />
+          <Txt style={s.muted}>
+            {state.opponentReady ? "Rakibin hazır" : "Rakibin bekleniyor"}
+          </Txt>
+        </>
+      )}
+      {!done && !waiting && !open && (
+        <>
+          <Txt>Birlikte başlıyoruz</Txt>
+          <Txt style={[s.large, s.glow]}>{remaining || "…"}</Txt>
+        </>
+      )}
+      {open && (
+        <>
+          {game === "clubs" && (
+            <Txt style={[s.title, { textAlign: "center" }]}>
+              {state.team} × {state.opponentTeam}
+            </Txt>
+          )}
+          {game !== "clubs" && <Txt>{seconds} saniye</Txt>}
+          {game === "anagram" && (
+            <Txt style={[s.large, s.glow]}>
+              {state.puzzle?.split("").join(" ")}
+            </Txt>
+          )}
+          {game === "career" && (
+            <>
+              <Txt style={s.glow}>
+                Şimdi bilirsen +{state.roundPoints || 0} puan
+              </Txt>
+              <Route
+                stages={state.career || []}
+                total={state.totalClues || 0}
+              />
+              {state.nextClueAt && (
+                <Txt>
+                  Sonraki kulüp {countdownSeconds(state.nextClueAt, now)} saniye
+                  sonra
+                </Txt>
+              )}
+            </>
+          )}
+          {game === "more_less" && state.question ? (
+            <>
+              <Comparison
+                q={state.question}
+                choice={state.myChoice}
+                disabled={busy || !!state.myChoice || seconds === 0}
+                onSelect={(v) => void act("more_less_answer", v)}
+              />
+              {state.myChoice && (
+                <Txt>Cevabın kilitlendi. Rakibin bekleniyor.</Txt>
+              )}
+            </>
+          ) : (
+            <>
+              {!!feedback && <Feedback text={feedback} />}
+              <PlayerPicker
+                key={`${state.matchId}:${state.round}`}
+                disabled={busy || (game !== "clubs" && seconds === 0)}
+                anagram={game === "anagram"}
+                feedback={feedback}
+                onEdit={() => setFeedback("")}
+                onSelect={(id) =>
+                  void act(
+                    game === "career" ? "career_pick" : "answer",
+                    game === "career"
+                      ? JSON.stringify({ round: state.round, playerId: id })
+                      : id,
+                  )
+                }
+              />
+            </>
+          )}
+        </>
+      )}
+      {(done || state.roundDone) && (
+        <>
+          <Feedback
+            good={done ? state.won === true : state.roundWon === true}
+            text={
+              done
+                ? state.status === "void"
+                  ? "Puan değişmedi"
+                  : state.won === null
+                    ? "Berabere"
+                    : state.won
+                      ? "Maçı kazandın!"
+                      : "Rakibin kazandı"
+                : state.roundWon
+                  ? "Turu kazandın!"
+                  : "Tur tamamlandı"
+            }
+          />
+          <Txt>{state.answer}</Txt>
+          <Txt style={s.muted}>{state.reason}</Txt>
+          {game === "career" && (
+            <Route
+              stages={state.career || []}
+              total={state.career?.length || 0}
+            />
+          )}{" "}
+          {done && state.question && (
+            <Comparison
+              q={state.question}
+              reveal
+              disabled
+              choice={state.myChoice}
+              onSelect={() => {}}
+            />
+          )}
+          {done && state.opponent && (
+            <Button
+              disabled={busy}
+              title="Rövanş · Aynı rakiple"
+              onPress={() => void act("rematch")}
+            />
+          )}
+        </>
+      )}
+      {state.proposal ? (
+        <View style={s.card}>
+          <Txt>
+            {state.proposal.mine ? "Önerin" : "Rakibin öneriyor"}:{" "}
+            {names[state.proposal.kind]}
+          </Txt>
+          {!state.proposal.mine && (
+            <Button
+              disabled={busy}
+              title="Kabul et"
+              onPress={() => void act("accept_game", state.proposal!.id)}
+            />
+          )}
+          <Button
+            secondary
+            disabled={busy}
+            title={state.proposal.mine ? "Öneriyi iptal et" : "Reddet"}
+            onPress={() => void act("cancel_game", state.proposal!.id)}
+          />
+        </View>
+      ) : (
+        canSwitch && (
+          <>
+            <Button
+              secondary
+              title="Odadan çıkmadan oyun değiştir"
+              onPress={() => setSwitching(!switching)}
+            />
+            {switching && (
+              <>
+                <Choices value={kind} onChange={setKind} />
+                {kind === "anagram" && (
+                  <Difficulties value={difficulty} onChange={setDifficulty} />
+                )}
+                <Button
+                  disabled={busy}
+                  title="Rakibime öner"
+                  onPress={() =>
+                    void act("propose_game", `${kind}:${difficulty}`)
+                  }
+                />
+              </>
+            )}
+          </>
+        )
+      )}
+      {!!connection && <Txt style={s.muted}>{connection}</Txt>}
+      {!!error && <Feedback text={error} />}
+      <Button
+        secondary
+        disabled={busy}
+        title={done ? "Lobiye dön" : "Odadan çık"}
+        onPress={exit}
+      />
+    </View>
+  );
+}

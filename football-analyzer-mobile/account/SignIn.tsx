@@ -1,15 +1,158 @@
-import {useRef,useState} from 'react';
-import {ActivityIndicator,Linking,Pressable,Text,TextInput,View} from 'react-native';
-import {client,message} from './client';
-import {ui} from './styles';
-export default function SignIn(){
- const [email,setEmail]=useState(''),[password,setPassword]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState('');const pending=useRef(false);
- async function login(){if(!client||pending.current)return;pending.current=true;setBusy(true);setError('');try{const result=await client.auth.signInWithPassword({email:email.trim(),password});if(result.error)throw result.error;setPassword('');}catch(e){setError(message(e));}finally{pending.current=false;setBusy(false);}}
- return <View style={ui.card}><Text style={ui.title}>Sahaya geri dön</Text><Text style={ui.muted}>Web sitesinde kullandığın e-posta ve şifreyle giriş yap. Puanların ve liglerin aynı hesapta.</Text>
- {!client?<Text style={ui.error}>Mobil bağlantı ayarları eksik. Geliştirme ayarlarının tamamlanması gerekiyor.</Text>:<>
- <Text style={ui.text}>E-posta</Text><TextInput accessibilityLabel="E-posta" style={ui.input} value={email} onChangeText={setEmail} editable={!busy} autoCapitalize="none" autoCorrect={false} keyboardType="email-address" autoComplete="email" textContentType="emailAddress"/>
- <Text style={ui.text}>Şifre</Text><TextInput accessibilityLabel="Şifre" style={ui.input} value={password} onChangeText={setPassword} editable={!busy} secureTextEntry autoCapitalize="none" autoCorrect={false} autoComplete="current-password" textContentType="password" returnKeyType="go" onSubmitEditing={()=>{if(email.trim()&&password)void login();}}/>
- <Pressable accessibilityRole="button" disabled={busy||!email.trim()||!password} style={[ui.button,(busy||!email.trim()||!password)&&ui.disabled]} onPress={()=>void login()}>{busy?<ActivityIndicator color="#080a08"/>:<Text style={ui.buttonText}>Giriş yap</Text>}</Pressable>
- <Pressable accessibilityRole="link" onPress={()=>void Linking.openURL('https://football-analyzer-chi.vercel.app/oyna').catch(e=>setError(message(e)))}><Text style={ui.link}>Kayıt veya şifre yenileme için web sitesini aç</Text></Pressable></>}
- {!!error&&<Text accessibilityRole="alert" style={ui.error}>{error}</Text>}</View>;
+import { useRef, useState } from "react";
+import { View } from "react-native";
+import { client, message } from "./client";
+import { Button, Field, Feedback, Txt, s } from "../ui";
+export default function SignIn({
+  recovery = false,
+  onRecovered,
+}: {
+  recovery?: boolean;
+  onRecovered?: () => void;
+}) {
+  const [mode, setMode] = useState<"login" | "signup" | "reset">("login"),
+    [email, setEmail] = useState(""),
+    [password, setPassword] = useState(""),
+    [busy, setBusy] = useState(false),
+    [error, setError] = useState(""),
+    [notice, setNotice] = useState("");
+  const pending = useRef(false);
+  async function submit() {
+    if (!client || pending.current) return;
+    pending.current = true;
+    setBusy(true);
+    setError("");
+    setNotice("");
+    try {
+      if (recovery) {
+        const r = await client.auth.updateUser({ password });
+        if (r.error) throw r.error;
+        onRecovered?.();
+      } else if (mode === "login") {
+        const r = await client.auth.signInWithPassword({
+          email: email.trim(),
+          password,
+        });
+        if (r.error) throw r.error;
+      } else if (mode === "signup") {
+        const r = await client.auth.signUp({
+          email: email.trim(),
+          password,
+          options: {
+            emailRedirectTo: "https://football-analyzer-chi.vercel.app/oyna",
+          },
+        });
+        if (r.error) throw r.error;
+        setNotice(
+          "E-postandaki bağlantıyla doğrula; ardından buradan giriş yap.",
+        );
+      } else {
+        const r = await client.auth.resetPasswordForEmail(email.trim(), {
+          redirectTo: "https://football-analyzer-chi.vercel.app/oyna",
+        });
+        if (r.error) throw r.error;
+        setNotice(
+          "Şifre yenileme bağlantısı gönderildi. E-postadaki sayfada şifreni değiştirip uygulamaya dönebilirsin.",
+        );
+      }
+      setPassword("");
+    } catch (e) {
+      setError(message(e));
+    } finally {
+      pending.current = false;
+      setBusy(false);
+    }
+  }
+  return (
+    <View style={s.card}>
+      <Txt style={s.title}>
+        {recovery
+          ? "Yeni şifren"
+          : mode === "login"
+            ? "Sahaya geri dön"
+            : mode === "signup"
+              ? "Hesap oluştur"
+              : "Şifreni yenile"}
+      </Txt>
+      <Txt style={s.muted}>
+        Web ve uygulama aynı hesabı, puanları ve ligleri kullanır.
+      </Txt>
+      {!recovery && (
+        <>
+          <Txt>E-posta</Txt>
+          <Field
+            value={email}
+            editable={!busy}
+            onChangeText={setEmail}
+            autoCapitalize="none"
+            keyboardType="email-address"
+            autoComplete="email"
+          />
+        </>
+      )}
+      {(recovery || mode !== "reset") && (
+        <>
+          <Txt>Şifre</Txt>
+          <Field
+            value={password}
+            editable={!busy}
+            onChangeText={setPassword}
+            secureTextEntry
+            autoCapitalize="none"
+            autoComplete={
+              mode === "login" ? "current-password" : "new-password"
+            }
+          />
+        </>
+      )}
+      <Button
+        disabled={
+          !client ||
+          busy ||
+          (!recovery && !email.trim()) ||
+          (recovery || mode === "signup"
+            ? password.length < 8
+            : mode === "login" && !password)
+        }
+        title={
+          busy
+            ? "Bekle…"
+            : recovery
+              ? "Şifreyi kaydet"
+              : mode === "login"
+                ? "Giriş yap"
+                : mode === "signup"
+                  ? "Hesap oluştur"
+                  : "Yenileme bağlantısı gönder"
+        }
+        onPress={() => void submit()}
+      />
+      {!recovery && (
+        <View style={s.row}>
+          {(["login", "signup", "reset"] as const)
+            .filter((m) => m !== mode)
+            .map((m) => (
+              <Button
+                key={m}
+                secondary
+                disabled={busy}
+                title={
+                  m === "login"
+                    ? "Giriş yap"
+                    : m === "signup"
+                      ? "Hesap oluştur"
+                      : "Şifremi unuttum"
+                }
+                onPress={() => {
+                  setMode(m);
+                  setError("");
+                  setNotice("");
+                }}
+              />
+            ))}
+        </View>
+      )}
+      {!!error && <Feedback text={error} />}{" "}
+      {!!notice && <Feedback good text={notice} />}
+    </View>
+  );
 }

@@ -2,7 +2,7 @@ export interface RoomState {
   league?: {code:string;name:string}|null;
   timing?: { sent: number; received: number };
   session?:boolean; matchId?:string; clubsMatch?:boolean; proposal?:{id:string;mine:boolean;kind:"clubs"|"anagram"|"career"|"more_less";difficulty:"easy"|"medium"|"hard"}|null;
-  question?:import('@/components/game/MoreLess').ComparisonQuestion|null; myChoice?:string|null; opponentChoice?:string|null; opponentAnswered?:boolean;
+  question?:{id:string;prompt:string;playerA:string;playerB:string;period:string;unit:string;valueA?:number;valueB?:number;correctAnswer?:string;source?:string;sources?:string[]}|null; myChoice?:string|null; opponentChoice?:string|null; opponentAnswered?:boolean;
   careerMatch?:boolean; round?:number; roundDone?:boolean; myScore?:number; opponentScore?:number; targetScore?:number;
   roundPoints?:number|null; lastRoundPoints?:number|null; roundWon?:boolean|null;
   gameKind?: "clubs" | "anagram" | "career" | "more_less"; difficulty?: "easy" | "medium" | "hard"; ready?: boolean;
