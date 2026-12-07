@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import Solo from '../game/Solo';
 import Daily from '../game/Daily';
 import Room from '../game/Rooms';
+import Profile from '../account/Profile';
+import League from '../account/League';
 import {Button} from '../ui';
 import PlayerPicker from '../game/PlayerPicker';
 import questions from '../../src/lib/more-less-questions.json';
@@ -20,6 +22,7 @@ Object.defineProperty(globalThis.performance,'now',{value:()=>time,configurable:
 Math.random=()=>0;
 const content=(n:any):string=>n==null?'':typeof n==='string'||typeof n==='number'?String(n):Array.isArray(n)?n.map(content).join(''):content(n.children);
 const text=(r:any)=>content(r.toJSON());
+function nativeText(n:any,parent=''){if(n==null)return;if(Array.isArray(n)){n.forEach(c=>nativeText(c,parent));return;}if(typeof n==='string'||typeof n==='number'){assert.equal(parent,'Text',`Bare text outside Text: ${JSON.stringify(n)} in ${parent}`);return;}nativeText(n.children,n.type);}
 const button=(r:any,label:string)=>r.root.findAllByType(Button).find((b:any)=>b.props.title.startsWith(label));
 async function press(r:any,label:string){const b=button(r,label);assert.ok(b,`Missing button ${label}`);assert.ok(!b.props.disabled,`Disabled ${label}`);await act(async()=>{b.props.onPress();});}
 async function advance(ms:number){time+=ms;await act(async()=>{for(const fn of ticks.values())fn();});}
@@ -58,6 +61,15 @@ async function run(){
  assert.ok(text(r).includes('Seçimin kilitlendi'));
  await act(async()=>r.unmount());
  const clock=new RoomClock();clock.observe({...initial,serverMs:20000,timing:{sent:100,received:200}},200);const before=clock.now(300);clock.observe({...initial,serverMs:19000,timing:{sent:200,received:900}},900);assert.ok(clock.now(901)>=before);
- console.log('PASS: native comparison answer/result, career wrong feedback and 0/100 scoring, persistent records, daily pass confirmation, room secret selection and expected match/round, monotonic clock.');
+ g.rpcMock=async(name:string,args:any)=>{if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'hırs',avatar:''};if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_group_room')return {rooms:[]};return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[]};};
+ await act(async()=>{r=create(<Profile email="example@example.com"/>);});
+ assert.ok(text(r).includes('Vitojr'));assert.equal(r.root.findAllByType('TextInput').length,0);nativeText(r.toJSON());
+ await press(r,'✎ Profili düzenle');assert.equal(r.root.findAllByType('TextInput').length,3);nativeText(r.toJSON());
+ await press(r,'Vazgeç');assert.equal(r.root.findAllByType('TextInput').length,0);await act(async()=>r.unmount());
+ await act(async()=>{r=create(<League userId="vito" onEnter={()=>{}} onDaily={()=>{}}/>);});
+ assert.ok(text(r).includes('AKTİF LİGİNCartier'));assert.equal(r.root.findAllByType('TextInput').length,0);nativeText(r.toJSON());
+ await press(r,'⚽ Maç odaları');assert.ok(text(r).includes('Cartier · Lig odaları'));nativeText(r.toJSON());
+ await press(r,'Lig değiştir');await press(r,'Arkadaşlar');assert.ok(text(r).includes('AKTİF LİGİNArkadaşlar'));assert.ok(text(r).includes('Arkadaşlar · Sıralama'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ console.log('PASS: mobile game flows, profile summary/edit/cancel, active league switching, room context and native text nesting.');
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});

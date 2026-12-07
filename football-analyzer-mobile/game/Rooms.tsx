@@ -533,7 +533,7 @@ export default function Room({
               stages={state.career || []}
               total={state.career?.length || 0}
             />
-          )}{" "}
+          )}
           {done && state.question && (
             <Comparison
               q={state.question}

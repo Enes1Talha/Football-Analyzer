@@ -49,7 +49,10 @@ export default function League({
     [parts, setParts] = useState<Partial<Record<Kind, Board>>>({}),
     [error, setError] = useState(""),
     [retry, setRetry] = useState(0),
-    [busy, setBusy] = useState(false);
+    [busy, setBusy] = useState(false),
+    [manage, setManage] = useState(!!initialCode),
+    [switchLeague, setSwitchLeague] = useState(false),
+    [section, setSection] = useState<"board" | "rooms">("board");
   const pending = useRef(false);
   useEffect(() => {
     let active = true;
@@ -155,6 +158,8 @@ export default function League({
       });
       setGroups(d.groups);
       setCode(d.code);
+      setManage(false);
+      setSection("board");
       setInvite("");
       setName("");
     } catch (e) {
@@ -167,110 +172,180 @@ export default function League({
   return (
     <View style={s.gap}>
       <Txt style={s.title}>Arkadaş ligi</Txt>
-      <View style={s.card}>
-        <Field
-          placeholder="Yeni lig adı"
-          maxLength={32}
-          value={name}
-          onChangeText={setName}
-        />
-        <Button
-          disabled={busy || name.trim().length < 3}
-          title="Lig kur"
-          onPress={() => void act("create")}
-        />
-        <Field
-          placeholder="8 karakterlik lig kodu"
-          autoCapitalize="characters"
-          maxLength={8}
-          value={invite}
-          onChangeText={setInvite}
-        />
-        <Button
-          disabled={busy || invite.trim().length !== 8}
-          secondary
-          title="Lige katıl"
-          onPress={() => void act("join")}
-        />
-      </View>
-      {groups.map((g) => (
-        <Button
-          key={g.code}
-          secondary={code !== g.code}
-          title={g.name}
-          onPress={() => setCode(g.code)}
-        />
-      ))}
       {!!code && (
-        <>
-          <Button
-            secondary
-            title={`Davet et · ${code}`}
-            onPress={() => {
-              void Share.share({ message: inviteMessage("group", code) });
-            }}
-          />
-          <RoomLobby
-            key={code}
-            league={code}
-            userId={userId}
-            onEnter={onEnter}
-          />
-          <Button secondary title="Günlük yarışa git" onPress={onDaily} />
+        <View style={[s.card, s.active]}>
+          <Txt style={s.muted}>🏆 AKTİF LİGİN</Txt>
+          <Txt style={s.title}>
+            {groups.find((g) => g.code === code)?.name || "Lig yükleniyor…"}
+          </Txt>
+          <Txt style={s.muted}>Lig kodu: {code} · Haftalık rekabet</Txt>
           <View style={s.row}>
             <Button
-              secondary={previous}
-              title="Bu hafta"
-              onPress={() => setPrevious(false)}
+              secondary
+              title="Lig değiştir ▾"
+              onPress={() => setSwitchLeague(!switchLeague)}
             />
             <Button
-              secondary={!previous}
-              title="Geçen hafta"
-              onPress={() => setPrevious(true)}
+              secondary
+              title="Arkadaşını davet et"
+              onPress={() =>
+                void Share.share({ message: inviteMessage("group", code) })
+              }
             />
           </View>
-          {board && (
-            <View style={s.card}>
-              <Txt style={s.heading}>Lig sıralaması</Txt>
-              <Txt style={s.muted}>
-                {board.weekStart} – {board.weekEnd} · Türkiye saati
-              </Txt>
-              <Txt>Günlük yarış + lig maçları · Tek haftalık toplam</Txt>
-              {board.board.map((p) => (
-                <View key={p.id} style={[s.card, p.id === userId && s.active]}>
-                  <Button
-                    secondary
-                    title={`#${p.rank} @${p.username} · ${p.points} puan ▾`}
-                    onPress={() => setExpanded(expanded === p.id ? "" : p.id)}
-                  />
-                  {expanded === p.id && (
-                    <>
-                      <Txt>
-                        Günlük yarış: {p.daily_points} puan · {p.daily_played}{" "}
-                        oyun
-                      </Txt>
-                      <Txt>
-                        Lig maçları: {p.match_points} puan · {p.played} maç
-                      </Txt>
-                      <Txt>
-                        {p.wins} G · {p.draws} B · {p.losses} M · %{p.win_rate}{" "}
-                        kazanma
-                      </Txt>
-                      {(Object.entries(names) as [Kind, string][]).map(
-                        ([kind, label]) => (
-                          <Txt key={kind}>
-                            {label}:{" "}
-                            {parts[kind]?.board.find((r) => r.id === p.id)
-                              ?.points ?? "…"}{" "}
-                            puan
-                          </Txt>
-                        ),
-                      )}
-                    </>
-                  )}
-                </View>
-              ))}
+        </View>
+      )}
+      {switchLeague && (
+        <View style={s.card}>
+          <Txt style={s.heading}>Liglerin</Txt>
+          {groups.map((g) => (
+            <Button
+              key={g.code}
+              secondary={g.code !== code}
+              title={`${g.code === code ? "✓ " : ""}${g.name}`}
+              onPress={() => {
+                setCode(g.code);
+                setSwitchLeague(false);
+                setSection("board");
+              }}
+            />
+          ))}
+        </View>
+      )}
+      <Button
+        secondary
+        title={manage ? "Lig işlemlerini kapat" : "＋ Lig kur / Kodla katıl"}
+        onPress={() => setManage(!manage)}
+      />
+      {(manage || (!groups.length && !code)) && (
+        <View style={s.card}>
+          <Txt style={s.heading}>Yeni bir rekabete katıl</Txt>
+          <Field
+            placeholder="Yeni lig adı"
+            maxLength={32}
+            value={name}
+            onChangeText={setName}
+          />
+          <Button
+            disabled={busy || name.trim().length < 3}
+            title="Lig kur"
+            onPress={() => void act("create")}
+          />
+          <Field
+            placeholder="8 karakterlik lig kodu"
+            autoCapitalize="characters"
+            maxLength={8}
+            value={invite}
+            onChangeText={setInvite}
+          />
+          <Button
+            disabled={busy || invite.trim().length !== 8}
+            secondary
+            title="Lige katıl"
+            onPress={() => void act("join")}
+          />
+        </View>
+      )}
+      {!!code && (
+        <>
+          <View style={s.row}>
+            <View style={{ flex: 1 }}>
+              <Button
+                secondary={section !== "board"}
+                title="🏆 Sıralama"
+                onPress={() => setSection("board")}
+              />
             </View>
+            <View style={{ flex: 1 }}>
+              <Button
+                secondary={section !== "rooms"}
+                title="⚽ Maç odaları"
+                onPress={() => setSection("rooms")}
+              />
+            </View>
+          </View>
+          {section === "rooms" ? (
+            <View style={s.card}>
+              <Txt style={s.glow}>
+                {groups.find((g) => g.code === code)?.name} · Lig odaları
+              </Txt>
+              <RoomLobby
+                key={code}
+                league={code}
+                userId={userId}
+                onEnter={onEnter}
+              />
+            </View>
+          ) : (
+            <>
+              <Button
+                secondary
+                title="Günlük yarıştan puan kazan →"
+                onPress={onDaily}
+              />
+              <View style={s.row}>
+                <Button
+                  secondary={previous}
+                  title="Bu hafta"
+                  onPress={() => setPrevious(false)}
+                />
+                <Button
+                  secondary={!previous}
+                  title="Geçen hafta"
+                  onPress={() => setPrevious(true)}
+                />
+              </View>
+              {board && (
+                <View style={s.card}>
+                  <Txt style={s.heading}>
+                    {groups.find((g) => g.code === code)?.name} · Sıralama
+                  </Txt>
+                  <Txt style={s.muted}>
+                    {board.weekStart} – {board.weekEnd} · Türkiye saati
+                  </Txt>
+                  <Txt>Günlük yarış + lig maçları · Tek haftalık toplam</Txt>
+                  {board.board.map((p) => (
+                    <View
+                      key={p.id}
+                      style={[s.card, p.id === userId && s.active]}
+                    >
+                      <Button
+                        secondary
+                        title={`#${p.rank} @${p.username} · ${p.points} puan ▾`}
+                        onPress={() =>
+                          setExpanded(expanded === p.id ? "" : p.id)
+                        }
+                      />
+                      {expanded === p.id && (
+                        <>
+                          <Txt>
+                            Günlük yarış: {p.daily_points} puan ·{" "}
+                            {p.daily_played} oyun
+                          </Txt>
+                          <Txt>
+                            Lig maçları: {p.match_points} puan · {p.played} maç
+                          </Txt>
+                          <Txt>
+                            {p.wins} G · {p.draws} B · {p.losses} M · %
+                            {p.win_rate} kazanma
+                          </Txt>
+                          {(Object.entries(names) as [Kind, string][]).map(
+                            ([kind, label]) => (
+                              <Txt key={kind}>
+                                {label}:{" "}
+                                {parts[kind]?.board.find((r) => r.id === p.id)
+                                  ?.points ?? "…"}{" "}
+                                puan
+                              </Txt>
+                            ),
+                          )}
+                        </>
+                      )}
+                    </View>
+                  ))}
+                </View>
+              )}
+            </>
           )}
         </>
       )}

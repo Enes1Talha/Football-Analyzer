@@ -15,7 +15,8 @@ import { useFonts } from "expo-font";
 import { Inter_400Regular } from "@expo-google-fonts/inter/400Regular";
 import { Inter_700Bold } from "@expo-google-fonts/inter/700Bold";
 import { Inter_800ExtraBold } from "@expo-google-fonts/inter/800ExtraBold";
-import Svg, { G, Path } from "react-native-svg";
+import Brand from "./Brand";
+import BootScreen from "./BootScreen";
 import SignIn from "./account/SignIn";
 import AccountGate from "./account/AccountGate";
 import Profile from "./account/Profile";
@@ -39,43 +40,26 @@ import {
   type Kind,
   type Difficulty,
 } from "./ui";
-function Brand() {
-  return (
-    <View style={[s.row, { gap: 6 }]}>
-      <Svg width={52} height={36} viewBox="0 0 136 88">
-        <G transform="translate(14 0) skewX(-12)" fill="#fff">
-          <Path
-            fillRule="evenodd"
-            d="M10 17H43V69H7V56H29V47H10L4 41V23L10 17ZM18 29V36H29V29H18Z"
-          />
-          <Path
-            fillRule="evenodd"
-            d="M56 17H83L89 23V63L83 69H56L50 63V23L56 17ZM64 30V56H75V30H64Z"
-          />
-          <Path
-            fill={colors.green}
-            d="M96 4H107V15H118V26H107V37H96V26H85V15H96V4ZM4 76H88L82 84H4V76Z"
-          />
-        </G>
-      </Svg>
-      <Txt style={[s.heading, { fontStyle: "italic" }]}>UZAT</Txt>
-    </View>
-  );
-}
 export default function App() {
   const [fonts, fontError] = useFonts({
     Inter_400Regular,
     Inter_700Bold,
     Inter_800ExtraBold,
   });
-  if (!fonts && !fontError)
-    return <View style={{ flex: 1, backgroundColor: colors.black }} />;
+  const [bootDone, setBootDone] = useState(false);
+  const ready = !!fonts || !!fontError;
   return (
     <SafeAreaProvider>
-      <MobileApp />
+      <View style={{ flex: 1, backgroundColor: colors.black }}>
+        {ready && <MobileApp />}
+        {!bootDone && (
+          <BootScreen ready={ready} onDone={() => setBootDone(true)} />
+        )}
+      </View>
     </SafeAreaProvider>
   );
 }
+
 function MobileApp() {
   const { session, loading, error: authError } = useSession();
   const [tab, setTab] = useState("play"),
@@ -228,8 +212,8 @@ function MobileApp() {
             paddingBottom: 28,
           }}
         >
-          {!!linkError && <Feedback text={linkError} />}{" "}
-          {!!authError && <Feedback text={authError} />}{" "}
+          {!!linkError && <Feedback text={linkError} />}
+          {!!authError && <Feedback text={authError} />}
           {recovery ? (
             <SignIn recovery onRecovered={() => setRecovery(false)} />
           ) : room ? (
@@ -270,11 +254,12 @@ function MobileApp() {
           ) : tab === "profile" ? (
             protectedView(
               <>
-                <Dashboard key={refresh} />
                 <Profile
                   email={session?.user.email}
                   onSaved={() => setRefresh((n) => n + 1)}
-                />
+                >
+                  <Dashboard key={refresh} />
+                </Profile>
               </>,
             )
           ) : daily ? (

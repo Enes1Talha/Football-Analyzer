@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Image, View } from "react-native";
 import * as ImagePicker from "expo-image-picker";
 import * as ImageManipulator from "expo-image-manipulator";
@@ -14,8 +14,10 @@ interface Details {
 export default function Profile({
   email,
   onSaved,
+  children,
 }: {
   email?: string;
+  children?: ReactNode;
   onSaved?: () => void;
 }) {
   const [draft, setDraft] = useState<Details | null>(null),
@@ -24,14 +26,18 @@ export default function Profile({
     [notice, setNotice] = useState(""),
     [retry, setRetry] = useState(0);
   const pending = useRef(false);
+  const [editing, setEditing] = useState(false);
+  const saved = useRef<Details | null>(null);
   useEffect(() => {
     let active = true;
     void rpc<Details>("game_profile")
       .then((p) => {
-        if (active)
+        if (active) {
+          saved.current = p;
           setDraft(
             p || { username: "", display_name: "", bio: "", avatar: "" },
           );
+        }
       })
       .catch((e) => {
         if (active) setError(e.message);
@@ -103,7 +109,9 @@ export default function Profile({
         p_bio: draft.bio,
         p_avatar: draft.avatar,
       });
+      saved.current = p;
       setDraft(p);
+      setEditing(false);
       setNotice("Profilin kaydedildi.");
       onSaved?.();
     } catch (e) {
@@ -114,82 +122,133 @@ export default function Profile({
     }
   }
   return (
-    <View style={s.card}>
-      <Txt style={s.title}>Profilim</Txt>
-      {draft ? (
-        <>
-          {!!draft.avatar && (
-            <Image
-              source={{ uri: draft.avatar }}
-              accessibilityLabel="Profil fotoğrafın"
-              style={{ width: 88, height: 88, borderRadius: 44 }}
+    <View style={s.gap}>
+      <View style={s.card}>
+        <Txt style={s.muted}>OYUNCU KARTIN</Txt>
+        {!editing && draft && (
+          <>
+            <View style={s.row}>
+              {!!draft.avatar && (
+                <Image
+                  source={{ uri: draft.avatar }}
+                  style={{ width: 64, height: 64, borderRadius: 32 }}
+                  accessibilityLabel="Profil fotoğrafın"
+                />
+              )}
+              <View style={{ flex: 1, gap: 4 }}>
+                <Txt style={s.title}>
+                  {draft.display_name || draft.username}
+                </Txt>
+                <Txt style={s.glow}>@{draft.username}</Txt>
+                {!!draft.bio && <Txt style={s.muted}>{draft.bio}</Txt>}
+              </View>
+            </View>
+            <Button
+              secondary
+              title="✎ Profili düzenle"
+              onPress={() => {
+                setEditing(true);
+                setNotice("");
+              }}
             />
-          )}
-          <Button
-            secondary
-            disabled={busy}
-            title="Fotoğraf değiştir"
-            onPress={() => void photo()}
-          />
-          {!!draft.avatar && (
+          </>
+        )}
+        {editing && <Txt style={s.title}>Profili düzenle</Txt>}
+        {editing && (
+          <>
+            {draft ? (
+              <>
+                {!!draft.avatar && (
+                  <Image
+                    source={{ uri: draft.avatar }}
+                    accessibilityLabel="Profil fotoğrafın"
+                    style={{ width: 88, height: 88, borderRadius: 44 }}
+                  />
+                )}
+                <Button
+                  secondary
+                  disabled={busy}
+                  title="Fotoğraf değiştir"
+                  onPress={() => void photo()}
+                />
+                {!!draft.avatar && (
+                  <Button
+                    secondary
+                    disabled={busy}
+                    title="Fotoğrafı kaldır"
+                    onPress={() => setDraft({ ...draft, avatar: "" })}
+                  />
+                )}
+                <Txt>Görünen ad</Txt>
+                <Field
+                  value={draft.display_name}
+                  editable={!busy}
+                  maxLength={40}
+                  onChangeText={(v) => setDraft({ ...draft, display_name: v })}
+                />
+                <Txt>Kullanıcı adı</Txt>
+                <Field
+                  autoCapitalize="none"
+                  value={draft.username}
+                  editable={!busy}
+                  maxLength={20}
+                  onChangeText={(v) =>
+                    setDraft({ ...draft, username: v.toLowerCase() })
+                  }
+                />
+                <Txt>Biyografi</Txt>
+                <Field
+                  multiline
+                  value={draft.bio}
+                  editable={!busy}
+                  maxLength={160}
+                  onChangeText={(v) => setDraft({ ...draft, bio: v })}
+                />
+                <Button
+                  disabled={busy}
+                  title={busy ? "Kaydediliyor…" : "Profili kaydet"}
+                  onPress={() => void save()}
+                />
+              </>
+            ) : (
+              <Button
+                secondary
+                title="Profili yeniden yükle"
+                onPress={() => setRetry((n) => n + 1)}
+              />
+            )}
+            <Txt style={s.muted}>{email}</Txt>
             <Button
               secondary
               disabled={busy}
-              title="Fotoğrafı kaldır"
-              onPress={() => setDraft({ ...draft, avatar: "" })}
+              title="Vazgeç · Oyuncu kartına dön"
+              onPress={() => {
+                setDraft(saved.current);
+                setEditing(false);
+                setError("");
+              }}
             />
-          )}
-          <Txt>Görünen ad</Txt>
-          <Field
-            value={draft.display_name}
-            editable={!busy}
-            maxLength={40}
-            onChangeText={(v) => setDraft({ ...draft, display_name: v })}
-          />
-          <Txt>Kullanıcı adı</Txt>
-          <Field
-            autoCapitalize="none"
-            value={draft.username}
-            editable={!busy}
-            maxLength={20}
-            onChangeText={(v) =>
-              setDraft({ ...draft, username: v.toLowerCase() })
-            }
-          />
-          <Txt>Biyografi</Txt>
-          <Field
-            multiline
-            value={draft.bio}
-            editable={!busy}
-            maxLength={160}
-            onChangeText={(v) => setDraft({ ...draft, bio: v })}
-          />
+          </>
+        )}
+        {!!notice && <Feedback good text={notice} />}
+        {!!error && <Feedback text={error} />}
+        {editing && (
           <Button
+            secondary
             disabled={busy}
-            title={busy ? "Kaydediliyor…" : "Profili kaydet"}
-            onPress={() => void save()}
+            title="Bu cihazdan çıkış yap"
+            onPress={() => {
+              void client!.auth
+                .signOut({ scope: "local" })
+                .then(({ error: e }) => {
+                  if (e) setError(e.message);
+                });
+            }}
           />
-        </>
-      ) : (
-        <Button
-          secondary
-          title="Profili yeniden yükle"
-          onPress={() => setRetry((n) => n + 1)}
-        />
-      )}
-      <Txt style={s.muted}>{email}</Txt>
-      {!!notice && <Feedback good text={notice} />}{" "}
-      {!!error && <Feedback text={error} />}
-      <Button
-        secondary
-        disabled={busy}
-        title="Bu cihazdan çıkış yap"
-        onPress={() => {
-          void client!.auth.signOut({ scope: "local" }).then(({ error: e }) => {
-            if (e) setError(e.message);
-          });
-        }}
-      />
+        )}
+        {!draft && !error && <Txt style={s.muted}>Profil yükleniyor…</Txt>}
+      </View>
+      {!editing && children}
     </View>
   );
 }

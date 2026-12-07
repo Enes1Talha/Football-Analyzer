@@ -151,7 +151,7 @@ export default function SignIn({
             ))}
         </View>
       )}
-      {!!error && <Feedback text={error} />}{" "}
+      {!!error && <Feedback text={error} />}
       {!!notice && <Feedback good text={notice} />}
     </View>
   );
