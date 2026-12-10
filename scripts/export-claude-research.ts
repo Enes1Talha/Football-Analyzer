@@ -16,7 +16,7 @@ for(let i=0;i<clubs.length;i++) for(let j=i+1;j<clubs.length;j++) {
 }
 const pending=JSON.parse(readFileSync('scripts/claude-batch1-admission.json','utf8')).players.filter((p:any)=>!p.accepted&&!players.some(existing=>existing.name===p.name));
 const snapshot={
- snapshotDate:'2026-11-28',excludedPlayerIds:['wd-Q192974'],exclusionNote:'Do not propose or re-import this excluded player or questions featuring him.',purpose:'Research exclusion and gap list, not an official or exhaustive career database.',
+ snapshotDate:new Date().toLocaleDateString('sv-SE', {timeZone:'Europe/Istanbul'}),excludedPlayerIds:['wd-Q192974'],exclusionNote:'Do not propose or re-import this excluded player or questions featuring him.',purpose:'Research exclusion and gap list, not an official or exhaustive career database.',
  counts:{players:players.length,clubs:clubs.length,anagrams:words.size,careerTrails:careerTrails.length,moreLess:moreLessQuestions.length},supportedClubs:clubs,
  moreLessQuestions,
  careerTrails,

@@ -4,7 +4,7 @@ import { rpc } from "./api";
 import { inviteMessage } from "../game/invite";
 import { RoomLobby } from "../game/Rooms";
 import type { RoomState } from "../game/room-api";
-import { Button, Field, Feedback, Txt, s, names, type Kind } from "../ui";
+import { Button, Field, Feedback, Txt, s, names, type Kind, LoadingCard } from "../ui";
 interface Group {
   code: string;
   name: string;
@@ -54,8 +54,10 @@ export default function League({
     [switchLeague, setSwitchLeague] = useState(false),
     [section, setSection] = useState<"board" | "rooms">("board");
   const pending = useRef(false);
+  const [loadingGroups, setLoadingGroups] = useState(true);
   useEffect(() => {
     let active = true;
+    setLoadingGroups(true);
     void rpc<{ groups: Group[] }>("game_group")
       .then((d) => {
         if (active) {
@@ -71,7 +73,7 @@ export default function League({
       })
       .catch((e) => {
         if (active) setError(e.message);
-      });
+      }).finally(() => { if (active) setLoadingGroups(false); });
     return () => {
       active = false;
     };
@@ -172,6 +174,8 @@ export default function League({
   return (
     <View style={s.gap}>
       <Txt style={s.title}>Arkadaş ligi</Txt>
+      {!!error && <Feedback text={error} />}
+      {loadingGroups && !code && <LoadingCard label="Liglerin yükleniyor…" />}
       {!!code && (
         <View style={[s.card, s.active]}>
           <Txt style={s.muted}>🏆 AKTİF LİGİN</Txt>
@@ -179,6 +183,7 @@ export default function League({
             {groups.find((g) => g.code === code)?.name || "Lig yükleniyor…"}
           </Txt>
           <Txt style={s.muted}>Lig kodu: {code} · Haftalık rekabet</Txt>
+          <Button title={section === "rooms" ? "Sıralamayı gör" : "⚽ Lig maçı oyna"} onPress={() => setSection(section === "rooms" ? "board" : "rooms")} />
           <View style={s.row}>
             <Button
               secondary
@@ -189,7 +194,7 @@ export default function League({
               secondary
               title="Arkadaşını davet et"
               onPress={() =>
-                void Share.share({ message: inviteMessage("group", code) })
+                void Share.share({ message: inviteMessage("group", code) }).catch(() => setError("Davet paylaşılamadı. Yukarıdaki lig kodunu arkadaşına iletebilirsin."))
               }
             />
           </View>
@@ -217,7 +222,7 @@ export default function League({
         title={manage ? "Lig işlemlerini kapat" : "＋ Lig kur / Kodla katıl"}
         onPress={() => setManage(!manage)}
       />
-      {(manage || (!groups.length && !code)) && (
+      {(manage || (!loadingGroups && !groups.length && !code)) && (
         <View style={s.card}>
           <Txt style={s.heading}>Yeni bir rekabete katıl</Txt>
           <Field
@@ -295,6 +300,7 @@ export default function League({
                   onPress={() => setPrevious(true)}
                 />
               </View>
+              {!board && !error && <LoadingCard label="Lig sıralaması yükleniyor…" />}
               {board && (
                 <View style={s.card}>
                   <Txt style={s.heading}>
@@ -304,6 +310,11 @@ export default function League({
                     {board.weekStart} – {board.weekEnd} · Türkiye saati
                   </Txt>
                   <Txt>Günlük yarış + lig maçları · Tek haftalık toplam</Txt>
+                  {board.board.find(p => p.id === userId) && <View style={[s.notice,s.active]}>
+                    <Txt style={s.small}>{previous ? "Geçen haftaki yerin" : "Bu haftaki yerin"}</Txt>
+                    <Txt style={[s.heading,s.glow]}>#{board.board.find(p=>p.id===userId)!.rank} · {board.board.find(p=>p.id===userId)!.points} puan</Txt>
+                  </View>}
+                  {!board.board.length && <Txt style={s.muted}>Henüz sonuç yok. İlk lig maçıyla haftayı başlat.</Txt>}
                   {board.board.map((p) => (
                     <View
                       key={p.id}
@@ -349,7 +360,6 @@ export default function League({
           )}
         </>
       )}
-      {!!error && <Feedback text={error} />}
       <Button secondary title="Yenile" onPress={() => setRetry((n) => n + 1)} />
     </View>
   );

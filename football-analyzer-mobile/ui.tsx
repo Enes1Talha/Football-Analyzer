@@ -1,3 +1,5 @@
+import { useContext, useRef } from "react";
+import { FocusScroll, type FocusedInput } from "./FocusScroll";
 import {
   Text,
   View,
@@ -5,6 +7,7 @@ import {
   TextInput,
   StyleSheet,
   Linking,
+  Alert,
   type TextProps,
   type TextInputProps,
 } from "react-native";
@@ -25,6 +28,21 @@ export const names = {
   career: "Kariyer Rotası",
   more_less: "Hangisi Daha Fazla?",
 };
+export const descriptions = {
+  clubs: "İki takımın ortak futbolcusunu bul.",
+  anagram: "Harfleri çöz, süreyi yen.",
+  career: "Kulüpleri aç, futbolcuyu tanı.",
+  more_less: "İki futbolcunun sayılarını karşılaştır.",
+};
+export function ContextLabel({ text }: { text: string }) {
+  return <View style={s.context}><Txt style={s.caption}>{text}</Txt></View>;
+}
+export function LoadingCard({ label = "Yükleniyor…" }: { label?: string }) {
+  return <View accessibilityRole="progressbar" accessibilityLabel={label} style={s.card}>
+    <Txt style={s.muted}>{label}</Txt>
+    {["70%", "100%", "85%"].map((width, i) => <View key={i} style={{height:12,borderRadius:6,backgroundColor:"#252525",width:width as `${number}%`}} />)}
+  </View>;
+}
 export type Kind = keyof typeof names;
 export type Difficulty = "easy" | "medium" | "hard";
 export function Txt({ style, ...props }: TextProps) {
@@ -44,6 +62,7 @@ export function Button({
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityState={{ disabled }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [
@@ -59,11 +78,16 @@ export function Button({
   );
 }
 export function Field(props: TextInputProps) {
+  const input = useRef<FocusedInput>(null);
+  const focusScroll = useContext(FocusScroll);
   return (
     <TextInput
+      ref={input}
       placeholderTextColor={colors.muted}
       autoCorrect={false}
       {...props}
+      onFocus={event => { focusScroll(input.current); props.onFocus?.(event); }}
+      onBlur={event => { focusScroll(null); props.onBlur?.(event); }}
       style={[s.input, props.style]}
     />
   );
@@ -151,6 +175,7 @@ export function Choices({
         >
           <GameIcon kind={kind} />
           <Txt style={s.bold}>{name}</Txt>
+          <Txt style={s.small}>{descriptions[kind]}</Txt>
         </Pressable>
       ))}
     </View>
@@ -186,7 +211,7 @@ export function Source({ url }: { url?: string }) {
       secondary
       title="Kaynağı gör"
       onPress={() => {
-        void Linking.openURL(url).catch(() => {});
+        void Linking.openURL(url).catch(() => Alert.alert("Bağlantı açılamadı", "Kaynağı açmak için internet bağlantını kontrol edip tekrar dene."));
       }}
     />
   ) : null;
@@ -207,6 +232,9 @@ export const s = StyleSheet.create({
   },
   heading: { fontFamily: "Inter_700Bold", fontSize: 18, lineHeight: 25 },
   muted: { color: colors.muted },
+  small: { color: colors.muted, fontSize: 12, lineHeight: 17 },
+  caption: { color: colors.cyan, fontSize: 11, lineHeight: 16, fontFamily: "Inter_700Bold" },
+  context: { alignSelf: "flex-start", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 8, backgroundColor: "#00ffff0c", borderWidth: 1, borderColor: "#00ffff30" },
   glow: {
     color: colors.green,
     fontFamily: "Inter_700Bold",

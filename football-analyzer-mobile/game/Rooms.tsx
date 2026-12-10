@@ -4,6 +4,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { rpc } from "../account/api";
 import { inviteMessage } from "./invite";
 import { roomAction, type RoomState } from "./room-api";
+import { createRoomPoller } from "../../src/lib/room-polling";
 import {
   RoomClock,
   countdownSeconds,
@@ -16,6 +17,7 @@ import {
   Difficulties,
   Field,
   Feedback,
+  LoadingCard,
   Txt,
   s,
   names,
@@ -24,6 +26,7 @@ import {
 } from "../ui";
 import PlayerPicker from "./PlayerPicker";
 import { Comparison, Route } from "./Questions";
+import RoomSummary, { roomResult } from "./RoomSummary";
 const clubs = Array.from(new Set(players.flatMap((p) => [...p.clubs]))).sort();
 export function RoomLobby({
   onEnter,
@@ -52,6 +55,7 @@ export function RoomLobby({
     }[]
   >([]);
   const pending = useRef(false);
+  const [loadingRooms, setLoadingRooms] = useState(!!league);
   useEffect(() => {
     let alive = true;
     void AsyncStorage.getItem(`uzat-room:${userId}`).then((v) => {
@@ -80,6 +84,7 @@ export function RoomLobby({
         if (alive) setError((e as Error).message);
       } finally {
         reading = false;
+        if (alive) setLoadingRooms(false);
       }
     }
     void load();
@@ -190,6 +195,8 @@ export function RoomLobby({
             />
           </View>
         ))}
+      {league && loadingRooms && <LoadingCard label="Lig odaları yükleniyor…" />}
+      {league && !loadingRooms && !rooms.length && !error && <Txt style={s.muted}>Açık oda yok. İlk odayı sen kur, arkadaşını davet et.</Txt>}
       {!!error && <Feedback text={error} />}
     </View>
   );
@@ -237,39 +244,30 @@ export default function Room({
   }
   useEffect(() => {
     mounted.current = true;
-    let alive = true,
-      reading = false;
-    async function poll() {
-      if (reading || AppState.currentState !== "active") return;
-      reading = true;
-      try {
-        const next = await roomAction("state", initial.code);
-        if (alive) {
-          accept(next);
-          setConnection("");
-        }
-      } catch {
-        if (alive)
-          setConnection(
-            "Bağlantı bekleniyor. Oda kodun korundu; yeniden deneniyor.",
-          );
-      } finally {
-        reading = false;
-      }
-    }
-    void poll();
-    const timer = setInterval(() => void poll(), 350);
+    const poller = createRoomPoller({
+      read: () => roomAction("state", initial.code),
+      state: () => current.current,
+      active: () => AppState.currentState === "active",
+      onValue: (next) => { accept(next); setConnection(""); },
+      onError: () => setConnection(
+        "Bağlantı bekleniyor. Oda kodun korundu; yeniden deneniyor.",
+      ),
+    });
+    void poller.refresh();
     const ticks = setInterval(
-      () => setNow(clock.current.now(performance.now())),
+      () => {
+        if (AppState.currentState === "active")
+          setNow(clock.current.now(performance.now()));
+      },
       100,
     );
     const sub = AppState.addEventListener("change", (st) => {
-      if (st === "active") void poll();
+      if (st === "active") void poller.refresh();
+      else poller.pause();
     });
     return () => {
-      alive = false;
       mounted.current = false;
-      clearInterval(timer);
+      poller.stop();
       clearInterval(ticks);
       sub.remove();
     };
@@ -343,6 +341,7 @@ export default function Room({
       ],
     );
   }
+  const result = roomResult(state);
   return (
     <View style={[s.stage, s.room]}>
       <Txt style={s.heading}>{names[game]}</Txt>
@@ -352,29 +351,28 @@ export default function Room({
           : "NORMAL ARKADAŞ MAÇI"}{" "}
         · Oda {state.code}
       </Txt>
-      <View style={s.row}>
-        <View style={s.stat}>
-          <Txt style={s.glow}>Sen · {state.myScore || 0}</Txt>
-        </View>
-        <View style={s.stat}>
-          <Txt>
-            @{state.opponent || "Rakip bekleniyor"} · {state.opponentScore || 0}
-          </Txt>
-        </View>
-      </View>
+      {!!connection && <View accessibilityRole="alert" style={s.notice}><Txt style={{color:"#00ffff"}}>↻ Yeniden bağlanılıyor</Txt><Txt style={s.small}>{connection}</Txt></View>}
+      {!!error && <Feedback text={error} />}
+      <RoomSummary room={state} />
+      {done && <View style={[s.card, result.won && s.active]}>
+        <Txt style={[s.title, result.won ? s.glow : result.draw ? {color:"#00ffff"} : s.error]}>{result.title}</Txt>
+        {state.league ? <><Txt style={s.heading}>+{result.points} lig puanı</Txt><Txt style={s.muted}>{state.league.name} · Bu haftanın sıralamasına</Txt></> : <Txt style={s.muted}>Arkadaş maçı · Lig puanı verilmez.</Txt>}
+        {!!state.opponent && <Button disabled={busy} title="Rövanş · Aynı rakiple" onPress={() => void act("rematch")} />}
+        {canSwitch && <Button secondary title="Oyun değiştir" onPress={() => setSwitching(!switching)} />}
+      </View>}
       {(state.clubsMatch || state.careerMatch) && (
         <Txt>
           Tur {state.round || 1}
           {state.clubsMatch ? "/3" : " · Hedef 300 puan"}
         </Txt>
       )}
-      <Button
+      {!done && waiting && <Button
         secondary
-        title="Davet et / Oda kodunu paylaş"
+        title={`Davet et · ${state.code}`}
         onPress={() => {
-          void Share.share({ message: inviteMessage("room", state.code) });
+          void Share.share({ message: inviteMessage("room", state.code) }).catch(() => setError("Davet paylaşılamadı. Oda kodunu arkadaşına iletebilirsin."));
         }}
-      />
+      />}
       {!done && waiting && !state.roundDone && game === "clubs" && (
         <>
           <Txt>
@@ -510,7 +508,7 @@ export default function Room({
       )}
       {(done || state.roundDone) && (
         <>
-          <Feedback
+          {!done && <Feedback
             good={done ? state.won === true : state.roundWon === true}
             text={
               done
@@ -525,7 +523,7 @@ export default function Room({
                   ? "Turu kazandın!"
                   : "Tur tamamlandı"
             }
-          />
+          />}
           <Txt>{state.answer}</Txt>
           <Txt style={s.muted}>{state.reason}</Txt>
           {game === "career" && (
@@ -541,13 +539,6 @@ export default function Room({
               disabled
               choice={state.myChoice}
               onSelect={() => {}}
-            />
-          )}
-          {done && state.opponent && (
-            <Button
-              disabled={busy}
-              title="Rövanş · Aynı rakiple"
-              onPress={() => void act("rematch")}
             />
           )}
         </>
@@ -575,11 +566,11 @@ export default function Room({
       ) : (
         canSwitch && (
           <>
-            <Button
+            {!done && <Button
               secondary
               title="Odadan çıkmadan oyun değiştir"
               onPress={() => setSwitching(!switching)}
-            />
+            />}
             {switching && (
               <>
                 <Choices value={kind} onChange={setKind} />
@@ -598,8 +589,6 @@ export default function Room({
           </>
         )
       )}
-      {!!connection && <Txt style={s.muted}>{connection}</Txt>}
-      {!!error && <Feedback text={error} />}
       <Button
         secondary
         disabled={busy}

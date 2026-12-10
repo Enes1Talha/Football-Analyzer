@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AppState, Share, View } from "react-native";
 import { rpc } from "../account/api";
-import { Button, Choices, Feedback, Txt, s, names, type Kind } from "../ui";
+import { Button, Choices, Feedback, Txt, s, names, type Kind, LoadingCard } from "../ui";
 import PlayerPicker from "./PlayerPicker";
 import {
   Comparison,
@@ -165,7 +165,7 @@ export default function Daily() {
         Herkese aynı soru · Her oyunda günde bir sonuç · Türkiye saati
       </Txt>
       <Choices value={kind} disabled={busy} onChange={setKind} />
-      {!state && !error && <Txt>Yükleniyor…</Txt>}
+      {!state && !error && <LoadingCard label="Bugünün sorusu hazırlanıyor…" />}
       {state && (
         <View style={s.card}>
           <Txt>

@@ -560,7 +560,9 @@ if(oldLeague.weekStart<'2026-12-07') {assert.equal(oldLeague.unified,false);asse
 await as(2);await assert.rejects(unifiedLeague(),/üyesi/);
 await db.exec('reset role');
 await db.query("update public.game_group_members set joined_at='2026-12-07 00:01:00+03' where group_code=$1",[dailyLeague.code]);
-await db.exec("delete from public.game_daily_entries where day='2026-12-07'; delete from public.game_solo_daily_entries where day='2026-12-07'");
+// Earlier daily tests use today's date. Clear their results in this isolated
+// test database so they cannot leak into the fixed-week scoring assertions.
+await db.exec("delete from public.game_daily_entries; delete from public.game_solo_daily_entries");
 // Isolate fixed-week scoring fixtures from earlier tests using the real current date.
 await db.exec("update public.game_rooms set finished_at='2026-11-29 12:00:00+03' where finished_at is not null");
 for(let n=0;n<10;n++)await db.query(`insert into public.game_rooms(code,host_id,guest_id,game_kind,career_match,status,winner_id,created_at,starts_at,finished_at)

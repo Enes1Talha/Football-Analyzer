@@ -3,6 +3,7 @@ import {
   Alert,
   BackHandler,
   KeyboardAvoidingView,
+  Keyboard,
   Linking,
   Platform,
   Pressable,
@@ -17,6 +18,7 @@ import { Inter_700Bold } from "@expo-google-fonts/inter/700Bold";
 import { Inter_800ExtraBold } from "@expo-google-fonts/inter/800ExtraBold";
 import Brand from "./Brand";
 import BootScreen from "./BootScreen";
+import { FocusScroll, type FocusedInput } from "./FocusScroll";
 import SignIn from "./account/SignIn";
 import AccountGate from "./account/AccountGate";
 import Profile from "./account/Profile";
@@ -39,6 +41,8 @@ import {
   names,
   type Kind,
   type Difficulty,
+  ContextLabel,
+  LoadingCard,
 } from "./ui";
 export default function App() {
   const [fonts, fontError] = useFonts({
@@ -76,6 +80,28 @@ function MobileApp() {
     [recovery, setRecovery] = useState(false),
     [refresh, setRefresh] = useState(0);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const scrollOffset = useRef(0);
+  const focusedInput = useRef<FocusedInput | null>(null);
+  const focusTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  function revealInput() {
+    if (focusTimer.current) clearTimeout(focusTimer.current);
+    focusTimer.current = setTimeout(() => {
+      const input = focusedInput.current;
+      if (!input) return;
+      scroll.current?.measureInWindow((_sx, sy, _sw, sh) => {
+        input.measureInWindow((_x, y, _w, h) => {
+          if (focusedInput.current !== input) return;
+          // Leave space for the first suggestions or the nearby error message.
+          const overflow = y + h + 100 - (sy + sh);
+          if (overflow > 0) scroll.current?.scrollTo({y:scrollOffset.current + overflow,animated:true});
+        });
+      });
+    }, 180);
+  }
+  useEffect(() => {
+    const sub = Keyboard.addListener("keyboardDidShow", revealInput);
+    return () => { sub.remove(); if (focusTimer.current) clearTimeout(focusTimer.current); };
+  }, []);
   const activeRoom = useRef(room);
   activeRoom.current = room;
   function enter(r: RoomState) {
@@ -176,7 +202,7 @@ function MobileApp() {
   }, [room, playing, daily, tab]);
   const protectedView = (content: React.ReactNode) =>
     loading ? (
-      <Txt>Oturum kontrol ediliyor…</Txt>
+      <LoadingCard label="Oturum kontrol ediliyor…" />
     ) : !session ? (
       <SignIn />
     ) : (
@@ -194,15 +220,20 @@ function MobileApp() {
         }}
       >
         <Brand />
+        {(room || playing || daily) && <ContextLabel text={room ? (room.league ? `${room.league.name} · Lig maçı` : "Arkadaş maçı") : playing ? "Tek başına · Antrenman" : "Günlük yarış · Tek cevap hakkı"} />}
       </View>
       <KeyboardAvoidingView
         style={{ flex: 1 }}
         behavior={Platform.OS === "ios" ? "padding" : "height"}
       >
+        <FocusScroll.Provider value={input => { focusedInput.current=input; if(input) revealInput(); }}>
         <ScrollView
           ref={scroll}
           keyboardShouldPersistTaps="handled"
           keyboardDismissMode="on-drag"
+          automaticallyAdjustKeyboardInsets={false}
+          onScroll={e => { scrollOffset.current=e.nativeEvent.contentOffset.y; }}
+          scrollEventThrottle={16}
           contentContainerStyle={{
             padding: 16,
             gap: 16,
@@ -273,10 +304,9 @@ function MobileApp() {
             </>
           ) : (
             <>
-              <Txt style={s.title}>
+              <Txt style={[s.title, {fontSize:22,lineHeight:28}]}>
                 Son düdük <Txt style={[s.title, s.glow]}>senden.</Txt>
               </Txt>
-              <Txt style={s.muted}>Dört oyun. Tek tutku.</Txt>
               <View style={s.row}>
                 <View style={{ flex: 1 }}>
                   <Button
@@ -293,21 +323,15 @@ function MobileApp() {
                   />
                 </View>
               </View>
-              <Button
-                secondary
-                title="Günlük yarış ve sıralama →"
-                onPress={() => setDaily(true)}
-              />
               {mode === "solo" ? (
                 <View style={s.card}>
-                  <Txt style={s.heading}>Kendi rekorunu geç</Txt>
+                  <Txt style={s.heading}>Oyununu seç</Txt>
                   <Choices value={kind} onChange={setKind} />
                   {kind === "anagram" && (
                     <Difficulties value={difficulty} onChange={setDifficulty} />
                   )}
-                  <Txt style={s.muted}>
-                    Serbest antrenman. Rekorların bu cihazda saklanır; lig
-                    puanını etkilemez.
+                  <Txt style={s.small}>
+                    Antrenman · Rekorların bu cihazda saklanır. Lig puanı vermez.
                   </Txt>
                   <Button
                     title="Oyuna gir"
@@ -321,19 +345,21 @@ function MobileApp() {
               ) : (
                 protectedView(
                   <>
-                    <Dashboard key={refresh} compact />
                     <RoomLobby
                       key={roomCode}
                       initialCode={roomCode}
                       userId={session?.user.id || ""}
                       onEnter={enter}
                     />
+                    <Dashboard key={refresh} compact />
                   </>,
                 )
               )}
+              <Button secondary title="Günlük yarış ve sıralama →" onPress={() => setDaily(true)} />
             </>
           )}
         </ScrollView>
+        </FocusScroll.Provider>
       </KeyboardAvoidingView>
       {!room && !playing && !recovery && (
         <View

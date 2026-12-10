@@ -4,7 +4,7 @@ import * as ImagePicker from "expo-image-picker";
 import * as ImageManipulator from "expo-image-manipulator";
 import { client } from "./client";
 import { rpc } from "./api";
-import { Button, Feedback, Field, Txt, s } from "../ui";
+import { Button, Feedback, Field, Txt, s, LoadingCard } from "../ui";
 interface Details {
   username: string;
   display_name: string;
@@ -27,6 +27,7 @@ export default function Profile({
     [retry, setRetry] = useState(0);
   const pending = useRef(false);
   const [editing, setEditing] = useState(false);
+  const [settings, setSettings] = useState(false);
   const saved = useRef<Details | null>(null);
   useEffect(() => {
     let active = true;
@@ -148,6 +149,7 @@ export default function Profile({
               title="✎ Profili düzenle"
               onPress={() => {
                 setEditing(true);
+                setSettings(false);
                 setNotice("");
               }}
             />
@@ -232,7 +234,11 @@ export default function Profile({
         )}
         {!!notice && <Feedback good text={notice} />}
         {!!error && <Feedback text={error} />}
-        {editing && (
+        {!editing && draft && <Button secondary title={settings ? "Hesap ayarlarını kapat" : "⚙ Hesap ayarları"} onPress={() => setSettings(!settings)} />}
+        {settings && !editing && (
+          <>
+          <Txt style={s.heading}>Hesap ayarları</Txt>
+          <Txt style={s.muted}>{email}</Txt>
           <Button
             secondary
             disabled={busy}
@@ -242,11 +248,13 @@ export default function Profile({
                 .signOut({ scope: "local" })
                 .then(({ error: e }) => {
                   if (e) setError(e.message);
-                });
+                }).catch(() => setError("Çıkış yapılamadı. Tekrar dene."));
             }}
           />
+          </>
         )}
-        {!draft && !error && <Txt style={s.muted}>Profil yükleniyor…</Txt>}
+        {!draft && !error && <LoadingCard label="Profil yükleniyor…" />}
+        {!draft && !!error && <Button secondary title="Profili yeniden yükle" onPress={() => {setError("");setRetry(n=>n+1);}} />}
       </View>
       {!editing && children}
     </View>

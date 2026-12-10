@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { AppState, View } from "react-native";
 import { rpc } from "./api";
-import { Button, Feedback, Txt, s, names, type Kind } from "../ui";
+import { Button, Feedback, Txt, s, names, type Kind, LoadingCard } from "../ui";
 interface Player {
   id: string;
   username: string;
@@ -90,7 +90,7 @@ export default function DashboardView({
             ))}
           </View>
           <Txt style={s.muted}>
-            #{p.rank} · {data?.streak} maçlık galibiyet serisi
+            Genel sıralama #{p.rank} · {data?.streak} maçlık galibiyet serisi
           </Txt>
           <View
             style={{ height: 6, backgroundColor: "#252525", borderRadius: 3 }}
@@ -193,7 +193,7 @@ export default function DashboardView({
           )}
         </>
       )}
-      {!data && !error && <Txt>İstatistikler yükleniyor…</Txt>}
+      {!data && !error && <LoadingCard label="İstatistikler yükleniyor…" />}
       {!!error && <Feedback text={error} />}
       <Button
         secondary
