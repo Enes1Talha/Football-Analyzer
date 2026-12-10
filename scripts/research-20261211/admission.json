@@ -24,7 +24,7 @@
     "Gyökeres: Brighton senior cup appearances included"
   ],
   "sourcePolicy": "Researcher-reviewed accepted records. Original evidence preserved; independent checks are samples, not a full re-audit. Career sources are secondary and frozen at 2026-12-10.",
-  "productionApplied": false,
+  "productionApplied": true,
   "validation": [
     "Web and mobile TypeScript checks passed",
     "Next production build passed",
@@ -45,5 +45,13 @@
       "change": "Restore Brighton 2018–2021: eight senior cup appearances."
     }
   ],
-  "sourceAccessLimits": "Some supplied UEFA PDFs/statistics URLs could not be opened independently. Their records retain researcher-reviewed status, not independently reverified status."
+  "sourceAccessLimits": "Some supplied UEFA PDFs/statistics URLs could not be opened independently. Their records retain researcher-reviewed status, not independently reverified status.",
+  "productionVerification": {
+    "date": "2026-12-11",
+    "players": 630,
+    "anagrams": 443,
+    "careers": 89,
+    "moreLess": 365,
+    "method": "Supabase SQL Editor transaction success and count query"
+  }
 }
