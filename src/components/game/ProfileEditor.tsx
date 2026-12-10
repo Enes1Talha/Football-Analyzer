@@ -13,6 +13,7 @@ export default function ProfileEditor({ details, email, onSaved }: { details: Pl
   const [processing, setProcessing] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [editing, setEditing] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
   const changed = draft.username !== details.username || draft.display_name !== details.display_name || draft.bio !== details.bio || draft.avatar !== details.avatar;
   async function save(event: React.FormEvent) {
@@ -20,13 +21,14 @@ export default function ProfileEditor({ details, email, onSaved }: { details: Pl
     try {
       const { data, error: failure } = await supabase.rpc("game_update_profile", { p_username: draft.username, p_display_name: draft.display_name, p_bio: draft.bio, p_avatar: draft.avatar });
       if (failure) throw failure;
-      setDraft(data as PlayerDetails); onSaved(data as PlayerDetails); setMessage("Profilin kaydedildi.");
+      setDraft(data as PlayerDetails); onSaved(data as PlayerDetails); setMessage("Profilin kaydedildi."); setEditing(false);
     } catch (e) { setError(gameError(e as Error)); }
     finally { setBusy(false); }
   }
   return <section className="card-glow p-5 sm:p-6 space-y-6">
     <div><h2 className="text-xl font-bold">Profilim</h2><p className="mt-1 text-sm text-zinc-400">Sahada kendi tarzını göster.</p></div>
-    <form onSubmit={save} className="space-y-5">
+    {!editing && <div className="space-y-4"><div className="flex items-center gap-4"><ProfileAvatar photo={details.avatar} large/><div><h3 className="text-xl font-bold">{details.display_name || details.username}</h3><p className="text-neon-green">@{details.username}</p><p className="text-sm text-zinc-400">{details.bio}</p></div></div><button onClick={()=>setEditing(true)} className="rounded-lg border border-neon-cyan/40 px-4 py-3 text-neon-cyan">Profili düzenle</button></div>}
+    {editing && <form onSubmit={save} className="space-y-5">
       <fieldset disabled={busy || processing} className="space-y-5 disabled:opacity-70">
         <div className="flex flex-wrap items-center gap-5">
           <ProfileAvatar photo={draft.avatar} large />
@@ -55,9 +57,11 @@ export default function ProfileEditor({ details, email, onSaved }: { details: Pl
         {changed && <button type="button" disabled={busy || processing} onClick={() => { setDraft(details); setError(""); setMessage(""); }} className="text-sm text-zinc-400">Vazgeç</button>}
       </div>
       {changed && <p className="text-xs text-zinc-500">Henüz kaydedilmemiş değişikliklerin var.</p>}
-    </form>
-    <div className="border-t border-pitch-border pt-5 space-y-2 text-sm">
-      <h3 className="font-bold">Hesap bilgileri</h3>
+      <button type="button" disabled={busy || processing} onClick={()=>{setDraft(details);setEditing(false);setError('');}} className="text-sm text-zinc-400">Oyuncu kartına dön</button>
+    </form>}
+    {!editing && message && <p role="status" className="text-neon-green text-sm">{message}</p>}
+    <details className="border-t border-pitch-border pt-5 space-y-2 text-sm">
+      <summary className="font-bold cursor-pointer">Hesap ayarları</summary>
       <p className="break-all text-zinc-400">{email}</p><p className="text-xs text-zinc-500">E-posta adresin diğer oyunculara gösterilmez.</p>
       <p className="text-xs text-zinc-500">Katılma tarihi: {new Date(details.created_at).toLocaleDateString("tr-TR")}</p>
       <button type="button" disabled={busy || !email} className="pt-2 text-sm text-neon-cyan disabled:opacity-40" onClick={async () => {
@@ -70,6 +74,6 @@ export default function ProfileEditor({ details, email, onSaved }: { details: Pl
         } catch (e) { setError(gameError(e as Error)); }
         finally { setBusy(false); }
       }}>Şifre yenileme bağlantısı gönder</button>
-    </div>
+    </details>
   </section>;
 }
