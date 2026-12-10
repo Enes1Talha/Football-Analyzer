@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "added": {
+    "clubPlayers": 38,
+    "careerOnlyPlayers": 1,
+    "clubLinks": 1,
+    "anagrams": 120,
+    "careers": 37,
+    "moreLess": 150
+  },
+  "totals": {
+    "players": 630,
+    "anagrams": 443,
+    "careers": 89,
+    "moreLess": 365
+  },
+  "deferred": {
+    "clubPlayers": 10,
+    "careers": 2
+  },
+  "corrections": [
+    "SOLSKJR → SOLSKJAER",
+    "Saliba: Arsenal appearances start in 2022, after the loan spells",
+    "Gyökeres: Brighton senior cup appearances included"
+  ],
+  "sourcePolicy": "Researcher-reviewed accepted records. Original evidence preserved; independent checks are samples, not a full re-audit. Career sources are secondary and frozen at 2026-12-10.",
+  "productionApplied": false,
+  "validation": [
+    "Web and mobile TypeScript checks passed",
+    "Next production build passed",
+    "Mobile screen tests passed",
+    "Full isolated PGlite game suite passed",
+    "Latest database/client catalogs equal; repeat application is idempotent; room snapshots unchanged",
+    "No duplicate normalized anagram answer or player name"
+  ],
+  "independentCorrectionSources": [
+    {
+      "player": "William Saliba",
+      "url": "https://arsenal-fc.shorthandstories.com/saliba-loving-life-in-london-on-and-off-the-pitch/index.html",
+      "change": "Move Arsenal playing period to 2022–present after loan spells."
+    },
+    {
+      "player": "Viktor Gyökeres",
+      "url": "https://www.brightonandhovealbion.com/media-article/Gyokeres-joins-Sky-Blues",
+      "change": "Restore Brighton 2018–2021: eight senior cup appearances."
+    }
+  ],
+  "sourceAccessLimits": "Some supplied UEFA PDFs/statistics URLs could not be opened independently. Their records retain researcher-reviewed status, not independently reverified status."
+}

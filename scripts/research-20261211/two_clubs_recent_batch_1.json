@@ -1,0 +1,3462 @@
+{
+ "schemaVersion": "uzat-research-1.3",
+ "batchId": "r1210-two-clubs",
+ "researchedAt": "2026-12-10",
+ "cutoffDate": "2026-12-10",
+ "accepted": {
+  "newPlayers": [
+   {
+    "id": "r1210-tc-alejandro-garnacho",
+    "recordType": "new_player",
+    "name": "Alejandro Garnacho",
+    "aliases": [
+     "Garnacho"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Manchester United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Chelsea": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045976",
+       "date": "2025-11-25",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+       "tier": "official",
+       "matchNote": "Gittens/Acheampong subs inferred by summarizer, not used",
+       "contentVerified": true
+      }
+     ],
+     "Manchester United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044465",
+       "date": "2025-05-21",
+       "competition": "UEL final",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-alisson-becker",
+    "recordType": "new_player",
+    "name": "Alisson Becker",
+    "aliases": [
+     "Alisson"
+    ],
+    "clubs": [
+     "Liverpool",
+     "Roma"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Liverpool": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027156",
+       "date": "2019-04-17",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027125",
+       "date": "2020-02-18",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Roma": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2021705",
+       "date": "2018-04-10",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-anthony-gordon",
+    "recordType": "new_player",
+    "name": "Anthony Gordon",
+    "aliases": [
+     "Gordon"
+    ],
+    "clubs": [
+     "Barcelona",
+     "Newcastle United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Barcelona": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049561",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049576",
+       "date": "2026-10-13",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Newcastle United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2039110",
+       "date": "2023-10-04",
+       "competition": "UCL group stage",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-antonio-rudiger",
+    "recordType": "new_player",
+    "name": "Antonio Rüdiger",
+    "aliases": [
+     "Rüdiger"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Chelsea": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2029498",
+       "date": "2021-05-29",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_match_report_article",
+       "matchId": "2039970",
+       "date": "2024-06-01",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "caveat": "SPS (oyuncu özet istatistiği) PDF'inden; ilk 11 sırası tahmini",
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-bertrand-traore",
+    "recordType": "new_player",
+    "name": "Bertrand Traoré",
+    "aliases": [
+     "Traoré"
+    ],
+    "clubs": [
+     "Ajax",
+     "Lyon"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Ajax": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2019702",
+       "date": "2017-05-24",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2042089",
+       "date": "2024-09-26",
+       "competition": "UEL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Lyon": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2026851",
+       "date": "2019-02-19",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-bradley-barcola",
+    "recordType": "new_player",
+    "name": "Bradley Barcola",
+    "aliases": [
+     "Barcola"
+    ],
+    "clubs": [
+     "Liverpool",
+     "Paris Saint-Germain"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Liverpool": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+       "contentVerified": true
+      }
+     ],
+     "Paris Saint-Germain": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044466",
+       "date": "2025-05-31",
+       "competition": "UCL final",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045938",
+       "date": "2025-10-01",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+       "tier": "official",
+       "matchNote": "GK truncated",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-chris-smalling",
+    "recordType": "new_player",
+    "name": "Chris Smalling",
+    "aliases": [
+     "Smalling"
+    ],
+    "clubs": [
+     "Manchester United",
+     "Roma"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Manchester United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2019702",
+       "date": "2017-05-24",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Roma": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2033451",
+       "date": "2022-05-25",
+       "competition": "UECL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2022/2033451_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-denzel-dumfries",
+    "recordType": "new_player",
+    "name": "Denzel Dumfries",
+    "aliases": [
+     "Dumfries"
+    ],
+    "clubs": [
+     "Inter",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Inter": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037765",
+       "date": "2023-06-10",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044466",
+       "date": "2025-05-31",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049553",
+       "date": "2026-09-08",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-david-hancko",
+    "recordType": "new_player",
+    "name": "Dávid Hancko",
+    "aliases": [
+     "Hancko"
+    ],
+    "clubs": [
+     "Atlético Madrid",
+     "Feyenoord"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Atlético Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049608",
+       "date": "2026-11-03",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Feyenoord": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044484",
+       "date": "2025-02-18",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044476",
+       "date": "2025-02-12",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-felipe",
+    "recordType": "new_player",
+    "name": "Felipe",
+    "aliases": [],
+    "clubs": [
+     "Atlético Madrid",
+     "Porto"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Atlético Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027125",
+       "date": "2020-02-18",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+       "tier": "official",
+       "matchNote": "#5 printed as \"Thomas\" (Thomas Partey; same #5 printed as Thomas Partey in 2041994)",
+       "contentVerified": true
+      }
+     ],
+     "Porto": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027156",
+       "date": "2019-04-17",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-ferland-mendy",
+    "recordType": "new_player",
+    "name": "Ferland Mendy",
+    "aliases": [
+     "Mendy"
+    ],
+    "clubs": [
+     "Lyon",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Lyon": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2026851",
+       "date": "2019-02-19",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2034586",
+       "date": "2022-05-28",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_match_report_article",
+       "matchId": "2039970",
+       "date": "2024-06-01",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "caveat": "SPS (oyuncu özet istatistiği) PDF'inden; ilk 11 sırası tahmini",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-frenkie-de-jong",
+    "recordType": "new_player",
+    "name": "Frenkie de Jong",
+    "aliases": [
+     "Jong"
+    ],
+    "clubs": [
+     "Ajax",
+     "Barcelona"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Ajax": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027155",
+       "date": "2019-04-16",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Barcelona": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045938",
+       "date": "2025-10-01",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044823",
+       "date": "2025-03-05",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045976",
+       "date": "2025-11-25",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-igor-paixao",
+    "recordType": "new_player",
+    "name": "Igor Paixão",
+    "aliases": [
+     "Paixão"
+    ],
+    "clubs": [
+     "Feyenoord",
+     "Marseille"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Feyenoord": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044484",
+       "date": "2025-02-18",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044476",
+       "date": "2025-02-12",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Marseille": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2050071",
+       "date": "2026-09-17",
+       "competition": "UEL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-jeremiah-st-juste",
+    "recordType": "new_player",
+    "name": "Jeremiah St. Juste",
+    "aliases": [
+     "Juste"
+    ],
+    "clubs": [
+     "Feyenoord",
+     "Sporting CP"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Feyenoord": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049561",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+       "tier": "official",
+       "matchNote": "names as printed (short forms)",
+       "contentVerified": true
+      }
+     ],
+     "Sporting CP": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2041994",
+       "date": "2024-11-26",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-john-stones",
+    "recordType": "new_player",
+    "name": "John Stones",
+    "aliases": [
+     "Stones"
+    ],
+    "clubs": [
+     "Inter",
+     "Manchester City"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Inter": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049553",
+       "date": "2026-09-08",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester City": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2029498",
+       "date": "2021-05-29",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037765",
+       "date": "2023-06-10",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037770",
+       "date": "2023-04-11",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-jude-bellingham",
+    "recordType": "new_player",
+    "name": "Jude Bellingham",
+    "aliases": [
+     "Bellingham"
+    ],
+    "clubs": [
+     "Borussia Dortmund",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Borussia Dortmund": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2036585",
+       "date": "2023-02-15",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_match_report_article",
+       "matchId": "2039970",
+       "date": "2024-06-01",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "caveat": "SPS (oyuncu özet istatistiği) PDF'inden; ilk 11 sırası tahmini",
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049553",
+       "date": "2026-09-08",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-jules-kounde",
+    "recordType": "new_player",
+    "name": "Jules Koundé",
+    "aliases": [
+     "Koundé"
+    ],
+    "clubs": [
+     "Barcelona",
+     "Sevilla"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Barcelona": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049561",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049576",
+       "date": "2026-10-13",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045938",
+       "date": "2025-10-01",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044823",
+       "date": "2025-03-05",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045976",
+       "date": "2025-11-25",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Sevilla": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2030143",
+       "date": "2020-08-21",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-karim-adeyemi",
+    "recordType": "new_player",
+    "name": "Karim Adeyemi",
+    "aliases": [
+     "Adeyemi"
+    ],
+    "clubs": [
+     "Barcelona",
+     "Borussia Dortmund"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Barcelona": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049561",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049576",
+       "date": "2026-10-13",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Borussia Dortmund": [
+      {
+       "type": "uefa_match_report_article",
+       "matchId": "2039970",
+       "date": "2024-06-01",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "caveat": "SPS (oyuncu özet istatistiği) PDF'inden; ilk 11 sırası tahmini",
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2036585",
+       "date": "2023-02-15",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-kyle-walker",
+    "recordType": "new_player",
+    "name": "Kyle Walker",
+    "aliases": [
+     "Walker"
+    ],
+    "clubs": [
+     "AC Milan",
+     "Manchester City"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "AC Milan": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044484",
+       "date": "2025-02-18",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044476",
+       "date": "2025-02-12",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester City": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2029498",
+       "date": "2021-05-29",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-lisandro-martinez",
+    "recordType": "new_player",
+    "name": "Lisandro Martínez",
+    "aliases": [
+     "Martínez"
+    ],
+    "clubs": [
+     "Ajax",
+     "Manchester United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Ajax": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2032725",
+       "date": "2021-11-24",
+       "competition": "UCL group stage",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester United": [
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-marc-cucurella",
+    "recordType": "new_player",
+    "name": "Marc Cucurella",
+    "aliases": [
+     "Cucurella"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Chelsea": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045976",
+       "date": "2025-11-25",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+       "tier": "official",
+       "matchNote": "Gittens/Acheampong subs inferred by summarizer, not used",
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049553",
+       "date": "2026-09-08",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-mason-mount",
+    "recordType": "new_player",
+    "name": "Mason Mount",
+    "aliases": [
+     "Mount"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Manchester United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Chelsea": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2029498",
+       "date": "2021-05-29",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044465",
+       "date": "2025-05-21",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-matteo-darmian",
+    "recordType": "new_player",
+    "name": "Matteo Darmian",
+    "aliases": [
+     "Darmian"
+    ],
+    "clubs": [
+     "Inter",
+     "Manchester United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Inter": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037765",
+       "date": "2023-06-10",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044466",
+       "date": "2025-05-31",
+       "competition": "UCL final",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2019702",
+       "date": "2017-05-24",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-morten-hjulmand",
+    "recordType": "new_player",
+    "name": "Morten Hjulmand",
+    "aliases": [
+     "Hjulmand"
+    ],
+    "clubs": [
+     "Atlético Madrid",
+     "Sporting CP"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Atlético Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Sporting CP": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2041994",
+       "date": "2024-11-26",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-n-golo-kante",
+    "recordType": "new_player",
+    "name": "N'Golo Kanté",
+    "aliases": [
+     "Kanté"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Fenerbahçe"
+    ],
+    "turkeyLinked": true,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Chelsea": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2029498",
+       "date": "2021-05-29",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Fenerbahçe": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049213",
+       "date": "2026-08-18",
+       "competition": "UCL play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049213_FR.pdf",
+       "tier": "official",
+       "matchNote": "partial XI recorded earlier",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-nathan-ake",
+    "recordType": "new_player",
+    "name": "Nathan Aké",
+    "aliases": [
+     "Aké"
+    ],
+    "clubs": [
+     "Fenerbahçe",
+     "Manchester City"
+    ],
+    "turkeyLinked": true,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Fenerbahçe": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049213",
+       "date": "2026-08-18",
+       "competition": "UCL play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049213_FR.pdf",
+       "tier": "official",
+       "matchNote": "partial XI recorded earlier",
+       "contentVerified": true
+      }
+     ],
+     "Manchester City": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037765",
+       "date": "2023-06-10",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037770",
+       "date": "2023-04-11",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-nicola-zalewski",
+    "recordType": "new_player",
+    "name": "Nicola Zalewski",
+    "aliases": [
+     "Zalewski"
+    ],
+    "clubs": [
+     "Inter",
+     "Roma"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Inter": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044466",
+       "date": "2025-05-31",
+       "competition": "UCL final",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Roma": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2033451",
+       "date": "2022-05-25",
+       "competition": "UECL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2022/2033451_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-noussair-mazraoui",
+    "recordType": "new_player",
+    "name": "Noussair Mazraoui",
+    "aliases": [
+     "Mazraoui"
+    ],
+    "clubs": [
+     "Ajax",
+     "Manchester United"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Ajax": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027155",
+       "date": "2019-04-16",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2032725",
+       "date": "2021-11-24",
+       "competition": "UCL group stage",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Manchester United": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044465",
+       "date": "2025-05-21",
+       "competition": "UEL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-rafael-leao",
+    "recordType": "new_player",
+    "name": "Rafael Leão",
+    "aliases": [
+     "Leão"
+    ],
+    "clubs": [
+     "AC Milan",
+     "Galatasaray"
+    ],
+    "turkeyLinked": true,
+    "recentEra": true,
+    "evidenceByClub": {
+     "AC Milan": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044484",
+       "date": "2025-02-18",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044476",
+       "date": "2025-02-12",
+       "competition": "UCL KO play-off",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Galatasaray": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049576",
+       "date": "2026-10-13",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-ronald-araujo",
+    "recordType": "new_player",
+    "name": "Ronald Araújo",
+    "aliases": [
+     "Araújo"
+    ],
+    "clubs": [
+     "Barcelona",
+     "Liverpool"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Barcelona": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2045976",
+       "date": "2025-11-25",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Liverpool": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-ryan-gravenberch",
+    "recordType": "new_player",
+    "name": "Ryan Gravenberch",
+    "aliases": [
+     "Gravenberch"
+    ],
+    "clubs": [
+     "Ajax",
+     "Liverpool"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Ajax": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2032725",
+       "date": "2021-11-24",
+       "competition": "UCL group stage",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Liverpool": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049560",
+       "date": "2026-09-09",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-salih-ozcan",
+    "recordType": "new_player",
+    "name": "Salih Özcan",
+    "aliases": [
+     "Özcan"
+    ],
+    "clubs": [
+     "Beşiktaş",
+     "Borussia Dortmund"
+    ],
+    "turkeyLinked": true,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Beşiktaş": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2050071",
+       "date": "2026-09-17",
+       "competition": "UEL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Borussia Dortmund": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2036585",
+       "date": "2023-02-15",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-thomas-partey",
+    "recordType": "new_player",
+    "name": "Thomas Partey",
+    "aliases": [
+     "Partey",
+     "Thomas"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Atlético Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Arsenal": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2041994",
+       "date": "2024-11-26",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Atlético Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027125",
+       "date": "2020-02-18",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+       "tier": "official",
+       "matchNote": "#5 printed as \"Thomas\" (Thomas Partey; same #5 printed as Thomas Partey in 2041994)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-viktor-gyokeres",
+    "recordType": "new_player",
+    "name": "Viktor Gyökeres",
+    "aliases": [
+     "Gyökeres"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Sporting CP"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Arsenal": [
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Sporting CP": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2041994",
+       "date": "2024-11-26",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-william-saliba",
+    "recordType": "new_player",
+    "name": "William Saliba",
+    "aliases": [
+     "Saliba"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Marseille"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Arsenal": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2039920",
+       "date": "2024-02-21",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2041994",
+       "date": "2024-11-26",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ],
+     "Marseille": [
+      {
+       "type": "uefa_match_report_article",
+       "matchId": "UEFA-article-FEY-OM-2022",
+       "date": "2022-04-28",
+       "competition": "UECL SF (UEFA.com match report)",
+       "role": "starter",
+       "url": "https://www.uefa.com/news/0274-1504f35f5360-9087ce3351b9-1000--highlights-report-feyenoord-edge-thriller/",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-yann-sommer",
+    "recordType": "new_player",
+    "name": "Yann Sommer",
+    "aliases": [
+     "Sommer"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Inter"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Bayern Munich": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2037770",
+       "date": "2023-04-11",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Inter": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044466",
+       "date": "2025-05-31",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-alvaro-carreras",
+    "recordType": "new_player",
+    "name": "Álvaro Carreras",
+    "aliases": [
+     "Carreras"
+    ],
+    "clubs": [
+     "Benfica",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Benfica": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2044823",
+       "date": "2025-03-05",
+       "competition": "UCL R16",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "sub_on",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   },
+   {
+    "id": "r1210-tc-eder-militao",
+    "recordType": "new_player",
+    "name": "Éder Militão",
+    "aliases": [
+     "Militão"
+    ],
+    "clubs": [
+     "Porto",
+     "Real Madrid"
+    ],
+    "turkeyLinked": false,
+    "recentEra": true,
+    "evidenceByClub": {
+     "Porto": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2027156",
+       "date": "2019-04-17",
+       "competition": "UCL QF",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      }
+     ],
+     "Real Madrid": [
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2034586",
+       "date": "2022-05-28",
+       "competition": "UCL final",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_full_time_report",
+       "matchId": "2049622",
+       "date": "2026-11-04",
+       "competition": "UCL league phase",
+       "role": "starter",
+       "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+       "tier": "official",
+       "matchNote": null,
+       "contentVerified": true
+      },
+      {
+       "type": "uefa_squad_page_mp",
+       "season": "2026/27",
+       "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+       "tier": "official",
+       "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+       "contentVerified": true
+      }
+     ]
+    },
+    "otherUnsupportedOrWeakClubs": null,
+    "sourceTier": "official"
+   }
+  ],
+  "newLinksToExistingPlayers": [
+   {
+    "id": "wd-Q106625792",
+    "recordType": "new_link_existing_player",
+    "name": "Nicolás González Iglesias",
+    "matchedAs": "Nico González",
+    "addClub": "Porto",
+    "existingClubs": [
+     "Barcelona",
+     "Manchester City",
+     "Valencia"
+    ],
+    "newClubs": [
+     "Barcelona",
+     "Manchester City",
+     "Porto",
+     "Valencia"
+    ],
+    "addAlias": "Nico González",
+    "evidence": [
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2039920",
+      "date": "2024-02-21",
+      "competition": "UCL R16",
+      "role": "starter",
+      "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+      "tier": "official",
+      "matchNote": null,
+      "contentVerified": true
+     }
+    ],
+    "identityNote": "UEFA FR 2039920 Porto ilk 11'inde \"Nico González\"; havuzdaki kayıt Barcelona/Man City/Valencia geçmişli aynı oyuncu (Nicolás González Iglesias). Havuzda \"Nico González\" takma adı yok; eşleşmeyi isim normalizasyonu bulamadı.",
+    "sourceTier": "official"
+   }
+  ]
+ },
+ "needsReview": [
+  {
+   "id": "r1210-tc-bruno-guimaraes",
+   "name": "Bruno Guimarães",
+   "proposedClubs": [
+    "Newcastle United",
+    "Arsenal"
+   ],
+   "reviewReason": "Newcastle resmî FR ile kanıtlı (2039110). Arsenal yalnız 2026/27 UEFA kadro sayfasında MP 5 — şaşırtıcı 2026 transferi; tarihli maç raporu veya bağımsız ikinci kaynak açılmadı.",
+   "evidence": {
+    "Newcastle United": [
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2039110",
+      "date": "2023-10-04",
+      "competition": "UCL group stage",
+      "role": "starter",
+      "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+      "tier": "official",
+      "matchNote": null,
+      "contentVerified": true
+     }
+    ],
+    "Arsenal": [
+     {
+      "type": "uefa_squad_page_mp",
+      "season": "2026/27",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+      "tier": "official",
+      "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+      "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+      "contentVerified": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1210-tc-enzo-fernandez",
+   "name": "Enzo Fernández",
+   "proposedClubs": [
+    "Chelsea",
+    "Manchester City"
+   ],
+   "reviewReason": "Chelsea resmî FR ile kanıtlı (2036585, 2045976). Man City yalnız 2026/27 kadro sayfası (MP 6) — şaşırtıcı 2026 transferi, tarihli maç raporu açılmadı. Benfica (2022/23) bağlantısı için resmî kaynak açılamadı.",
+   "evidence": {
+    "Chelsea": [
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2036585",
+      "date": "2023-02-15",
+      "competition": "UCL R16",
+      "role": "starter",
+      "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+      "tier": "official",
+      "matchNote": null,
+      "contentVerified": true
+     },
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2045976",
+      "date": "2025-11-25",
+      "competition": "UCL league phase",
+      "role": "starter",
+      "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+      "tier": "official",
+      "matchNote": "Gittens/Acheampong subs inferred by summarizer, not used",
+      "contentVerified": true
+     }
+    ],
+    "Manchester City": [
+     {
+      "type": "uefa_squad_page_mp",
+      "season": "2026/27",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+      "tier": "official",
+      "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+      "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+      "contentVerified": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1210-tc-mika-godts",
+   "name": "Mika Godts",
+   "proposedClubs": [
+    "Ajax",
+    "Paris Saint-Germain"
+   ],
+   "reviewReason": "Ajax resmî FR ile kanıtlı (2042089). PSG yalnız 2026/27 kadro sayfası — şaşırtıcı transfer, ikinci kaynak yok.",
+   "evidence": {
+    "Ajax": [
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2042089",
+      "date": "2024-09-26",
+      "competition": "UEL league phase",
+      "role": "starter",
+      "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+      "tier": "official",
+      "matchNote": null,
+      "contentVerified": true
+     }
+    ],
+    "Paris Saint-Germain": [
+     {
+      "type": "uefa_squad_page_mp",
+      "season": "2026/27",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-saint-germain/squad/",
+      "tier": "official",
+      "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+      "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+      "contentVerified": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1210-tc-andrey-santos",
+   "name": "Andrey Santos",
+   "proposedClubs": [
+    "Chelsea",
+    "Manchester United"
+   ],
+   "reviewReason": "Chelsea resmî FR (2045976, yedekten 46') ile kanıtlı. Man United yalnız 2026/27 kadro sayfası — şaşırtıcı transfer.",
+   "evidence": {
+    "Chelsea": [
+     {
+      "type": "uefa_full_time_report",
+      "matchId": "2045976",
+      "date": "2025-11-25",
+      "competition": "UCL league phase",
+      "role": "sub_on",
+      "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+      "tier": "official",
+      "matchNote": "Gittens/Acheampong subs inferred by summarizer, not used",
+      "contentVerified": true
+     }
+    ],
+    "Manchester United": [
+     {
+      "type": "uefa_squad_page_mp",
+      "season": "2026/27",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+      "tier": "official",
+      "note": "MP>0 on 2026/27 (UEFA Champions League squad page, MP>0; snapshots 9-10 Dec 2026)",
+      "caveat": "2026 transferi; yalnız kadro sayfası (tarihli maç raporu yok)",
+      "contentVerified": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1210-tc-jurrien-timber",
+   "name": "Jurriën Timber",
+   "proposedClubs": [
+    "Arsenal",
+    "Ajax"
+   ],
+   "reviewReason": "Arsenal resmî FR (2041994) ile kanıtlı. Ajax için açılan resmî FR (2032725) onu yalnız yedek listesinde gösteriyor; oynadığı resmî maç kanıtı açılmadı (Ajax–Dortmund 2021 kadrosu yalnız ESPN arama özetinde görüldü, açılmadı).",
+   "evidence": {}
+  },
+  {
+   "id": "r1210-tc-sebastien-haller",
+   "name": "Sébastien Haller",
+   "proposedClubs": [
+    "Borussia Dortmund",
+    "Ajax"
+   ],
+   "reviewReason": "Dortmund resmî FR (2036585) ile kanıtlı. Ajax: FR 2032725'te yedek listesinde; UEFA 2021/22 UCL istatistik sayfasında Ajax ile 11 gol (resmî) görünüyor → bağlantı güçlü ama oyuncu tablo satırı \"Haller, Ajax\" kısaltmalı; kimlik eşleşmesi için doğrulama önerilir.",
+   "evidence": {}
+  },
+  {
+   "id": "r1210-tc-alejandro-grimaldo",
+   "name": "Alejandro Grimaldo",
+   "proposedClubs": [
+    "Atlético Madrid",
+    "Benfica"
+   ],
+   "reviewReason": "Atlético Madrid resmî kaynakla kanıtlı. Benfica bağlantısı (2022/23 UCL Benfica–PSG) için UEFA FR bulunamadı; kadro yalnız arama özetlerinde görüldü, açılmadı.",
+   "evidence": {}
+  },
+  {
+   "id": "r1210-tc-goncalo-ramos",
+   "name": "Gonçalo Ramos",
+   "proposedClubs": [
+    "Paris Saint-Germain",
+    "Benfica"
+   ],
+   "reviewReason": "Paris Saint-Germain resmî kaynakla kanıtlı. Benfica bağlantısı (2022/23 UCL Benfica–PSG) için UEFA FR bulunamadı; kadro yalnız arama özetlerinde görüldü, açılmadı.",
+   "evidence": {}
+  },
+  {
+   "id": "r1210-tc-david-neres",
+   "name": "David Neres",
+   "proposedClubs": [
+    "Ajax",
+    "Benfica"
+   ],
+   "reviewReason": "Ajax resmî kaynakla kanıtlı. Benfica bağlantısı (2022/23 UCL Benfica–PSG) için UEFA FR bulunamadı; kadro yalnız arama özetlerinde görüldü, açılmadı.",
+   "evidence": {}
+  },
+  {
+   "id": "r1210-tc-danilo-pereira",
+   "name": "Danilo Pereira",
+   "proposedClubs": [
+    "Porto",
+    "Benfica"
+   ],
+   "reviewReason": "Porto resmî kaynakla kanıtlı. Benfica bağlantısı (2022/23 UCL Benfica–PSG) için UEFA FR kimliği bulunamadı; kadro yalnız ESPN/DFB arama özetlerinde görüldü, açılmadı. Danilo Pereira için ikinci kulüp PSG.",
+   "evidence": {}
+  }
+ ],
+ "corrections": [
+  {
+   "type": "homonym_blocked",
+   "player": "João Mário",
+   "detail": "UEFA FR 2039920 (Porto–Arsenal, 21.02.2024) Porto ilk 11'indeki \"João Mário\" sağ bek João Mário (d. 2000); havuzdaki João Mário (Sporting/Inter/Benfica/Beşiktaş orta saha) farklı kişi. Otomatik eşleşmenin önerdiği Porto bağlantısı EKLENMEDİ."
+  },
+  {
+   "type": "pool_data_gap",
+   "players": [
+    "Alex de Souza",
+    "Gabriel Batistuta",
+    "Juan Román Riquelme",
+    "Nihat Kahveci"
+   ],
+   "detail": "Havuzda bu oyuncuların clubs listesi boş. Bilinen desteklenen kulüpler (ör. Alex–Fenerbahçe, Batistuta–Roma/Inter, Riquelme–Barcelona, Nihat–Beşiktaş) bu partide resmî kaynakla doğrulanmadı; eklenmedi."
+  },
+  {
+   "type": "score_conflict_note",
+   "matches": [
+    "2049553 Real–Inter 08.09.2026: FR özeti 2–0, inter.it 2–1",
+    "2049561 Barcelona–Feyenoord 09.09.2026: FR özeti 5–0, fcbarcelona.com/laliga.com 5–1",
+    "2044484 Milan–Feyenoord 18.02.2025: özet 0–1, acmilan.com/footballwebpages 1–1"
+   ],
+   "detail": "Skor çelişkileri oyuncu katılımını etkilemiyor; skor bu partide hiçbir kayıtta kullanılmadı."
+  }
+ ],
+ "reverifiedSurprising2026Claims": [
+  {
+   "claim": "Mohamed Salah – Trabzonspor",
+   "status": "confirmed",
+   "evidence": [
+    "UEFA UECL 2026/27 oyuncu sayfası: MP 4, 307 dk (resmî)",
+    "UEFA FR 2050337 (22.10.2026) Trabzonspor ilk 11 (resmî)",
+    "beIN Sports TR, 27.11.2026 maç haberi (ikincil)"
+   ],
+   "poolStatus": "havuzda zaten var; değişiklik yok"
+  },
+  {
+   "claim": "Romelu Lukaku – Fenerbahçe",
+   "status": "confirmed",
+   "evidence": [
+    "UEFA FR 2049213 (18.08.2026) ~82' oyuna girdi (resmî)",
+    "beIN Sports TR 19.08.2026 (ikincil)"
+   ],
+   "poolStatus": "havuzda zaten var"
+  },
+  {
+   "claim": "Ferran Torres – Paris Saint-Germain",
+   "status": "confirmed",
+   "evidence": [
+    "ligue1.com maç raporu, Rennes 2–2 PSG, 23.08.2026 (resmî lig)",
+    "UEFA 2026/27 PSG kadro sayfası MP 6 (resmî)"
+   ],
+   "poolStatus": "havuzda zaten var"
+  },
+  {
+   "claim": "Rodri – Barcelona",
+   "status": "confirmed",
+   "evidence": [
+    "UEFA FR 2049561 (09.09.2026) ilk 11 (resmî)",
+    "UEFA FR 2049576 (13.10.2026) ilk 11 (resmî)",
+    "theScore/AFP 27.08.2026 (ikincil)"
+   ],
+   "poolStatus": "havuzda zaten var"
+  }
+ ],
+ "pairCoverage": {
+  "pairsGainingAnswers": [
+   {
+    "pair": [
+     "Ajax",
+     "Lyon"
+    ],
+    "before": 0,
+    "added": 1,
+    "after": 1,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Atlético Madrid",
+     "Feyenoord"
+    ],
+    "before": 0,
+    "added": 1,
+    "after": 1,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Feyenoord",
+     "Marseille"
+    ],
+    "before": 1,
+    "added": 1,
+    "after": 2,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Feyenoord",
+     "Sporting CP"
+    ],
+    "before": 1,
+    "added": 1,
+    "after": 2,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Arsenal",
+     "Sporting CP"
+    ],
+    "before": 1,
+    "added": 1,
+    "after": 2,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Barcelona",
+     "Newcastle United"
+    ],
+    "before": 2,
+    "added": 1,
+    "after": 3,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Borussia Dortmund",
+     "Real Madrid"
+    ],
+    "before": 2,
+    "added": 1,
+    "after": 3,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Liverpool",
+     "Paris Saint-Germain"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Lyon",
+     "Real Madrid"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Fenerbahçe",
+     "Manchester City"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": false
+   },
+   {
+    "pair": [
+     "AC Milan",
+     "Galatasaray"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": true
+   },
+   {
+    "pair": [
+     "Arsenal",
+     "Atlético Madrid"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Manchester City",
+     "Porto"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Manchester United",
+     "Roma"
+    ],
+    "before": 4,
+    "added": 1,
+    "after": 5,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Beşiktaş",
+     "Borussia Dortmund"
+    ],
+    "before": 4,
+    "added": 1,
+    "after": 5,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Barcelona",
+     "Porto"
+    ],
+    "before": 4,
+    "added": 1,
+    "after": 5,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Porto",
+     "Valencia"
+    ],
+    "before": 4,
+    "added": 1,
+    "after": 5,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Atlético Madrid",
+     "Sporting CP"
+    ],
+    "before": 5,
+    "added": 1,
+    "after": 6,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Ajax",
+     "Liverpool"
+    ],
+    "before": 5,
+    "added": 1,
+    "after": 6,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Liverpool",
+     "Roma"
+    ],
+    "before": 6,
+    "added": 1,
+    "after": 7,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Barcelona",
+     "Borussia Dortmund"
+    ],
+    "before": 6,
+    "added": 1,
+    "after": 7,
+    "priority": false
+   },
+   {
+    "pair": [
+     "AC Milan",
+     "Manchester City"
+    ],
+    "before": 6,
+    "added": 1,
+    "after": 7,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Chelsea",
+     "Fenerbahçe"
+    ],
+    "before": 6,
+    "added": 1,
+    "after": 7,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Porto",
+     "Real Madrid"
+    ],
+    "before": 6,
+    "added": 1,
+    "after": 7,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Atlético Madrid",
+     "Porto"
+    ],
+    "before": 8,
+    "added": 1,
+    "after": 9,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Benfica",
+     "Real Madrid"
+    ],
+    "before": 8,
+    "added": 1,
+    "after": 9,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Chelsea",
+     "Manchester United"
+    ],
+    "before": 9,
+    "added": 2,
+    "after": 11,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Ajax",
+     "Manchester United"
+    ],
+    "before": 9,
+    "added": 2,
+    "after": 11,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Inter",
+     "Manchester City"
+    ],
+    "before": 9,
+    "added": 1,
+    "after": 10,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Barcelona",
+     "Liverpool"
+    ],
+    "before": 9,
+    "added": 1,
+    "after": 10,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Arsenal",
+     "Marseille"
+    ],
+    "before": 9,
+    "added": 1,
+    "after": 10,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Bayern Munich",
+     "Inter"
+    ],
+    "before": 9,
+    "added": 1,
+    "after": 10,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Inter",
+     "Manchester United"
+    ],
+    "before": 11,
+    "added": 1,
+    "after": 12,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Chelsea",
+     "Real Madrid"
+    ],
+    "before": 14,
+    "added": 2,
+    "after": 16,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Inter",
+     "Real Madrid"
+    ],
+    "before": 15,
+    "added": 1,
+    "after": 16,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Barcelona",
+     "Sevilla"
+    ],
+    "before": 15,
+    "added": 1,
+    "after": 16,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Ajax",
+     "Barcelona"
+    ],
+    "before": 17,
+    "added": 1,
+    "after": 18,
+    "priority": false
+   },
+   {
+    "pair": [
+     "Inter",
+     "Roma"
+    ],
+    "before": 20,
+    "added": 1,
+    "after": 21,
+    "priority": false
+   }
+  ],
+  "priorityPairsGained": [
+   {
+    "pair": [
+     "AC Milan",
+     "Galatasaray"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": true
+   }
+  ],
+  "note": "Havuzdaki 4 sıfır-cevaplı öncelikli çift (Feyenoord/Juventus/Newcastle/Real Madrid – Trabzonspor) bu partide cevap kazanmadı."
+ },
+ "unsupportedClubSuggestions": [
+  {
+   "club": "Napoli",
+   "reason": "Osimhen, Kvaratskhelia, Lukaku, Højlund, Kim Min-jae, Lobotka gibi son dönem isimlerin ortak durağı"
+  },
+  {
+   "club": "Tottenham Hotspur",
+   "reason": "Cristian Romero (2026 Atlético), Kane, Son, Vicario, Porro; UEL 2025 finali resmî FR açıldı"
+  },
+  {
+   "club": "Bayer Leverkusen",
+   "reason": "Grimaldo, Hincapié, Wirtz, Frimpong, Tah, Xhaka; 2023/24 UEL istatistiklerinde sık"
+  },
+  {
+   "club": "Atalanta",
+   "reason": "Romero, Lookman, Kolašinac, Djimsiti, Merih Demiral, Scamacca"
+  },
+  {
+   "club": "RB Leipzig",
+   "reason": "Upamecano, Nkunku, Gvardiol, Šeško, Olmo, Szoboszlai, Klostermann"
+  },
+  {
+   "club": "Aston Villa",
+   "reason": "Konsa (2026 Arsenal kadrosu), Durán, Bailey, Douglas Luiz, Diaby"
+  },
+  {
+   "club": "Brighton & Hove Albion",
+   "reason": "Ferdi Kadıoğlu, Cucurella, Caicedo, Mac Allister, João Pedro, Gyökeres (0 maç)"
+  },
+  {
+   "club": "AS Monaco",
+   "reason": "Mbappé, Fabinho, Lemar, Tchouaméni, Golovin, Nübel"
+  },
+  {
+   "club": "Lille",
+   "reason": "Leão, Osimhen, Yusuf Yazıcı, Zeki Çelik, Jonathan David"
+  },
+  {
+   "club": "İstanbul Başakşehir",
+   "reason": "Cengiz Ünder, Mert Günok, Višća, Kerem (0 maç); Türkiye bağlantılı içerik"
+  },
+  {
+   "club": "Club Brugge",
+   "reason": "Tzolis (Arsenal 2026/27), Mignolet, Mechele, Vanaken"
+  }
+ ],
+ "evidenceIndex": [
+  {
+   "id": "2029498",
+   "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+   "date": "2021-05-29",
+   "competition": "UCL final",
+   "teams": [
+    "Manchester City",
+    "Chelsea"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2034586",
+   "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+   "date": "2022-05-28",
+   "competition": "UCL final",
+   "teams": [
+    "Liverpool",
+    "Real Madrid"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2037765",
+   "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+   "date": "2023-06-10",
+   "competition": "UCL final",
+   "teams": [
+    "Manchester City",
+    "Inter"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2039970",
+   "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+   "date": "2024-06-01",
+   "competition": "UCL final",
+   "teams": [
+    "Borussia Dortmund",
+    "Real Madrid"
+   ],
+   "contentOpened": true,
+   "note": "SPS PDF"
+  },
+  {
+   "id": "2044466",
+   "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+   "date": "2025-05-31",
+   "competition": "UCL final",
+   "teams": [
+    "Paris Saint-Germain",
+    "Inter"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2044465",
+   "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+   "date": "2025-05-21",
+   "competition": "UEL final",
+   "teams": [
+    "Tottenham",
+    "Manchester United"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2019702",
+   "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+   "date": "2017-05-24",
+   "competition": "UEL final",
+   "teams": [
+    "Ajax",
+    "Manchester United"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2033451",
+   "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2022/2033451_FR.pdf",
+   "date": "2022-05-25",
+   "competition": "UECL final",
+   "teams": [
+    "Roma",
+    "Feyenoord"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049561",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+   "date": "2026-09-09",
+   "competition": "UCL league phase",
+   "teams": [
+    "Barcelona",
+    "Feyenoord"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049622",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+   "date": "2026-11-04",
+   "competition": "UCL league phase",
+   "teams": [
+    "Real Madrid"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2050071",
+   "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+   "date": "2026-09-17",
+   "competition": "UEL league phase",
+   "teams": [
+    "Beşiktaş",
+    "Marseille"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049553",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+   "date": "2026-09-08",
+   "competition": "UCL league phase",
+   "teams": [
+    "Real Madrid",
+    "Inter"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2044484",
+   "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+   "date": "2025-02-18",
+   "competition": "UCL KO play-off",
+   "teams": [
+    "AC Milan",
+    "Feyenoord"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2044476",
+   "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+   "date": "2025-02-12",
+   "competition": "UCL KO play-off",
+   "teams": [
+    "Feyenoord",
+    "AC Milan"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2039920",
+   "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+   "date": "2024-02-21",
+   "competition": "UCL R16",
+   "teams": [
+    "Porto",
+    "Arsenal"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2037770",
+   "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+   "date": "2023-04-11",
+   "competition": "UCL QF",
+   "teams": [
+    "Manchester City",
+    "Bayern Munich"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049213",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049213_FR.pdf",
+   "date": "2026-08-18",
+   "competition": "UCL play-off",
+   "teams": [
+    "Fenerbahçe"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049576",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+   "date": "2026-10-13",
+   "competition": "UCL league phase",
+   "teams": [
+    "Galatasaray",
+    "Barcelona"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2050337",
+   "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+   "date": "2026-10-22",
+   "competition": "UECL league phase",
+   "teams": [
+    "Trabzonspor"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2050357",
+   "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050357_FR.pdf",
+   "date": "2026-11 (UECL MD)",
+   "competition": "UECL league phase",
+   "teams": [
+    "Trabzonspor"
+   ],
+   "contentOpened": false,
+   "note": null
+  },
+  {
+   "id": "2049608",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+   "date": "2026-11-03",
+   "competition": "UCL league phase",
+   "teams": [
+    "Atlético Madrid",
+    "Bayern Munich"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2027155",
+   "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+   "date": "2019-04-16",
+   "competition": "UCL QF",
+   "teams": [
+    "Juventus",
+    "Ajax"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2045938",
+   "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+   "date": "2025-10-01",
+   "competition": "UCL league phase",
+   "teams": [
+    "Barcelona",
+    "Paris Saint-Germain"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2030143",
+   "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+   "date": "2020-08-21",
+   "competition": "UEL final",
+   "teams": [
+    "Sevilla",
+    "Inter"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2039110",
+   "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+   "date": "2023-10-04",
+   "competition": "UCL group stage",
+   "teams": [
+    "Newcastle United",
+    "Paris Saint-Germain"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2045983",
+   "url": "https://www.uefa.com/newsfiles/UCL/2026/2045983_FR.pdf",
+   "date": "2025-11 (UCL MD5)",
+   "competition": "UCL league phase",
+   "teams": [
+    "Galatasaray"
+   ],
+   "contentOpened": false,
+   "note": null
+  },
+  {
+   "id": "2047762",
+   "url": "https://www.uefa.com/newsfiles/UCL/2026/2047762_FR.pdf",
+   "date": "2026-02-17",
+   "competition": "UCL KO play-off",
+   "teams": [
+    "Galatasaray"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2026851",
+   "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+   "date": "2019-02-19",
+   "competition": "UCL R16",
+   "teams": [
+    "Lyon",
+    "Barcelona"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2021705",
+   "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+   "date": "2018-04-10",
+   "competition": "UCL QF",
+   "teams": [
+    "Roma",
+    "Barcelona"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "UEFA-article-FEY-OM-2022",
+   "url": "https://www.uefa.com/news/0274-1504f35f5360-9087ce3351b9-1000--highlights-report-feyenoord-edge-thriller/",
+   "date": "2022-04-28",
+   "competition": "UECL SF (UEFA.com match report)",
+   "teams": [
+    "Feyenoord",
+    "Marseille"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2036585",
+   "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+   "date": "2023-02-15",
+   "competition": "UCL R16",
+   "teams": [
+    "Borussia Dortmund",
+    "Chelsea"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2044823",
+   "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+   "date": "2025-03-05",
+   "competition": "UCL R16",
+   "teams": [
+    "Benfica",
+    "Barcelona"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2041994",
+   "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+   "date": "2024-11-26",
+   "competition": "UCL league phase",
+   "teams": [
+    "Sporting CP",
+    "Arsenal"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2027156",
+   "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+   "date": "2019-04-17",
+   "competition": "UCL QF",
+   "teams": [
+    "Porto",
+    "Liverpool"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2045976",
+   "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+   "date": "2025-11-25",
+   "competition": "UCL league phase",
+   "teams": [
+    "Chelsea",
+    "Barcelona"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2032725",
+   "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+   "date": "2021-11-24",
+   "competition": "UCL group stage",
+   "teams": [
+    "Beşiktaş",
+    "Ajax"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2042089",
+   "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+   "date": "2024-09-26",
+   "competition": "UEL league phase",
+   "teams": [
+    "Ajax",
+    "Beşiktaş"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2027125",
+   "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+   "date": "2020-02-18",
+   "competition": "UCL R16",
+   "teams": [
+    "Atlético Madrid",
+    "Liverpool"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "2049560",
+   "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+   "date": "2026-09-09",
+   "competition": "UCL league phase",
+   "teams": [
+    "Liverpool",
+    "Atlético Madrid"
+   ],
+   "contentOpened": true,
+   "note": null
+  },
+  {
+   "id": "squad-arsenal",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Arsenal"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-real-madrid",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Real Madrid"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-barcelona",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Barcelona"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-liverpool",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Liverpool"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-manchester-city",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Manchester City"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-manchester-united",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Manchester United"
+   ],
+   "contentOpened": true
+  },
+  {
+   "id": "squad-paris-saint-germain",
+   "url": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-saint-germain/squad/",
+   "date": "2026/27 sezonu (9–10.12.2026 kopyası)",
+   "competition": "UCL kadro sayfası",
+   "teams": [
+    "Paris Saint-Germain"
+   ],
+   "contentOpened": true
+  }
+ ]
+}

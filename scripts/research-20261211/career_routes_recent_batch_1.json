@@ -1,0 +1,3075 @@
+{
+ "schemaVersion": "uzat-research-1.3",
+ "batchId": "r1210-career-routes",
+ "researchedAt": "2026-12-10",
+ "cutoffDate": "2026-12-10",
+ "accepted": [
+  {
+   "id": "r1210-route-romelu-lukaku",
+   "playerName": "Romelu Lukaku",
+   "fullName": null,
+   "aliases": [
+    "Lukaku"
+   ],
+   "stages": [
+    {
+     "club": "Anderlecht",
+     "startYear": 2009,
+     "endYear": 2011,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2011,
+     "endYear": 2014,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "1. dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "West Bromwich Albion",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Everton",
+     "startYear": 2013,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2013–14 kiralık, 2014–17 bonservisli; tek kesintisiz dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2019,
+     "endYear": 2021,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "1. dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2021,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2. dönem (dönüş)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2. dönem (dönüş, kiralık)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Roma",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Napoli",
+     "startYear": 2024,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049213 (18.08.2026)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+     "officialCheck": "resmî maç: UEFA FR 2049213 (18.08.2026)"
+    }
+   ],
+   "stopCount": 11,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-20",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+   "poolPlayerId": "wd-Q313316"
+  },
+  {
+   "id": "r1210-route-ilkay-gundogan",
+   "playerName": "İlkay Gündoğan",
+   "fullName": null,
+   "aliases": [
+    "Gündoğan"
+   ],
+   "stages": [
+    {
+     "club": "1. FC Nürnberg",
+     "startYear": 2009,
+     "endYear": 2011,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2011,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2016,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "1. dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2. dönem (dönüş)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-17",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "VfL Bochum II (B takım)",
+    "Borussia Dortmund II (B takım)"
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan",
+   "poolPlayerId": "wd-Q161089"
+  },
+  {
+   "id": "r1210-route-william-saliba",
+   "playerName": "William Saliba",
+   "fullName": null,
+   "aliases": [
+    "Saliba"
+   ],
+   "stages": [
+    {
+     "club": "Saint-Étienne",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "1. dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/William_Saliba"
+    },
+    {
+     "club": "Arsenal",
+     "startYear": 2019,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/William_Saliba"
+    },
+    {
+     "club": "Saint-Étienne",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2. dönem (dönüş, kiralık)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/William_Saliba"
+    },
+    {
+     "club": "Nice",
+     "startYear": 2021,
+     "endYear": 2021,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/William_Saliba"
+    },
+    {
+     "club": "Marseille",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/William_Saliba"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Saint-Étienne B (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/William_Saliba",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-viktor-gyokeres",
+   "playerName": "Viktor Gyökeres",
+   "fullName": null,
+   "aliases": [
+    "Gyökeres"
+   ],
+   "stages": [
+    {
+     "club": "IF Brommapojkarna",
+     "startYear": 2015,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    },
+    {
+     "club": "St. Pauli",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "Brighton'tan kiralık",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    },
+    {
+     "club": "Swansea City",
+     "startYear": 2020,
+     "endYear": 2021,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "Brighton'tan kiralık",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    },
+    {
+     "club": "Coventry City",
+     "startYear": 2021,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2021 kiralık, sonra bonservisli; tek dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    },
+    {
+     "club": "Sporting CP",
+     "startYear": 2023,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    },
+    {
+     "club": "Arsenal",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Brighton & Hove Albion (2018–2021, infobox 0 resmî lig maçı; kulübe bağlı ama maç kaydı yok)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-antonio-rudiger",
+   "playerName": "Antonio Rüdiger",
+   "fullName": null,
+   "aliases": [
+    "Rüdiger"
+   ],
+   "stages": [
+    {
+     "club": "VfB Stuttgart",
+     "startYear": 2012,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger"
+    },
+    {
+     "club": "Roma",
+     "startYear": 2015,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2015–16 kiralık, 2016–17 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2017,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2022,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-08-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "VfB Stuttgart II (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-denzel-dumfries",
+   "playerName": "Denzel Dumfries",
+   "fullName": null,
+   "aliases": [
+    "Dumfries"
+   ],
+   "stages": [
+    {
+     "club": "Sparta Rotterdam",
+     "startYear": 2014,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries"
+    },
+    {
+     "club": "Heerenveen",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries"
+    },
+    {
+     "club": "PSV",
+     "startYear": 2018,
+     "endYear": 2021,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2021,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049553, 2049622",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries",
+     "officialCheck": "resmî maç: UEFA FR 2049553, 2049622"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-04",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Denzel_Dumfries",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-kyle-walker",
+   "playerName": "Kyle Walker",
+   "fullName": null,
+   "aliases": [
+    "Walker"
+   ],
+   "stages": [
+    {
+     "club": "Sheffield United",
+     "startYear": 2008,
+     "endYear": 2009,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "1. dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Northampton Town",
+     "startYear": 2008,
+     "endYear": 2008,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "startYear": 2009,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Sheffield United",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2. dönem (dönüş, kiralık)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Queens Park Rangers",
+     "startYear": 2010,
+     "endYear": 2011,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Aston Villa",
+     "startYear": 2011,
+     "endYear": 2011,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2017,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2025,
+     "endYear": 2025,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    },
+    {
+     "club": "Burnley",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kyle_Walker"
+    }
+   ],
+   "stopCount": 9,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-07",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Kyle_Walker",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-mason-mount",
+   "playerName": "Mason Mount",
+   "fullName": null,
+   "aliases": [
+    "Mount"
+   ],
+   "stages": [
+    {
+     "club": "Chelsea",
+     "startYear": 2017,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mason_Mount"
+    },
+    {
+     "club": "Vitesse",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mason_Mount"
+    },
+    {
+     "club": "Derby County",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mason_Mount"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mason_Mount"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-20",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Mason_Mount",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-n-golo-kante",
+   "playerName": "N'Golo Kanté",
+   "fullName": null,
+   "aliases": [
+    "Kanté"
+   ],
+   "stages": [
+    {
+     "club": "Boulogne",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9"
+    },
+    {
+     "club": "Caen",
+     "startYear": 2013,
+     "endYear": 2015,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9"
+    },
+    {
+     "club": "Leicester City",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2016,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9"
+    },
+    {
+     "club": "Al-Ittihad",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049213",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9",
+     "officialCheck": "resmî maç: UEFA FR 2049213"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-08-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-matteo-darmian",
+   "playerName": "Matteo Darmian",
+   "fullName": null,
+   "aliases": [
+    "Darmian"
+   ],
+   "stages": [
+    {
+     "club": "AC Milan",
+     "startYear": 2006,
+     "endYear": 2010,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Padova",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Palermo",
+     "startYear": 2010,
+     "endYear": 2011,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Torino",
+     "startYear": 2011,
+     "endYear": 2015,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2015,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Parma",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2020–21 sezonunda Inter'e kiralandı",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2020,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2020–21 kiralık, 2021–26 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+    }
+   ],
+   "stopCount": 7,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-17",
+   "activeStatus": "unknown_after_2025_26",
+   "activeNote": "Wikipedia: 2025/26 sonunda Inter'den ayrıldı; yeni kulüp belirtilmemiş.",
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Matteo_Darmian",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-chris-smalling",
+   "playerName": "Chris Smalling",
+   "fullName": null,
+   "aliases": [
+    "Smalling"
+   ],
+   "stages": [
+    {
+     "club": "Maidstone United",
+     "startYear": 2007,
+     "endYear": 2008,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Chris_Smalling"
+    },
+    {
+     "club": "Fulham",
+     "startYear": 2008,
+     "endYear": 2010,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Chris_Smalling"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2010,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Chris_Smalling"
+    },
+    {
+     "club": "Roma",
+     "startYear": 2019,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2019–20 kiralık, 2020–24 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Chris_Smalling"
+    },
+    {
+     "club": "Al-Fayha",
+     "startYear": 2024,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Chris_Smalling"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-28",
+   "activeStatus": "active",
+   "activeNote": "Wikipedia güncel kulüp: Porto (0 maç) — doğrulanmadı.",
+   "excludedFromRoute": [
+    "Porto (2026–, infobox 0 maç; resmî maç yok, rota dışı)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Chris_Smalling",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-anthony-gordon",
+   "playerName": "Anthony Gordon",
+   "fullName": null,
+   "aliases": [
+    "Gordon"
+   ],
+   "stages": [
+    {
+     "club": "Everton",
+     "startYear": 2017,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)"
+    },
+    {
+     "club": "Preston North End",
+     "startYear": 2021,
+     "endYear": 2021,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)"
+    },
+    {
+     "club": "Newcastle United",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049561, 2049576",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)",
+     "officialCheck": "resmî maç: UEFA FR 2049561, 2049576"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-20",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-jules-kounde",
+   "playerName": "Jules Koundé",
+   "fullName": null,
+   "aliases": [
+    "Koundé"
+   ],
+   "stages": [
+    {
+     "club": "Bordeaux",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9"
+    },
+    {
+     "club": "Sevilla",
+     "startYear": 2019,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2022,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-09",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Bordeaux II (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-david-hancko",
+   "playerName": "Dávid Hancko",
+   "fullName": null,
+   "aliases": [
+    "Hancko"
+   ],
+   "stages": [
+    {
+     "club": "Žilina",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 2018,
+     "endYear": 2021,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko"
+    },
+    {
+     "club": "Sparta Prague",
+     "startYear": 2019,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2019–21 kiralık, 2021–22 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko"
+    },
+    {
+     "club": "Feyenoord",
+     "startYear": 2022,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko"
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2026/27 resmî maç: UEFA FR 2049608, 2049560",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko",
+     "officialCheck": "2026/27 resmî maç: UEFA FR 2049608, 2049560"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-24",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Žilina B (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-kerem-akturkoglu",
+   "playerName": "Kerem Aktürkoğlu",
+   "fullName": null,
+   "aliases": [
+    "Aktürkoğlu"
+   ],
+   "stages": [
+    {
+     "club": "Bodrumspor",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "İstanbul Başakşehir'den kiralık",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    },
+    {
+     "club": "Karacabey Belediyespor",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    },
+    {
+     "club": "24 Erzincanspor",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2020,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-06-19",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "İstanbul Başakşehir (2015–2018, infobox 0 maç)"
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Kerem_Akt%C3%BCrko%C4%9Flu",
+   "poolPlayerId": "research-keremakturkoglu-1998-10-21"
+  },
+  {
+   "id": "r1210-route-cengiz-under",
+   "playerName": "Cengiz Ünder",
+   "fullName": null,
+   "aliases": [
+    "Ünder"
+   ],
+   "stages": [
+    {
+     "club": "Altınordu",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "İstanbul Başakşehir",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Roma",
+     "startYear": 2017,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Leicester City",
+     "startYear": 2020,
+     "endYear": 2021,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Marseille",
+     "startYear": 2021,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2021–22 kiralık, 2022–23 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Los Angeles FC",
+     "startYear": 2025,
+     "endYear": 2025,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder"
+    },
+    {
+     "club": "Çorum FK",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "yalnız Wikipedia; resmî kaynak açılmadı",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder",
+     "officialCheck": "yalnız Wikipedia; resmî kaynak açılmadı"
+    }
+   ],
+   "stopCount": 9,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-20",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Cengiz_%C3%9Cnder",
+   "poolPlayerId": "wd-Q19613570"
+  },
+  {
+   "id": "r1210-route-orkun-kokcu",
+   "playerName": "Orkun Kökçü",
+   "fullName": null,
+   "aliases": [
+    "Kökçü"
+   ],
+   "stages": [
+    {
+     "club": "Feyenoord",
+     "startYear": 2018,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Orkun_K%C3%B6k%C3%A7%C3%BC"
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Orkun_K%C3%B6k%C3%A7%C3%BC"
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2025–26 kiralık, 2026 bonservisli; resmî maç: UEFA FR 2050071",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Orkun_K%C3%B6k%C3%A7%C3%BC",
+     "officialCheck": "2025–26 kiralık, 2026 bonservisli; resmî maç: UEFA FR 2050071"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-28",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Orkun_K%C3%B6k%C3%A7%C3%BC",
+   "poolPlayerId": "research-orkunkokcu-2000-12-29"
+  },
+  {
+   "id": "r1210-route-mauro-icardi",
+   "playerName": "Mauro Icardi",
+   "fullName": null,
+   "aliases": [
+    "Icardi"
+   ],
+   "stages": [
+    {
+     "club": "Sampdoria",
+     "startYear": 2011,
+     "endYear": 2013,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mauro_Icardi"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2013,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mauro_Icardi"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2019,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2019–20 kiralık, 2020–23 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mauro_Icardi"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2022–23 kiralık, 2023–26 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Mauro_Icardi"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": null,
+   "activeStatus": "free_agent_per_wikipedia",
+   "activeNote": "Wikipedia: Galatasaray 15 Temmuz (2026) yollarını ayırdı; serbest.",
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Mauro_Icardi",
+   "poolPlayerId": "wd-Q136986"
+  },
+  {
+   "id": "r1210-route-victor-osimhen",
+   "playerName": "Victor Osimhen",
+   "fullName": null,
+   "aliases": [
+    "Osimhen"
+   ],
+   "stages": [
+    {
+     "club": "VfL Wolfsburg",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Victor_Osimhen"
+    },
+    {
+     "club": "Charleroi",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "kiralık sonra bonservis; bonservisli dönemde 0 maç",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Victor_Osimhen"
+    },
+    {
+     "club": "Lille",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Victor_Osimhen"
+    },
+    {
+     "club": "Napoli",
+     "startYear": 2020,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Victor_Osimhen"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2024–25 kiralık, 2025– bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Victor_Osimhen"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-03",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Victor_Osimhen",
+   "poolPlayerId": "research-victorosimhen-batch2"
+  },
+  {
+   "id": "r1210-route-lucas-torreira",
+   "playerName": "Lucas Torreira",
+   "fullName": null,
+   "aliases": [
+    "Torreira"
+   ],
+   "stages": [
+    {
+     "club": "Pescara",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2015–16 Sampdoria'dan kiralık olarak aynı kulüpte devam; tek kesintisiz dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    },
+    {
+     "club": "Sampdoria",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2015'te transfer, oynadığı dönem 2016–18",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    },
+    {
+     "club": "Arsenal",
+     "startYear": 2018,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2020,
+     "endYear": 2021,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lucas_Torreira"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-09",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Lucas_Torreira",
+   "poolPlayerId": "wd-Q16302330"
+  },
+  {
+   "id": "r1210-route-leroy-sane",
+   "playerName": "Leroy Sané",
+   "fullName": null,
+   "aliases": [
+    "Sané"
+   ],
+   "stages": [
+    {
+     "club": "Schalke 04",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Leroy_San%C3%A9"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2016,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Leroy_San%C3%A9"
+    },
+    {
+     "club": "Bayern Munich",
+     "startYear": 2020,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Leroy_San%C3%A9"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Leroy_San%C3%A9"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-06-29",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Leroy_San%C3%A9",
+   "poolPlayerId": "wd-Q16499882"
+  },
+  {
+   "id": "r1210-route-fred",
+   "playerName": "Fred",
+   "fullName": "Frederico Rodrigues de Paula Santos",
+   "aliases": [],
+   "stages": [
+    {
+     "club": "Internacional",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+    },
+    {
+     "club": "Shakhtar Donetsk",
+     "startYear": 2013,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2018,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+    },
+    {
+     "club": "Atlético Mineiro",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "yalnız Wikipedia",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-03",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)",
+   "poolPlayerId": "wd-Q965448"
+  },
+  {
+   "id": "r1210-route-salih-ozcan",
+   "playerName": "Salih Özcan",
+   "fullName": null,
+   "aliases": [
+    "Özcan"
+   ],
+   "stages": [
+    {
+     "club": "1. FC Köln",
+     "startYear": 2016,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan"
+    },
+    {
+     "club": "Holstein Kiel",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan"
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2022,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan"
+    },
+    {
+     "club": "VfL Wolfsburg",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan"
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2050071",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan",
+     "officialCheck": "resmî maç: UEFA FR 2050071"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-15",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "1. FC Köln II (B takım)"
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Salih_%C3%96zcan",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-hakan-calhanoglu",
+   "playerName": "Hakan Çalhanoğlu",
+   "fullName": null,
+   "aliases": [
+    "Çalhanoğlu"
+   ],
+   "stages": [
+    {
+     "club": "Karlsruher SC",
+     "startYear": 2011,
+     "endYear": 2013,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2012–13 Hamburg'dan geri kiralık (makale gövdesi); tek kesintisiz dönem",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    },
+    {
+     "club": "Hamburger SV",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    },
+    {
+     "club": "Bayer Leverkusen",
+     "startYear": 2014,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2017,
+     "endYear": 2021,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2021,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    }
+   ],
+   "stopCount": 5,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-31",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu",
+   "poolPlayerId": "uzat-1128-hakan-calhanoglu"
+  },
+  {
+   "id": "r1210-route-ferdi-kadioglu",
+   "playerName": "Ferdi Kadıoğlu",
+   "fullName": null,
+   "aliases": [
+    "Kadıoğlu"
+   ],
+   "stages": [
+    {
+     "club": "NEC",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Ferdi_Kad%C4%B1o%C4%9Flu"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2018,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Ferdi_Kad%C4%B1o%C4%9Flu"
+    },
+    {
+     "club": "Brighton & Hove Albion",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Ferdi_Kad%C4%B1o%C4%9Flu"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-26",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Ferdi_Kad%C4%B1o%C4%9Flu",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-ugurcan-cakir",
+   "playerName": "Uğurcan Çakır",
+   "fullName": null,
+   "aliases": [
+    "Çakır"
+   ],
+   "stages": [
+    {
+     "club": "Trabzonspor",
+     "startYear": 2014,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/U%C4%9Furcan_%C3%87ak%C4%B1r"
+    },
+    {
+     "club": "1461 Trabzon",
+     "startYear": 2016,
+     "endYear": 2016,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/U%C4%9Furcan_%C3%87ak%C4%B1r"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/U%C4%9Furcan_%C3%87ak%C4%B1r"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-09",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/U%C4%9Furcan_%C3%87ak%C4%B1r",
+   "poolPlayerId": "research-ugurcancakir-1996-04-05"
+  },
+  {
+   "id": "r1210-route-noussair-mazraoui",
+   "playerName": "Noussair Mazraoui",
+   "fullName": null,
+   "aliases": [
+    "Mazraoui"
+   ],
+   "stages": [
+    {
+     "club": "Ajax",
+     "startYear": 2017,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Noussair_Mazraoui"
+    },
+    {
+     "club": "Bayern Munich",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Noussair_Mazraoui"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Noussair_Mazraoui"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-08-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Jong Ajax (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Noussair_Mazraoui",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-eder-militao",
+   "playerName": "Éder Militão",
+   "fullName": null,
+   "aliases": [
+    "Militão"
+   ],
+   "stages": [
+    {
+     "club": "São Paulo",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%89der_Milit%C3%A3o"
+    },
+    {
+     "club": "Porto",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%89der_Milit%C3%A3o"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2019,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "2026/27 güncel kulüp UEFA kadro sayfasıyla teyit (MP 2)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%89der_Milit%C3%A3o"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2025-11-18",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/%C3%89der_Milit%C3%A3o",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-thomas-partey",
+   "playerName": "Thomas Partey",
+   "fullName": null,
+   "aliases": [
+    "Partey"
+   ],
+   "stages": [
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2013,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    },
+    {
+     "club": "Mallorca",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    },
+    {
+     "club": "Almería",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    },
+    {
+     "club": "Arsenal",
+     "startYear": 2020,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    },
+    {
+     "club": "Villarreal",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    },
+    {
+     "club": "Al-Shabab",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "yalnız Wikipedia",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Partey"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-08-25",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Thomas_Partey",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-lisandro-martinez",
+   "playerName": "Lisandro Martínez",
+   "fullName": null,
+   "aliases": [
+    "Martínez"
+   ],
+   "stages": [
+    {
+     "club": "Newell's Old Boys",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+    },
+    {
+     "club": "Defensa y Justicia",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2017–18 kiralık, 2018–19 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+    },
+    {
+     "club": "Ajax",
+     "startYear": 2019,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2022,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-24",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-morten-hjulmand",
+   "playerName": "Morten Hjulmand",
+   "fullName": null,
+   "aliases": [
+    "Hjulmand"
+   ],
+   "stages": [
+    {
+     "club": "Admira Wacker",
+     "startYear": 2018,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Morten_Hjulmand"
+    },
+    {
+     "club": "Lecce",
+     "startYear": 2021,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Morten_Hjulmand"
+    },
+    {
+     "club": "Sporting CP",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Morten_Hjulmand"
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049560 (yedekten)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Morten_Hjulmand",
+     "officialCheck": "resmî maç: UEFA FR 2049560 (yedekten)"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-20",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Morten_Hjulmand",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-alvaro-carreras",
+   "playerName": "Álvaro Carreras",
+   "fullName": null,
+   "aliases": [
+    "Carreras"
+   ],
+   "stages": [
+    {
+     "club": "Preston North End",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "Manchester United'dan kiralık",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras"
+    },
+    {
+     "club": "Granada",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "Manchester United'dan kiralık",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras"
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2024 kiralık, 2024–25 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-10-14",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Manchester United (2022–2024, infobox 0 maç)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-karim-adeyemi",
+   "playerName": "Karim Adeyemi",
+   "fullName": null,
+   "aliases": [
+    "Adeyemi"
+   ],
+   "stages": [
+    {
+     "club": "Red Bull Salzburg",
+     "startYear": 2018,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Karim_Adeyemi"
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2022,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Karim_Adeyemi"
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049561, 2049576",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Karim_Adeyemi",
+     "officialCheck": "resmî maç: UEFA FR 2049561, 2049576"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-12-05",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "FC Liefering (Salzburg'un fiilî ikinci takımı; B takım kuralıyla dışarıda bırakıldı)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Karim_Adeyemi",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-nathan-ake",
+   "playerName": "Nathan Aké",
+   "fullName": null,
+   "aliases": [
+    "Aké"
+   ],
+   "stages": [
+    {
+     "club": "Chelsea",
+     "startYear": 2012,
+     "endYear": 2017,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+    },
+    {
+     "club": "Reading",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+    },
+    {
+     "club": "Watford",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+    },
+    {
+     "club": "Bournemouth",
+     "startYear": 2016,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": "2016–17 kiralık, 2017–20 bonservisli",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2020,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049213",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9",
+     "officialCheck": "resmî maç: UEFA FR 2049213"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-08-30",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-yann-sommer",
+   "playerName": "Yann Sommer",
+   "fullName": null,
+   "aliases": [
+    "Sommer"
+   ],
+   "stages": [
+    {
+     "club": "FC Basel",
+     "startYear": 2007,
+     "endYear": 2014,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "club": "FC Vaduz",
+     "startYear": 2007,
+     "endYear": 2009,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "club": "Grasshoppers",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "club": "Borussia Mönchengladbach",
+     "startYear": 2014,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "club": "Bayern Munich",
+     "startYear": 2023,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Yann_Sommer"
+    }
+   ],
+   "stopCount": 6,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-17",
+   "activeStatus": "unknown_after_2025_26",
+   "activeNote": "Wikipedia: 2025/26 sonunda Inter'den ayrıldı.",
+   "excludedFromRoute": [
+    "FC Basel U21 (altyapı/B)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Yann_Sommer",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-john-stones",
+   "playerName": "John Stones",
+   "fullName": null,
+   "aliases": [
+    "Stones"
+   ],
+   "stages": [
+    {
+     "club": "Barnsley",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/John_Stones"
+    },
+    {
+     "club": "Everton",
+     "startYear": 2013,
+     "endYear": 2016,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/John_Stones"
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2016,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/John_Stones"
+    },
+    {
+     "club": "Inter",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049553 (yedekten)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/John_Stones",
+     "officialCheck": "resmî maç: UEFA FR 2049553 (yedekten)"
+    }
+   ],
+   "stopCount": 4,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-12-05",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/John_Stones",
+   "poolPlayerId": null
+  },
+  {
+   "id": "r1210-route-bradley-barcola",
+   "playerName": "Bradley Barcola",
+   "fullName": null,
+   "aliases": [
+    "Barcola"
+   ],
+   "stages": [
+    {
+     "club": "Lyon",
+     "startYear": 2021,
+     "endYear": 2023,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Bradley_Barcola"
+    },
+    {
+     "club": "Paris Saint-Germain",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Bradley_Barcola"
+    },
+    {
+     "club": "Liverpool",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049560",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Bradley_Barcola",
+     "officialCheck": "resmî maç: UEFA FR 2049560"
+    }
+   ],
+   "stopCount": 3,
+   "completeness": "complete_as_of_cutoff",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-11-08",
+   "activeStatus": "active",
+   "activeNote": null,
+   "excludedFromRoute": [
+    "Lyon II (B takım)"
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "reviewReason": null,
+   "sourceTier": "secondary",
+   "source": "https://en.wikipedia.org/wiki/Bradley_Barcola",
+   "poolPlayerId": null
+  }
+ ],
+ "needsReview": [
+  {
+   "id": "r1210-route-rafael-leao",
+   "playerName": "Rafael Leão",
+   "stages": [
+    {
+     "club": "Sporting CP",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Rafael_Le%C3%A3o"
+    },
+    {
+     "club": "Lille",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Rafael_Le%C3%A3o"
+    },
+    {
+     "club": "AC Milan",
+     "startYear": 2019,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Rafael_Le%C3%A3o"
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": true,
+     "note": "UEFA FR 2049576 (13.10.2026) Galatasaray ilk 11",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Rafael_Le%C3%A3o"
+    }
+   ],
+   "completeness": "disputed",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-05-24",
+   "activeStatus": "active",
+   "reviewReason": "Wikipedia infobox güncel kulübü AC Milan gösteriyor (24.05.2026 itibarıyla), resmî UEFA FR 2049576 ise 13.10.2026'da Galatasaray ilk 11'inde. Transferin türü (kiralık/bonservis) ve Milan döneminin bitiş tarihi açılan kaynaklarda yok; çelişki raporlandı, tahmin yapılmadı.",
+   "excludedFromRoute": [
+    "Sporting CP B (B takım)"
+   ],
+   "turkeyLinked": true,
+   "source": "https://en.wikipedia.org/wiki/Rafael_Le%C3%A3o"
+  },
+  {
+   "id": "r1210-route-marc-cucurella",
+   "playerName": "Marc Cucurella",
+   "stages": [
+    {
+     "club": "Barcelona",
+     "startYear": 2017,
+     "endYear": 2020,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "infobox 0 maç / tablo 1 maç (2017–18)",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    },
+    {
+     "club": "Eibar",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": true,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    },
+    {
+     "club": "Getafe",
+     "startYear": 2019,
+     "endYear": 2021,
+     "loan": false,
+     "loanToPermanent": true,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    },
+    {
+     "club": "Brighton & Hove Albion",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2022,
+     "endYear": 2026,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": null,
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    },
+    {
+     "club": "Real Madrid",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "loanToPermanent": false,
+     "loanUnknown": false,
+     "note": "resmî maç: UEFA FR 2049553, 2049622",
+     "sourceTier": "secondary",
+     "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+    }
+   ],
+   "completeness": "disputed",
+   "asOf": "2026-12-10",
+   "sourceStatsAsOf": "2026-09-20",
+   "activeStatus": "active",
+   "reviewReason": "Barcelona A takımı durağı çelişkili: infobox 0 maç, aynı sayfadaki istatistik tablosu 2017–18'de 1 maç gösteriyor. Resmî maç kaydı açılmadığı için durağın rotaya girip girmeyeceğine karar verilmedi.",
+   "excludedFromRoute": [
+    "Barcelona B (B takım)"
+   ],
+   "turkeyLinked": false,
+   "source": "https://en.wikipedia.org/wiki/Marc_Cucurella"
+  }
+ ],
+ "corrections": [],
+ "rules": {
+  "excluded": "milli takım, altyapı, B/II/U21 takımları, resmî maçı olmayan kulüpler",
+  "returns": "aynı kulübe dönüş ayrı durak",
+  "loanToPermanent": "aynı kesintisiz dönemde kiralıktan bonservise geçiş tek durak (loanToPermanent=true)",
+  "ordering": "başlangıç yılına göre; kiralık dönemler ana kulüp dönemiyle çakışabilir",
+  "nullYears": "bilinmeyen yıl null"
+ }
+}

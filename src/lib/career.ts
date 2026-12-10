@@ -1,6 +1,6 @@
 import data from './career-trails.json';
 import {answerKey} from './solo-game';
-export interface CareerStage {club:string;startYear:number;endYear:number;loan:boolean}
+export interface CareerStage {club:string;startYear:number;endYear:number|null;loan:boolean}
 export interface CareerTrail {id:string;playerName:string;aliases:string[];stages:CareerStage[];source:string;note:string}
 export const careerTrails:CareerTrail[]=data;
 export function careerPoints(total:number,revealed:number) {

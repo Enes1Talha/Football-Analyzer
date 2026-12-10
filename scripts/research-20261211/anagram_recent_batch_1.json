@@ -1,0 +1,3219 @@
+{
+ "schemaVersion": "uzat-research-1.3",
+ "batchId": "r1210-anagram",
+ "researchedAt": "2026-12-10",
+ "cutoffDate": "2026-12-10",
+ "accepted": [
+  {
+   "id": "r1210-ana-001",
+   "displayName": "William Saliba",
+   "puzzleText": "ALBSIA",
+   "normalizedAnswer": "SALIBA",
+   "acceptedAliases": [
+    "William Saliba",
+    "william saliba"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2039920",
+    "date": "2024-02-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-002",
+   "displayName": "Declan Rice",
+   "puzzleText": "RIEC",
+   "normalizedAnswer": "RICE",
+   "acceptedAliases": [
+    "Declan Rice",
+    "declan rice"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2039920",
+    "date": "2024-02-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-003",
+   "displayName": "Dani Olmo",
+   "puzzleText": "OOLM",
+   "normalizedAnswer": "OLMO",
+   "acceptedAliases": [
+    "Dani Olmo",
+    "dani olmo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-004",
+   "displayName": "Michael Olise",
+   "puzzleText": "SOELI",
+   "normalizedAnswer": "OLISE",
+   "acceptedAliases": [
+    "Michael Olise",
+    "michael olise"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Bayern Munich",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-005",
+   "displayName": "Désiré Doué",
+   "puzzleText": "EDUO",
+   "normalizedAnswer": "DOUE",
+   "acceptedAliases": [
+    "Désiré Doué",
+    "desire doue"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-006",
+   "displayName": "David Raya",
+   "puzzleText": "ARYA",
+   "normalizedAnswer": "RAYA",
+   "acceptedAliases": [
+    "David Raya",
+    "david raya"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2039920",
+    "date": "2024-02-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-007",
+   "displayName": "Florian Wirtz",
+   "puzzleText": "ZITRW",
+   "normalizedAnswer": "WIRTZ",
+   "acceptedAliases": [
+    "Florian Wirtz",
+    "florian wirtz"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+    "club": "Liverpool",
+    "matchId": "2049560",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-008",
+   "displayName": "Cody Gakpo",
+   "puzzleText": "KOPAG",
+   "normalizedAnswer": "GAKPO",
+   "acceptedAliases": [
+    "Cody Gakpo",
+    "cody gakpo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+    "club": "Liverpool",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-009",
+   "displayName": "Alejandro Balde",
+   "puzzleText": "LBADE",
+   "normalizedAnswer": "BALDE",
+   "acceptedAliases": [
+    "Alejandro Balde",
+    "alejandro balde"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2045938",
+    "date": "2025-10-01",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-010",
+   "displayName": "Anthony Gordon",
+   "puzzleText": "NGOROD",
+   "normalizedAnswer": "GORDON",
+   "acceptedAliases": [
+    "Anthony Gordon",
+    "anthony gordon"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "date": "2026-09-09",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-011",
+   "displayName": "Rafael Leão",
+   "puzzleText": "ELOA",
+   "normalizedAnswer": "LEAO",
+   "acceptedAliases": [
+    "Rafael Leão",
+    "rafael leao"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "date": "2025-02-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-012",
+   "displayName": "Jeremy Doku",
+   "puzzleText": "KODU",
+   "normalizedAnswer": "DOKU",
+   "acceptedAliases": [
+    "Jeremy Doku",
+    "jeremy doku"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+    "club": "Manchester City",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-013",
+   "displayName": "Liam Delap",
+   "puzzleText": "APDLE",
+   "normalizedAnswer": "DELAP",
+   "acceptedAliases": [
+    "Liam Delap",
+    "liam delap"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2045976",
+    "date": "2025-11-25",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-014",
+   "displayName": "Roland Sallai",
+   "puzzleText": "IALALS",
+   "normalizedAnswer": "SALLAI",
+   "acceptedAliases": [
+    "Roland Sallai",
+    "roland sallai"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "date": "2026-10-13",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-015",
+   "displayName": "Jurriën Timber",
+   "puzzleText": "BEITMR",
+   "normalizedAnswer": "TIMBER",
+   "acceptedAliases": [
+    "Jurriën Timber",
+    "jurrien timber"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2041994",
+    "date": "2024-11-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-016",
+   "displayName": "Mason Mount",
+   "puzzleText": "OTMUN",
+   "normalizedAnswer": "MOUNT",
+   "acceptedAliases": [
+    "Mason Mount",
+    "mason mount"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "date": "2021-05-29",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-017",
+   "displayName": "Cyle Larin",
+   "puzzleText": "ARILN",
+   "normalizedAnswer": "LARIN",
+   "acceptedAliases": [
+    "Cyle Larin",
+    "cyle larin"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-018",
+   "displayName": "Domagoj Vida",
+   "puzzleText": "VDIA",
+   "normalizedAnswer": "VIDA",
+   "acceptedAliases": [
+    "Domagoj Vida",
+    "domagoj vida"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-019",
+   "displayName": "Ismail Jakobs",
+   "puzzleText": "JSKBOA",
+   "normalizedAnswer": "JAKOBS",
+   "acceptedAliases": [
+    "Ismail Jakobs",
+    "ismail jakobs"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "date": "2026-10-13",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-020",
+   "displayName": "Bryan Mbeumo",
+   "puzzleText": "MUEMOB",
+   "normalizedAnswer": "MBEUMO",
+   "acceptedAliases": [
+    "Bryan Mbeumo",
+    "bryan mbeumo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+    "club": "Manchester United",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-021",
+   "displayName": "Matheus Cunha",
+   "puzzleText": "HUCNA",
+   "normalizedAnswer": "CUNHA",
+   "acceptedAliases": [
+    "Matheus Cunha",
+    "matheus cunha"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+    "club": "Manchester United",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-022",
+   "displayName": "Benjamin Šeško",
+   "puzzleText": "KSEOS",
+   "normalizedAnswer": "SESKO",
+   "acceptedAliases": [
+    "Benjamin Šeško",
+    "benjamin sesko"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+    "club": "Manchester United",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-023",
+   "displayName": "Willian Pacho",
+   "puzzleText": "HOCPA",
+   "normalizedAnswer": "PACHO",
+   "acceptedAliases": [
+    "Willian Pacho",
+    "willian pacho"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-024",
+   "displayName": "Yann Sommer",
+   "puzzleText": "EROMSM",
+   "normalizedAnswer": "SOMMER",
+   "acceptedAliases": [
+    "Yann Sommer",
+    "yann sommer"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Inter",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-025",
+   "displayName": "Francesco Acerbi",
+   "puzzleText": "BIARCE",
+   "normalizedAnswer": "ACERBI",
+   "acceptedAliases": [
+    "Francesco Acerbi",
+    "francesco acerbi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "club": "Inter",
+    "matchId": "2037765",
+    "date": "2023-06-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-026",
+   "displayName": "Milos Kerkez",
+   "puzzleText": "ZEKERK",
+   "normalizedAnswer": "KERKEZ",
+   "acceptedAliases": [
+    "Milos Kerkez",
+    "milos kerkez"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+    "club": "Liverpool",
+    "matchId": "2049560",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-027",
+   "displayName": "Jan Oblak",
+   "puzzleText": "KOALB",
+   "normalizedAnswer": "OBLAK",
+   "acceptedAliases": [
+    "Jan Oblak",
+    "jan oblak"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-028",
+   "displayName": "Álex Baena",
+   "puzzleText": "ENABA",
+   "normalizedAnswer": "BAENA",
+   "acceptedAliases": [
+    "alex baena",
+    "Álex Baena"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-029",
+   "displayName": "Wilfred Ndidi",
+   "puzzleText": "NIDDI",
+   "normalizedAnswer": "NDIDI",
+   "acceptedAliases": [
+    "Wilfred Ndidi",
+    "wilfred ndidi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-030",
+   "displayName": "N'Golo Kanté",
+   "puzzleText": "EKTAN",
+   "normalizedAnswer": "KANTE",
+   "acceptedAliases": [
+    "N'Golo Kanté",
+    "n'golo kante"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "date": "2021-05-29",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-031",
+   "displayName": "Valentin Rosier",
+   "puzzleText": "RISEOR",
+   "normalizedAnswer": "ROSIER",
+   "acceptedAliases": [
+    "Valentin Rosier",
+    "valentin rosier"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-032",
+   "displayName": "Malick Thiaw",
+   "puzzleText": "TWIAH",
+   "normalizedAnswer": "THIAW",
+   "acceptedAliases": [
+    "Malick Thiaw",
+    "malick thiaw"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "date": "2025-02-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-033",
+   "displayName": "Alexander Isak",
+   "puzzleText": "AKSI",
+   "normalizedAnswer": "ISAK",
+   "acceptedAliases": [
+    "Alexander Isak",
+    "alexander isak"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": "wd-Q23759917",
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+    "club": "Newcastle United",
+    "matchId": "2039110",
+    "date": "2023-10-04",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-034",
+   "displayName": "Gregor Kobel",
+   "puzzleText": "KELBO",
+   "normalizedAnswer": "KOBEL",
+   "acceptedAliases": [
+    "Gregor Kobel",
+    "gregor kobel"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+    "club": "Borussia Dortmund",
+    "matchId": "2039970",
+    "date": "2024-06-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-035",
+   "displayName": "David Neres",
+   "puzzleText": "RESEN",
+   "normalizedAnswer": "NERES",
+   "acceptedAliases": [
+    "David Neres",
+    "david neres"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+    "club": "Ajax",
+    "matchId": "2027155",
+    "date": "2019-04-16",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-036",
+   "displayName": "Jorrel Hato",
+   "puzzleText": "OHAT",
+   "normalizedAnswer": "HATO",
+   "acceptedAliases": [
+    "Jorrel Hato",
+    "jorrel hato"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 4,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "club": "Ajax",
+    "matchId": "2042089",
+    "date": "2024-09-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-037",
+   "displayName": "Václav Černý",
+   "puzzleText": "RECNY",
+   "normalizedAnswer": "CERNY",
+   "acceptedAliases": [
+    "Václav Černý",
+    "vaclav cerny"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 5,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-038",
+   "displayName": "John Stones",
+   "puzzleText": "OTNSSE",
+   "normalizedAnswer": "STONES",
+   "acceptedAliases": [
+    "John Stones",
+    "john stones"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "club": "Manchester City",
+    "matchId": "2029498",
+    "date": "2021-05-29",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-039",
+   "displayName": "Kyle Walker",
+   "puzzleText": "LWREKA",
+   "normalizedAnswer": "WALKER",
+   "acceptedAliases": [
+    "Kyle Walker",
+    "kyle walker"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "club": "Manchester City",
+    "matchId": "2029498",
+    "date": "2021-05-29",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-040",
+   "displayName": "Bradley Barcola",
+   "puzzleText": "RALCOBA",
+   "normalizedAnswer": "BARCOLA",
+   "acceptedAliases": [
+    "Bradley Barcola",
+    "bradley barcola"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-041",
+   "displayName": "Martin Ødegaard",
+   "puzzleText": "ERAAGDDO",
+   "normalizedAnswer": "ODEGAARD",
+   "acceptedAliases": [
+    "Martin Ødegaard",
+    "martin ødegaard"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2039920",
+    "date": "2024-02-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-042",
+   "displayName": "Vitinha",
+   "puzzleText": "HIVINAT",
+   "normalizedAnswer": "VITINHA",
+   "acceptedAliases": [
+    "Vitinha",
+    "vitinha"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": "research-vitinha-batch4",
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-043",
+   "displayName": "Federico Valverde",
+   "puzzleText": "EVRDLEAV",
+   "normalizedAnswer": "VALVERDE",
+   "acceptedAliases": [
+    "Federico Valverde",
+    "federico valverde"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+    "club": "Real Madrid",
+    "matchId": "2034586",
+    "date": "2022-05-28",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-044",
+   "displayName": "Éder Militão",
+   "puzzleText": "ITIALOM",
+   "normalizedAnswer": "MILITAO",
+   "acceptedAliases": [
+    "eder militao",
+    "Éder Militão"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+    "club": "Real Madrid",
+    "matchId": "2034586",
+    "date": "2022-05-28",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-045",
+   "displayName": "Dean Huijsen",
+   "puzzleText": "JIENUHS",
+   "normalizedAnswer": "HUIJSEN",
+   "acceptedAliases": [
+    "Dean Huijsen",
+    "dean huijsen"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": "wd-Q112184628",
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+    "club": "Real Madrid",
+    "matchId": "2049553",
+    "date": "2026-09-08",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-046",
+   "displayName": "Endrick",
+   "puzzleText": "RKECNID",
+   "normalizedAnswer": "ENDRICK",
+   "acceptedAliases": [
+    "Endrick",
+    "endrick"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+    "club": "Real Madrid",
+    "matchId": "2049622",
+    "date": "2026-11-04",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-047",
+   "displayName": "Antonio Rüdiger",
+   "puzzleText": "IDERURG",
+   "normalizedAnswer": "RUDIGER",
+   "acceptedAliases": [
+    "Antonio Rüdiger",
+    "antonio rudiger"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "date": "2021-05-29",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-048",
+   "displayName": "Jules Koundé",
+   "puzzleText": "ENUKOD",
+   "normalizedAnswer": "KOUNDE",
+   "acceptedAliases": [
+    "Jules Koundé",
+    "jules kounde"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-049",
+   "displayName": "Pau Cubarsí",
+   "puzzleText": "IRASBUC",
+   "normalizedAnswer": "CUBARSI",
+   "acceptedAliases": [
+    "Pau Cubarsí",
+    "pau cubarsi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-050",
+   "displayName": "Raphinha",
+   "puzzleText": "PRHHNIAA",
+   "normalizedAnswer": "RAPHINHA",
+   "acceptedAliases": [
+    "Raphinha",
+    "raphinha"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-051",
+   "displayName": "Mike Maignan",
+   "puzzleText": "GMANIAN",
+   "normalizedAnswer": "MAIGNAN",
+   "acceptedAliases": [
+    "Mike Maignan",
+    "mike maignan"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "date": "2025-02-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-052",
+   "displayName": "Rayan Cherki",
+   "puzzleText": "HRIECK",
+   "normalizedAnswer": "CHERKI",
+   "acceptedAliases": [
+    "Rayan Cherki",
+    "rayan cherki"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+    "club": "Manchester City",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-053",
+   "displayName": "Joško Gvardiol",
+   "puzzleText": "LGIVORAD",
+   "normalizedAnswer": "GVARDIOL",
+   "acceptedAliases": [
+    "Joško Gvardiol",
+    "josko gvardiol"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+    "club": "Manchester City",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-054",
+   "displayName": "Moisés Caicedo",
+   "puzzleText": "AEDCCOI",
+   "normalizedAnswer": "CAICEDO",
+   "acceptedAliases": [
+    "Moisés Caicedo",
+    "moises caicedo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2045976",
+    "date": "2025-11-25",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-055",
+   "displayName": "Estêvão",
+   "puzzleText": "OTAESVE",
+   "normalizedAnswer": "ESTEVAO",
+   "acceptedAliases": [
+    "Estêvão",
+    "estevao"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2045976",
+    "date": "2025-11-25",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-056",
+   "displayName": "Trevoh Chalobah",
+   "puzzleText": "LCAOAHBH",
+   "normalizedAnswer": "CHALOBAH",
+   "acceptedAliases": [
+    "Trevoh Chalobah",
+    "trevoh chalobah"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2045976",
+    "date": "2025-11-25",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-057",
+   "displayName": "Viktor Gyökeres",
+   "puzzleText": "REYKSOEG",
+   "normalizedAnswer": "GYOKERES",
+   "acceptedAliases": [
+    "Viktor Gyökeres",
+    "viktor gyokeres"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "club": "Sporting CP",
+    "matchId": "2041994",
+    "date": "2024-11-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-058",
+   "displayName": "Noni Madueke",
+   "puzzleText": "EKUMDAE",
+   "normalizedAnswer": "MADUEKE",
+   "acceptedAliases": [
+    "Noni Madueke",
+    "noni madueke"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+    "club": "Arsenal",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-059",
+   "displayName": "Piero Hincapié",
+   "puzzleText": "INHAPEIC",
+   "normalizedAnswer": "HINCAPIE",
+   "acceptedAliases": [
+    "Piero Hincapié",
+    "piero hincapie"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+    "club": "Arsenal",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-060",
+   "displayName": "Cristhian Mosquera",
+   "puzzleText": "MEOQUSRA",
+   "normalizedAnswer": "MOSQUERA",
+   "acceptedAliases": [
+    "Cristhian Mosquera",
+    "cristhian mosquera"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+    "club": "Arsenal",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-061",
+   "displayName": "Noussair Mazraoui",
+   "puzzleText": "MROZIUAA",
+   "normalizedAnswer": "MAZRAOUI",
+   "acceptedAliases": [
+    "Noussair Mazraoui",
+    "noussair mazraoui"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "date": "2025-05-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-062",
+   "displayName": "Arthur Masuaku",
+   "puzzleText": "UMUKASA",
+   "normalizedAnswer": "MASUAKU",
+   "acceptedAliases": [
+    "Arthur Masuaku",
+    "arthur masuaku"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2042089",
+    "date": "2024-09-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-063",
+   "displayName": "Joshua Zirkzee",
+   "puzzleText": "EZRZKIE",
+   "normalizedAnswer": "ZIRKZEE",
+   "acceptedAliases": [
+    "Joshua Zirkzee",
+    "joshua zirkzee"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "date": "2025-05-21",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-064",
+   "displayName": "Rasmus Højlund",
+   "puzzleText": "HLNDJOU",
+   "normalizedAnswer": "HOJLUND",
+   "acceptedAliases": [
+    "Rasmus Højlund",
+    "rasmus hojlund"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "date": "2025-05-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-065",
+   "displayName": "Alejandro Garnacho",
+   "puzzleText": "CARGHOAN",
+   "normalizedAnswer": "GARNACHO",
+   "acceptedAliases": [
+    "Alejandro Garnacho",
+    "alejandro garnacho"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "date": "2025-05-21",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-066",
+   "displayName": "Harry Maguire",
+   "puzzleText": "MEGAIUR",
+   "normalizedAnswer": "MAGUIRE",
+   "acceptedAliases": [
+    "Harry Maguire",
+    "harry maguire"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "date": "2025-05-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-067",
+   "displayName": "Noah Saviolo",
+   "puzzleText": "LOASVIO",
+   "normalizedAnswer": "SAVIOLO",
+   "acceptedAliases": [
+    "Noah Saviolo",
+    "noah saviolo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-068",
+   "displayName": "Olaitan",
+   "puzzleText": "AIOALTN",
+   "normalizedAnswer": "OLAITAN",
+   "acceptedAliases": [
+    "Olaitan",
+    "olaitan"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-069",
+   "displayName": "Lautaro Martínez",
+   "puzzleText": "UOARTAL",
+   "normalizedAnswer": "LAUTARO",
+   "acceptedAliases": [
+    "Lautaro Martínez",
+    "lautaro martinez"
+   ],
+   "answerWordLengths": [
+    7,
+    8
+   ],
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "club": "Inter",
+    "matchId": "2037765",
+    "date": "2023-06-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-070",
+   "displayName": "Nicolò Barella",
+   "puzzleText": "BLLAREA",
+   "normalizedAnswer": "BARELLA",
+   "acceptedAliases": [
+    "Nicolò Barella",
+    "nicolo barella"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "club": "Inter",
+    "matchId": "2037765",
+    "date": "2023-06-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-071",
+   "displayName": "Alessandro Bastoni",
+   "puzzleText": "NATISBO",
+   "normalizedAnswer": "BASTONI",
+   "acceptedAliases": [
+    "Alessandro Bastoni",
+    "alessandro bastoni"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "club": "Inter",
+    "matchId": "2037765",
+    "date": "2023-06-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-072",
+   "displayName": "Emmanuel Agbadou",
+   "puzzleText": "AUGAODB",
+   "normalizedAnswer": "AGBADOU",
+   "acceptedAliases": [
+    "Emmanuel Agbadou",
+    "emmanuel agbadou"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-073",
+   "displayName": "Denzel Dumfries",
+   "puzzleText": "SRFIMEUD",
+   "normalizedAnswer": "DUMFRIES",
+   "acceptedAliases": [
+    "Denzel Dumfries",
+    "denzel dumfries"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "club": "Inter",
+    "matchId": "2037765",
+    "date": "2023-06-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-074",
+   "displayName": "Yann Bisseck",
+   "puzzleText": "ECKSIBS",
+   "normalizedAnswer": "BISSECK",
+   "acceptedAliases": [
+    "Yann Bisseck",
+    "yann bisseck"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Inter",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-075",
+   "displayName": "Jeremie Frimpong",
+   "puzzleText": "FNPMOGRI",
+   "normalizedAnswer": "FRIMPONG",
+   "acceptedAliases": [
+    "Jeremie Frimpong",
+    "jeremie frimpong"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+    "club": "Liverpool",
+    "matchId": "2049560",
+    "date": "2026-09-09",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-076",
+   "displayName": "Alisson Becker",
+   "puzzleText": "LSNIASO",
+   "normalizedAnswer": "ALISSON",
+   "acceptedAliases": [
+    "Alisson Becker",
+    "alisson becker"
+   ],
+   "answerWordLengths": [
+    7,
+    6
+   ],
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+    "club": "Roma",
+    "matchId": "2021705",
+    "date": "2018-04-10",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-077",
+   "displayName": "Al Musrati",
+   "puzzleText": "SMTAIUALR",
+   "normalizedAnswer": "ALMUSRATI",
+   "acceptedAliases": [
+    "Al Musrati",
+    "al musrati"
+   ],
+   "answerWordLengths": [
+    2,
+    7
+   ],
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2042089",
+    "date": "2024-09-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-078",
+   "displayName": "Dávid Hancko",
+   "puzzleText": "AHOCKN",
+   "normalizedAnswer": "HANCKO",
+   "acceptedAliases": [
+    "Dávid Hancko",
+    "david hancko"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "club": "Feyenoord",
+    "matchId": "2044484",
+    "date": "2025-02-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-079",
+   "displayName": "Marcos Llorente",
+   "puzzleText": "TERLNOEL",
+   "normalizedAnswer": "LLORENTE",
+   "acceptedAliases": [
+    "Marcos Llorente",
+    "marcos llorente"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-080",
+   "displayName": "Alejandro Grimaldo",
+   "puzzleText": "GIMARODL",
+   "normalizedAnswer": "GRIMALDO",
+   "acceptedAliases": [
+    "Alejandro Grimaldo",
+    "alejandro grimaldo"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-081",
+   "displayName": "Aleksei Batrakov",
+   "puzzleText": "AVKORABT",
+   "normalizedAnswer": "BATRAKOV",
+   "acceptedAliases": [
+    "Aleksei Batrakov",
+    "aleksei batrakov"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "date": "2026-10-13",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-082",
+   "displayName": "Morten Hjulmand",
+   "puzzleText": "HLNAMUJD",
+   "normalizedAnswer": "HJULMAND",
+   "acceptedAliases": [
+    "Morten Hjulmand",
+    "morten hjulmand"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "club": "Sporting CP",
+    "matchId": "2041994",
+    "date": "2024-11-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-083",
+   "displayName": "Mason Greenwood",
+   "puzzleText": "ROENODGWE",
+   "normalizedAnswer": "GREENWOOD",
+   "acceptedAliases": [
+    "Mason Greenwood",
+    "mason greenwood"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049213_FR.pdf",
+    "club": "Fenerbahçe",
+    "matchId": "2049213",
+    "date": "2026-08-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-084",
+   "displayName": "Igor Paixão",
+   "puzzleText": "XIAAPO",
+   "normalizedAnswer": "PAIXAO",
+   "acceptedAliases": [
+    "Igor Paixão",
+    "igor paixao"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 6,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Marseille",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-085",
+   "displayName": "Felix Uduokhai",
+   "puzzleText": "UOAHIKDU",
+   "normalizedAnswer": "UDUOKHAI",
+   "acceptedAliases": [
+    "Felix Uduokhai",
+    "felix uduokhai"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2042089",
+    "date": "2024-09-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-086",
+   "displayName": "Pierre-Emile Højbjerg",
+   "puzzleText": "HGREJOJB",
+   "normalizedAnswer": "HOJBJERG",
+   "acceptedAliases": [
+    "Pierre-Emile Højbjerg",
+    "pierre-emile hojbjerg"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Marseille",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-087",
+   "displayName": "Karim Adeyemi",
+   "puzzleText": "AYIMEED",
+   "normalizedAnswer": "ADEYEMI",
+   "acceptedAliases": [
+    "Karim Adeyemi",
+    "karim adeyemi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 7,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+    "club": "Borussia Dortmund",
+    "matchId": "2039970",
+    "date": "2024-06-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-088",
+   "displayName": "Mert Günok",
+   "puzzleText": "RNMGOEUKT",
+   "normalizedAnswer": "MERTGUNOK",
+   "acceptedAliases": [
+    "Günok",
+    "Mert Günok",
+    "mert gunok"
+   ],
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-089",
+   "displayName": "Umut Meraş",
+   "puzzleText": "MMTAEUSUR",
+   "normalizedAnswer": "UMUTMERAS",
+   "acceptedAliases": [
+    "Meraş",
+    "Umut Meraş",
+    "umut meras"
+   ],
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "letterCount": 9,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-090",
+   "displayName": "Illia Zabarnyi",
+   "puzzleText": "NYAZIABR",
+   "normalizedAnswer": "ZABARNYI",
+   "acceptedAliases": [
+    "Illia Zabarnyi",
+    "illia zabarnyi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 8,
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2026/2045938_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2045938",
+    "date": "2025-10-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-091",
+   "displayName": "Jude Bellingham",
+   "puzzleText": "INHLGALMEB",
+   "normalizedAnswer": "BELLINGHAM",
+   "acceptedAliases": [
+    "Jude Bellingham",
+    "jude bellingham"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+    "club": "Real Madrid",
+    "matchId": "2039970",
+    "date": "2024-06-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-092",
+   "displayName": "Aurélien Tchouaméni",
+   "puzzleText": "ETCMAHIUON",
+   "normalizedAnswer": "TCHOUAMENI",
+   "acceptedAliases": [
+    "Aurélien Tchouaméni",
+    "aurelien tchouameni"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+    "club": "Real Madrid",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-093",
+   "displayName": "Eduardo Camavinga",
+   "puzzleText": "AACMNAVGI",
+   "normalizedAnswer": "CAMAVINGA",
+   "acceptedAliases": [
+    "Eduardo Camavinga",
+    "eduardo camavinga"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+    "club": "Real Madrid",
+    "matchId": "2039970",
+    "date": "2024-06-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-094",
+   "displayName": "Khvicha Kvaratskhelia",
+   "puzzleText": "AEVKLATRAHSIK",
+   "normalizedAnswer": "KVARATSKHELIA",
+   "acceptedAliases": [
+    "Khvicha Kvaratskhelia",
+    "khvicha kvaratskhelia"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-095",
+   "displayName": "Dominik Szoboszlai",
+   "puzzleText": "LOZSSZBAIO",
+   "normalizedAnswer": "SZOBOSZLAI",
+   "acceptedAliases": [
+    "Dominik Szoboszlai",
+    "dominik szoboszlai"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+    "club": "Liverpool",
+    "matchId": "2049560",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-096",
+   "displayName": "Ryan Gravenberch",
+   "puzzleText": "AEHEGNRRCBV",
+   "normalizedAnswer": "GRAVENBERCH",
+   "acceptedAliases": [
+    "Ryan Gravenberch",
+    "ryan gravenberch"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 11,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Ajax",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-097",
+   "displayName": "Nico Schlotterbeck",
+   "puzzleText": "KLHTSCTEORCBE",
+   "normalizedAnswer": "SCHLOTTERBECK",
+   "acceptedAliases": [
+    "Nico Schlotterbeck",
+    "nico schlotterbeck"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039970_SPS.pdf",
+    "club": "Borussia Dortmund",
+    "matchId": "2039970",
+    "date": "2024-06-01",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-098",
+   "displayName": "Andreas Schjelderup",
+   "puzzleText": "PRESHLDCEJU",
+   "normalizedAnswer": "SCHJELDERUP",
+   "acceptedAliases": [
+    "Andreas Schjelderup",
+    "andreas schjelderup"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 11,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+    "club": "Benfica",
+    "matchId": "2044823",
+    "date": "2025-03-05",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-099",
+   "displayName": "Marc Cucurella",
+   "puzzleText": "LAULCUCER",
+   "normalizedAnswer": "CUCURELLA",
+   "acceptedAliases": [
+    "Marc Cucurella",
+    "marc cucurella"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049622_FR.pdf",
+    "club": "Real Madrid",
+    "matchId": "2049622",
+    "date": "2026-11-04",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-100",
+   "displayName": "Martín Zubimendi",
+   "puzzleText": "IDZMBEINU",
+   "normalizedAnswer": "ZUBIMENDI",
+   "acceptedAliases": [
+    "Martín Zubimendi",
+    "martin zubimendi"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+    "club": "Arsenal",
+    "matchId": null,
+    "date": "2026/27",
+    "role": "squad_mp"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-101",
+   "displayName": "Riccardo Calafiori",
+   "puzzleText": "RAIFOICLA",
+   "normalizedAnswer": "CALAFIORI",
+   "acceptedAliases": [
+    "Riccardo Calafiori",
+    "riccardo calafiori"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2041994",
+    "date": "2024-11-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-102",
+   "displayName": "Gabriel Martinelli",
+   "puzzleText": "IRLTALNIME",
+   "normalizedAnswer": "MARTINELLI",
+   "acceptedAliases": [
+    "Gabriel Martinelli",
+    "gabriel martinelli"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "club": "Arsenal",
+    "matchId": "2039920",
+    "date": "2024-02-21",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-103",
+   "displayName": "Tijjani Reijnders",
+   "puzzleText": "RJSDEREIN",
+   "normalizedAnswer": "REIJNDERS",
+   "acceptedAliases": [
+    "Tijjani Reijnders",
+    "tijjani reijnders"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "date": "2025-02-18",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-104",
+   "displayName": "Benjamin Bouchouari",
+   "puzzleText": "OHCOAIBRUU",
+   "normalizedAnswer": "BOUCHOUARI",
+   "acceptedAliases": [
+    "Benjamin Bouchouari",
+    "benjamin bouchouari"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-105",
+   "displayName": "Tim Jabol-Folcarelli",
+   "puzzleText": "AILAROCLEJLFOBL",
+   "normalizedAnswer": "JABOLFOLCARELLI",
+   "acceptedAliases": [
+    "Jabol-Folcarelli",
+    "Tim Jabol-Folcarelli",
+    "tim jabol-folcarelli"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 15,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-106",
+   "displayName": "Piotr Zieliński",
+   "puzzleText": "EIIKZSILN",
+   "normalizedAnswer": "ZIELINSKI",
+   "acceptedAliases": [
+    "Piotr Zieliński",
+    "piotr zielinski"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf",
+    "club": "Inter",
+    "matchId": "2049553",
+    "date": "2026-09-08",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-107",
+   "displayName": "Dayot Upamecano",
+   "puzzleText": "PECAUMAON",
+   "normalizedAnswer": "UPAMECANO",
+   "acceptedAliases": [
+    "Dayot Upamecano",
+    "dayot upamecano"
+   ],
+   "answerWordLengths": null,
+   "letterCount": 9,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+    "club": "Bayern Munich",
+    "matchId": "2037770",
+    "date": "2023-04-11",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-108",
+   "displayName": "Alexis Mac Allister",
+   "puzzleText": "ACMSILRTAEL",
+   "normalizedAnswer": "MACALLISTER",
+   "acceptedAliases": [
+    "Alexis Mac Allister",
+    "Allister",
+    "alexis mac allister"
+   ],
+   "answerWordLengths": [
+    6,
+    3,
+    8
+   ],
+   "letterCount": 11,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+    "club": "Liverpool",
+    "matchId": "2049560",
+    "date": "2026-09-09",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-109",
+   "displayName": "Samet Akaydin",
+   "puzzleText": "SATAEAYDINMK",
+   "normalizedAnswer": "SAMETAKAYDIN",
+   "acceptedAliases": [
+    "Akaydin",
+    "Samet Akaydin",
+    "samet akaydin"
+   ],
+   "answerWordLengths": [
+    5,
+    7
+   ],
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-110",
+   "displayName": "Melih Kabasakal",
+   "puzzleText": "LIALEMHBSAKAKA",
+   "normalizedAnswer": "MELIHKABASAKAL",
+   "acceptedAliases": [
+    "Kabasakal",
+    "Melih Kabasakal",
+    "melih kabasakal"
+   ],
+   "answerWordLengths": [
+    5,
+    9
+   ],
+   "letterCount": 14,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-111",
+   "displayName": "Emirhan Topçu",
+   "puzzleText": "MHTOEICUNPRA",
+   "normalizedAnswer": "EMIRHANTOPCU",
+   "acceptedAliases": [
+    "Emirhan Topçu",
+    "Topçu",
+    "emirhan topcu"
+   ],
+   "answerWordLengths": [
+    7,
+    5
+   ],
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-112",
+   "displayName": "Mustafa Hekimoğlu",
+   "puzzleText": "OUAAKIGUFSMMHLET",
+   "normalizedAnswer": "MUSTAFAHEKIMOGLU",
+   "acceptedAliases": [
+    "Hekimoğlu",
+    "Mustafa Hekimoğlu",
+    "mustafa hekimoglu"
+   ],
+   "answerWordLengths": [
+    7,
+    9
+   ],
+   "letterCount": 16,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2042089",
+    "date": "2024-09-26",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-113",
+   "displayName": "Aral Şimşir",
+   "puzzleText": "ISRSALMIAR",
+   "normalizedAnswer": "ARALSIMSIR",
+   "acceptedAliases": [
+    "Aral Şimşir",
+    "aral simsir",
+    "Şimşir"
+   ],
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "letterCount": 10,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-114",
+   "displayName": "İlhan Fakılı",
+   "puzzleText": "LHAILIFANIK",
+   "normalizedAnswer": "ILHANFAKILI",
+   "acceptedAliases": [
+    "Fakılı",
+    "ilhan fakili",
+    "İlhan Fakılı"
+   ],
+   "answerWordLengths": [
+    5,
+    6
+   ],
+   "letterCount": 11,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "date": "2026-09-17",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-115",
+   "displayName": "Mustafa Kuzey Akçay",
+   "puzzleText": "ZUFAUYAYEKMATAKSC",
+   "normalizedAnswer": "MUSTAFAKUZEYAKCAY",
+   "acceptedAliases": [
+    "Akçay",
+    "Mustafa Kuzey Akçay",
+    "mustafa kuzey akcay"
+   ],
+   "answerWordLengths": [
+    7,
+    5,
+    5
+   ],
+   "letterCount": 17,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+    "club": "Trabzonspor",
+    "matchId": "2050337",
+    "date": "2026-10-22",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-116",
+   "displayName": "Giuliano Simeone",
+   "puzzleText": "NAIGESOINOUMEIL",
+   "normalizedAnswer": "GIULIANOSIMEONE",
+   "acceptedAliases": [
+    "Giuliano Simeone",
+    "Simeone",
+    "giuliano simeone"
+   ],
+   "answerWordLengths": [
+    8,
+    7
+   ],
+   "letterCount": 15,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "date": "2026-11-03",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-117",
+   "displayName": "Marcus Thuram",
+   "puzzleText": "HRURCTUMASMA",
+   "normalizedAnswer": "MARCUSTHURAM",
+   "acceptedAliases": [
+    "Marcus Thuram",
+    "Thuram",
+    "marcus thuram"
+   ],
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Inter",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-118",
+   "displayName": "Gonçalo Ramos",
+   "puzzleText": "NORMACAOSOGL",
+   "normalizedAnswer": "GONCALORAMOS",
+   "acceptedAliases": [
+    "Gonçalo Ramos",
+    "Ramos",
+    "goncalo ramos"
+   ],
+   "answerWordLengths": [
+    7,
+    5
+   ],
+   "letterCount": 12,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "date": "2025-05-31",
+    "role": "sub_on"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-119",
+   "displayName": "Lisandro Martínez",
+   "puzzleText": "NMAIZLOEIRANRTSD",
+   "normalizedAnswer": "LISANDROMARTINEZ",
+   "acceptedAliases": [
+    "Lisandro Martínez",
+    "Martínez",
+    "lisandro martinez"
+   ],
+   "answerWordLengths": [
+    8,
+    8
+   ],
+   "letterCount": 16,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "club": "Ajax",
+    "matchId": "2032725",
+    "date": "2021-11-24",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  },
+  {
+   "id": "r1210-ana-120",
+   "displayName": "Enzo Fernández",
+   "puzzleText": "NFEENANEODRZZ",
+   "normalizedAnswer": "ENZOFERNANDEZ",
+   "acceptedAliases": [
+    "Enzo Fernández",
+    "Fernández",
+    "enzo fernandez"
+   ],
+   "answerWordLengths": [
+    4,
+    9
+   ],
+   "letterCount": 13,
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "poolPlayerId": null,
+   "identitySource": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "club": "Chelsea",
+    "matchId": "2036585",
+    "date": "2023-02-15",
+    "role": "starter"
+   },
+   "sourceTier": "official"
+  }
+ ],
+ "needsReview": [],
+ "corrections": [
+  {
+   "type": "pool_anagram_normalization",
+   "word": "SOLSKJR",
+   "playerName": "Ole Gunnar Solskjær",
+   "detail": "Havuzdaki kelimede Æ harfi düşmüş; normalize kural (æ→ae) ile doğru cevap SOLSKJAER olmalı. Değişiklik önerisi, havuza dokunulmadı."
+  }
+ ],
+ "letterSetCollisions": [],
+ "rules": {
+  "letterCounting": "yalnız A–Z harfleri; boşluk/tire/kesme sayılmaz; Türkçe harfler ı→I, ğ→G, ş→S, ç→C, ö→O, ü→U",
+  "timeLimitsSec": {
+   "easy": 5,
+   "medium": 10,
+   "hard": 20
+  },
+  "turkishPlayers": "tam ad zorunlu (fullNameRequired=true)"
+ }
+}

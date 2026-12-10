@@ -1,0 +1,481 @@
+[
+  {
+    "id": "r1210-tc-alejandro-garnacho",
+    "name": "Alejandro Garnacho",
+    "aliases": [
+      "Garnacho"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Manchester United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-alisson-becker",
+    "name": "Alisson Becker",
+    "aliases": [
+      "Alisson"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Roma"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-anthony-gordon",
+    "name": "Anthony Gordon",
+    "aliases": [
+      "Gordon"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Newcastle United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-antonio-rudiger",
+    "name": "Antonio Rüdiger",
+    "aliases": [
+      "Rüdiger"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-bertrand-traore",
+    "name": "Bertrand Traoré",
+    "aliases": [
+      "Traoré"
+    ],
+    "clubs": [
+      "Ajax",
+      "Lyon"
+    ],
+    "source": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-bradley-barcola",
+    "name": "Bradley Barcola",
+    "aliases": [
+      "Barcola"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Paris Saint-Germain"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-chris-smalling",
+    "name": "Chris Smalling",
+    "aliases": [
+      "Smalling"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Roma"
+    ],
+    "source": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-denzel-dumfries",
+    "name": "Denzel Dumfries",
+    "aliases": [
+      "Dumfries"
+    ],
+    "clubs": [
+      "Inter",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-david-hancko",
+    "name": "Dávid Hancko",
+    "aliases": [
+      "Hancko"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Feyenoord"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-felipe",
+    "name": "Felipe",
+    "aliases": [],
+    "clubs": [
+      "Atlético Madrid",
+      "Porto"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-ferland-mendy",
+    "name": "Ferland Mendy",
+    "aliases": [
+      "Mendy"
+    ],
+    "clubs": [
+      "Lyon",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-frenkie-de-jong",
+    "name": "Frenkie de Jong",
+    "aliases": [
+      "Jong"
+    ],
+    "clubs": [
+      "Ajax",
+      "Barcelona"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-igor-paixao",
+    "name": "Igor Paixão",
+    "aliases": [
+      "Paixão"
+    ],
+    "clubs": [
+      "Feyenoord",
+      "Marseille"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-jeremiah-st-juste",
+    "name": "Jeremiah St. Juste",
+    "aliases": [
+      "Juste"
+    ],
+    "clubs": [
+      "Feyenoord",
+      "Sporting CP"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-john-stones",
+    "name": "John Stones",
+    "aliases": [
+      "Stones"
+    ],
+    "clubs": [
+      "Inter",
+      "Manchester City"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-jude-bellingham",
+    "name": "Jude Bellingham",
+    "aliases": [
+      "Bellingham"
+    ],
+    "clubs": [
+      "Borussia Dortmund",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-jules-kounde",
+    "name": "Jules Koundé",
+    "aliases": [
+      "Koundé"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Sevilla"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-karim-adeyemi",
+    "name": "Karim Adeyemi",
+    "aliases": [
+      "Adeyemi"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Borussia Dortmund"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-kyle-walker",
+    "name": "Kyle Walker",
+    "aliases": [
+      "Walker"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Manchester City"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-lisandro-martinez",
+    "name": "Lisandro Martínez",
+    "aliases": [
+      "Martínez"
+    ],
+    "clubs": [
+      "Ajax",
+      "Manchester United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-marc-cucurella",
+    "name": "Marc Cucurella",
+    "aliases": [
+      "Cucurella"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-mason-mount",
+    "name": "Mason Mount",
+    "aliases": [
+      "Mount"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Manchester United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-matteo-darmian",
+    "name": "Matteo Darmian",
+    "aliases": [
+      "Darmian"
+    ],
+    "clubs": [
+      "Inter",
+      "Manchester United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-morten-hjulmand",
+    "name": "Morten Hjulmand",
+    "aliases": [
+      "Hjulmand"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Sporting CP"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-n-golo-kante",
+    "name": "N'Golo Kanté",
+    "aliases": [
+      "Kanté"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Fenerbahçe"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-nathan-ake",
+    "name": "Nathan Aké",
+    "aliases": [
+      "Aké"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Manchester City"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049213_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-nicola-zalewski",
+    "name": "Nicola Zalewski",
+    "aliases": [
+      "Zalewski"
+    ],
+    "clubs": [
+      "Inter",
+      "Roma"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-noussair-mazraoui",
+    "name": "Noussair Mazraoui",
+    "aliases": [
+      "Mazraoui"
+    ],
+    "clubs": [
+      "Ajax",
+      "Manchester United"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-rafael-leao",
+    "name": "Rafael Leão",
+    "aliases": [
+      "Leão"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Galatasaray"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-ronald-araujo",
+    "name": "Ronald Araújo",
+    "aliases": [
+      "Araújo"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Liverpool"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-ryan-gravenberch",
+    "name": "Ryan Gravenberch",
+    "aliases": [
+      "Gravenberch"
+    ],
+    "clubs": [
+      "Ajax",
+      "Liverpool"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-salih-ozcan",
+    "name": "Salih Özcan",
+    "aliases": [
+      "Özcan"
+    ],
+    "clubs": [
+      "Beşiktaş",
+      "Borussia Dortmund"
+    ],
+    "source": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-thomas-partey",
+    "name": "Thomas Partey",
+    "aliases": [
+      "Partey",
+      "Thomas"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Atlético Madrid"
+    ],
+    "source": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-viktor-gyokeres",
+    "name": "Viktor Gyökeres",
+    "aliases": [
+      "Gyökeres"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Sporting CP"
+    ],
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/"
+  },
+  {
+    "id": "r1210-tc-william-saliba",
+    "name": "William Saliba",
+    "aliases": [
+      "Saliba"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Marseille"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-yann-sommer",
+    "name": "Yann Sommer",
+    "aliases": [
+      "Sommer"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Inter"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-alvaro-carreras",
+    "name": "Álvaro Carreras",
+    "aliases": [
+      "Carreras"
+    ],
+    "clubs": [
+      "Benfica",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf"
+  },
+  {
+    "id": "r1210-tc-eder-militao",
+    "name": "Éder Militão",
+    "aliases": [
+      "Militão"
+    ],
+    "clubs": [
+      "Porto",
+      "Real Madrid"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf"
+  },
+  {
+    "id": "wd-Q106625792",
+    "name": "Nicolás González Iglesias",
+    "clubs": [
+      "Barcelona",
+      "Manchester City",
+      "Valencia",
+      "Porto"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "aliases": [
+      "Nicolás González Iglesias",
+      "Nico González"
+    ]
+  },
+  {
+    "id": "r1210-route-ferdi-kadioglu",
+    "name": "Ferdi Kadıoğlu",
+    "aliases": [
+      "Kadıoğlu"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Ferdi_Kad%C4%B1o%C4%9Flu"
+  }
+]

@@ -1,0 +1,310 @@
+{
+ "schemaVersion": "uzat-research-1.3",
+ "batchId": "r1210-summary",
+ "researchedAt": "2026-12-10",
+ "cutoffDate": "2026-12-10",
+ "pool": {
+  "file": "b9f317f7-mevcut-oyun-havuzu.json",
+  "snapshotDate": "2026-12-10",
+  "players": 591,
+  "clubs": 29,
+  "anagrams": 323,
+  "careerTrails": 52,
+  "moreLess": 215,
+  "excludedPlayerIds": [
+   "wd-Q192974"
+  ],
+  "readWithScript": true
+ },
+ "counts": {
+  "twoClubs": {
+   "target": {
+    "newPlayers": 100,
+    "newLinks": 50
+   },
+   "accepted": {
+    "newPlayers": 38,
+    "newLinksToExistingPlayers": 1
+   },
+   "needsReview": 10,
+   "reverifiedExisting2026Claims": 4
+  },
+  "anagrams": {
+   "target": {
+    "total": 120,
+    "easy": 40,
+    "medium": 50,
+    "hard": 30
+   },
+   "accepted": {
+    "total": 120,
+    "easy": 40,
+    "medium": 50,
+    "hard": 30
+   },
+   "needsReview": 0
+  },
+  "careerRoutes": {
+   "target": {
+    "total": 50,
+    "recentMin": 30
+   },
+   "accepted": 37,
+   "recent": 37,
+   "needsReview": 2
+  },
+  "moreLess": {
+   "target": {
+    "total": 150,
+    "completedLast10Seasons": 100
+   },
+   "accepted": 150,
+   "fromCompletedSeasons": 150,
+   "answers": {
+    "equal": 19,
+    "A": 66,
+    "B": 65
+   },
+   "difficulty": {
+    "medium": 60,
+    "easy": 60,
+    "hard": 30
+   },
+   "metricFamilies": {
+    "assists": 27,
+    "tackles": 26,
+    "saves": 19,
+    "attempts_on_target": 27,
+    "goals": 26,
+    "balls_recovered": 25
+   }
+  },
+  "newRecordsTotal": 346,
+  "newPlayersTotalTwoClubs": 38,
+  "newLinks": 1
+ },
+ "shares": {
+  "recentShareOfNewRecords": 1.0,
+  "turkeyLinkedShareOfNewRecords": 0.234,
+  "turkeyLinkedByGame": {
+   "twoClubs": 0.105,
+   "anagrams": 0.233,
+   "careerRoutes": 0.432,
+   "moreLess": 0.22
+  },
+  "note": "Hedef ~%35 Türkiye bağlantılı; ulaşılan oran yukarıda. İki kulüp ve \"hangisi daha fazla\" oyunlarında Türk kulüplerinin resmî UEFA tablolarında ve açılan maç raporlarında az yer alması oranı düşürdü; tahminle tamamlanmadı."
+ },
+ "sourceDistribution": {
+  "two_clubs:uefa_full_time_report": 101,
+  "two_clubs:uefa_squad_page_mp": 19,
+  "two_clubs:uefa_match_report_article": 5,
+  "two_clubs_link:uefa_full_time_report": 1,
+  "anagram:uefa_match_report": 108,
+  "anagram:uefa_squad_page": 12,
+  "career_routes:wikipedia_secondary": 37,
+  "career_routes:stops_with_official_check": 13,
+  "more_less:uefa_season_statistics_pages": 150
+ },
+ "strengthenedPairs": {
+  "priorityPairsGained": [
+   {
+    "pair": [
+     "AC Milan",
+     "Galatasaray"
+    ],
+    "before": 3,
+    "added": 1,
+    "after": 4,
+    "priority": true
+   }
+  ],
+  "zeroAnswerPriorityPairsStillZero": [
+   [
+    "Feyenoord",
+    "Trabzonspor"
+   ],
+   [
+    "Juventus",
+    "Trabzonspor"
+   ],
+   [
+    "Newcastle United",
+    "Trabzonspor"
+   ],
+   [
+    "Real Madrid",
+    "Trabzonspor"
+   ]
+  ],
+  "allPairsGained": 38
+ },
+ "qa": [
+  {
+   "check": "unique_ids_in_batch",
+   "passed": true,
+   "detail": "357 id"
+  },
+  {
+   "check": "no_collision_with_pool_ids",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "existing_link_ids_reference_pool",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "hakan_sukur_absent",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "new_players_not_in_pool_by_name_alias",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "new_players_two_supported_clubs",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "each_link_has_own_evidence",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "evidence_urls_content_verified",
+   "passed": true,
+   "detail": "URL varlığı ≠ içerik doğrulandı; arama-özeti kaynakları contentVerified=false olarak işaretli ve kabul için sayılmadı"
+  },
+  {
+   "check": "accepted_links_have_at_least_one_contentVerified_source",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_letters_match",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_letter_count_ok",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_not_in_pool",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_turkish_fullname",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_normalizedAnswer_matches_display",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "anagram_collisions_reported",
+   "passed": true,
+   "detail": "0 çakışma"
+  },
+  {
+   "check": "route_chronology_sorted_by_start",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "route_overlaps_explained_by_loan_or_note",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "route_stop_count_3_to_11",
+   "passed": true,
+   "detail": "[('Romelu Lukaku', 11)]"
+  },
+  {
+   "check": "no_disputed_route_in_accepted",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_correct_answer_consistent",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_no_duplicate_pair_metric_scope",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_pair_max_2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_player_max_8",
+   "passed": true,
+   "detail": "[(('Lewandowski', 'Bayern München'), 8), (('Benzema', 'Real Madrid'), 8), (('Mbappé', 'Paris'), 8)]"
+  },
+  {
+   "check": "ml_metric_family_max_30pct",
+   "passed": true,
+   "detail": "{'assists': 27, 'tackles': 26, 'saves': 19, 'attempts_on_target': 27, 'goals': 26, 'balls_recovered': 25}"
+  },
+  {
+   "check": "ml_not_duplicate_of_pool",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_answer_balance",
+   "passed": true,
+   "detail": "{'equal': 19, 'A': 66, 'B': 65}"
+  },
+  {
+   "check": "ml_difficulty_40_40_20",
+   "passed": true,
+   "detail": "{'medium': 60, 'easy': 60, 'hard': 30}"
+  },
+  {
+   "check": "ml_completed_seasons",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ml_scope_single_competition",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "json_files_reparse",
+   "passed": true,
+   "detail": "4 dosya yazıldı ve yeniden okundu"
+  }
+ ],
+ "notRun": [
+  "Uygulama içi oyun testi çalıştırılmadı (yalnız JSON şema/tutarlılık kontrolleri yapıldı).",
+  "Wikipedia rotalarının tüm durakları resmî kaynakla tek tek doğrulanmadı; yalnız 2026 durakları ve \"officialCheck\" notu olanlar resmî FR/kadro sayfasıyla eşleştirildi."
+ ],
+ "openQuestions": [
+  "Şaşırtıcı 2026 transferleri yalnız UEFA kadro sayfasında görülenler (Bruno Guimarães→Arsenal, Enzo Fernández→Man City, Mika Godts→PSG, Andrey Santos→Man United) için tarihli maç raporu veya ikinci bağımsız kaynak gerekiyor.",
+  "Rafael Leão: Wikipedia (Mayıs 2026) Milan diyor, UEFA FR 2049576 (13.10.2026) Galatasaray ilk 11'inde gösteriyor; transfer türü bilinmiyor — iki kulüp kaydı resmî FR'lerle kabul edildi, kariyer rotası beklemede.",
+  "Chris Smalling için Wikipedia güncel kulüp Porto (0 maç) — resmî kaynak açılmadı; rotada yer almıyor.",
+  "Benfica 2022/23 (Enzo, Grimaldo, Gonçalo Ramos, Neres, Danilo Pereira) için UEFA FR kimliği bulunamadı; bulunursa 4–5 yeni iki-kulüp oyuncusu çıkabilir.",
+  "Havuzda clubs listesi boş 4 oyuncu (Alex de Souza, Batistuta, Riquelme, Nihat) bilinçli mi, veri eksiği mi?",
+  "Trabzonspor'lu sıfır-cevaplı öncelikli çiftler (Feyenoord/Juventus/Newcastle/Real Madrid) için bu partide aday bulunamadı; Onuachu, Bakasetas, Trézéguet gibi isimlerin diğer kulüpleri desteklenmiyor.",
+  "UEFA istatistik sayfaları eleme turu dahil mi belirtmiyor; sorular \"UEFA tablosu\" tanımıyla sınırlandı."
+ ],
+ "limitations": [
+  "Hedeflerin altında kalındı: iki kulüp yeni oyuncu ve bağlantı, kariyer rotası, \"hangisi daha fazla\" sayıları raporda gerçek değerleriyle verildi. Doğrulama standardı düşürülmedi.",
+  "Oyuncu fotoğrafı/logo indirilmedi; makale metni kopyalanmadı."
+ ]
+}

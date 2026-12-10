@@ -68,7 +68,7 @@ export function Comparison({
 export interface Stage {
   club: string;
   startYear: number;
-  endYear: number;
+  endYear: number | null;
   loan: boolean;
 }
 export function Route({ stages, total }: { stages: Stage[]; total: number }) {
@@ -83,7 +83,7 @@ export function Route({ stages, total }: { stages: Stage[]; total: number }) {
           <Txt style={s.bold}>{stages[i]?.club || "?"}</Txt>
           {stages[i] && (
             <Txt style={s.muted}>
-              {stages[i].startYear}–{stages[i].endYear}
+              {stages[i].startYear}–{stages[i].endYear ?? "devam"}
               {stages[i].loan ? " · Kiralık" : ""}
             </Txt>
           )}
