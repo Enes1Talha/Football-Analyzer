@@ -10,4 +10,4 @@ export function pickCareer(previous='') {
  const pool=careerTrails.filter(t=>t.id!==previous);
  return pool[Math.floor(Math.random()*pool.length)];
 }
-export function careerCorrect(trail:CareerTrail,value:string){return [trail.playerName,...trail.aliases].some(name=>answerKey(name)===answerKey(value));}
+export function careerCorrect(trail:CareerTrail,value:string){if(!answerKey(value))return false;return [trail.playerName,...trail.aliases].some(name=>answerKey(name)===answerKey(value));}

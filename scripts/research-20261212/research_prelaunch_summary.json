@@ -1,0 +1,435 @@
+{
+ "schemaVersion": "2026-12-prelaunch-1",
+ "batchId": "prelaunch-1211",
+ "researchedAt": "2026-12-11",
+ "cutoffDate": "2026-12-11",
+ "startingPoolCounts": {
+  "players": 630,
+  "supportedClubs": 29,
+  "anagrams": 443,
+  "careerTrails": 89,
+  "moreLessQuestions": 365,
+  "excludedPlayerIds": [
+   "wd-Q192974"
+  ],
+  "note": "Betikle okundu; kullanıcı beyanıyla (630/29/443/89/365) birebir."
+ },
+ "results": {
+  "twoClubs": {
+   "target": "≥100 yeni oyuncu + ≥100 yeni bağlantı",
+   "newPlayersAccepted": 30,
+   "newLinksAccepted": 2,
+   "needsReviewPlayers": 8,
+   "needsReviewLinks": 1,
+   "turkeyLinkedShare": "8/32",
+   "positions": {
+    "DEF": 10,
+    "GK": 1,
+    "MID": 11,
+    "FWD": 8
+   },
+   "evidenceKinds": {
+    "uefa_full_time_report": 26,
+    "federation_match_page": 36,
+    "federation_player_stats": 4,
+    "uefa_squad_page_mp": 5,
+    "uefa_season_statistics_row": 1,
+    "uefa_match_report_article": 1,
+    "club_match_report": 1
+   },
+   "pairsOpenedFromZero": [
+    "Ajax|Borussia Dortmund",
+    "Arsenal|Porto",
+    "Bayern Munich|Sporting CP"
+   ],
+   "pairsStillZero": [
+    "Bayern Munich|Sevilla",
+    "Borussia Dortmund|Lyon",
+    "Borussia Dortmund|Porto",
+    "Feyenoord|Juventus",
+    "Feyenoord|Lyon",
+    "Feyenoord|Trabzonspor",
+    "Juventus|Trabzonspor",
+    "Newcastle United|Trabzonspor",
+    "Real Madrid|Trabzonspor"
+   ],
+   "pairsStrengthenedFrom1or2": [
+    {
+     "pair": "Lyon|Manchester City",
+     "before": 1,
+     "after": 2
+    },
+    {
+     "pair": "Paris Saint-Germain|Sporting CP",
+     "before": 1,
+     "after": 2
+    },
+    {
+     "pair": "Bayern Munich|Beşiktaş",
+     "before": 2,
+     "after": 3
+    },
+    {
+     "pair": "Borussia Dortmund|Marseille",
+     "before": 2,
+     "after": 3
+    }
+   ],
+   "pairsStrengthenedTotal": 27
+  },
+  "anagram": {
+   "target": "180 (60/75/45)",
+   "accepted": 180,
+   "needsReview": 0,
+   "difficulty": {
+    "easy": 60,
+    "medium": 75,
+    "hard": 45
+   },
+   "turkeyLinked": 24,
+   "identitySourceKinds": {
+    "UEFA": 108,
+    "DFB Datencenter": 54,
+    "Sevilla FC (kulüp)": 18
+   },
+   "withPoolOrBatchPlayerId": 57
+  },
+  "careerRoutes": {
+   "target": "60 (≥45 güncel, ≥20 Türkiye bağlantılı)",
+   "accepted": 20,
+   "needsReview": 14,
+   "turkeyLinkedAccepted": 18,
+   "recentAccepted": 20,
+   "currentStopVerifiedOfficial": 16,
+   "retired": 1,
+   "activeStatusUnknown": 1,
+   "sourceTypes": {
+    "secondary(Wikipedia)": 34,
+    "official(UEFA/DFB) durak kanıtı": 22
+   }
+  },
+  "moreLess": {
+   "target": "200 (80/80/40)",
+   "accepted": 200,
+   "difficulty": {
+    "easy": 80,
+    "medium": 80,
+    "hard": 40
+   },
+   "tournament": {
+    "UEFA Europa League": 84,
+    "UEFA Champions League": 88,
+    "UEFA Conference League": 28
+   },
+   "metricFamily": {
+    "attempts_on_target": 36,
+    "assists": 36,
+    "goals": 36,
+    "balls_recovered": 33,
+    "saves": 24,
+    "tackles": 35
+   },
+   "answers": {
+    "B": 88,
+    "A": 84,
+    "equal": 28
+   },
+   "completedSeasons": 200,
+   "turkeyLinked": 36,
+   "seasons": {
+    "2016/17": 20,
+    "2017/18": 15,
+    "2018/19": 16,
+    "2019/20": 21,
+    "2020/21": 8,
+    "2021/22": 20,
+    "2022/23": 38,
+    "2023/24": 30,
+    "2024/25": 32
+   },
+   "sourcePagesUsed": 22
+  },
+  "corrections": {
+   "count": 25,
+   "byGame": {
+    "anagram": 6,
+    "players": 1,
+    "two_clubs": 6,
+    "career_routes": 12
+   }
+  }
+ },
+ "eraNote": "Tüm yeni kayıtlar 2016 sonrası üst düzeyde görünür oyuncular (istatistik sezonları 2016/17–2024/25). İki Kulüp yeni oyuncularının tamamı 2021 sonrası aktif. Anagramda birkaç 2016–2020 yıldızı (Matuidi, De Rossi, Fellaini, Mandanda) var; 2021 sonrası aktif payı ≥%50 editör değerlendirmesi, betikle ölçülmedi.",
+ "turkeyNote": "Türkiye bağlantılı pay hedefi ~%35: İki Kulüp %25, anagram %13, Hangisi %18, rota %85. Kanıtsız kayıt üretilmedi; hedef karşılanmadı.",
+ "accessProblems": [
+  "sevillafc.es Sevilla–Fenerbahçe 1. maç raporu: istemci hatası, açılamadı (Nianzou/Bayern–Sevilla).",
+  "UEFA Benfica UCL 2026/27 kadro sayfası: \"resmî liste henüz yok\".",
+  "UEFA 52731 sayfası başlığı/içeriği Trabzonspor, URL ve gezinme bağlantıları Fenerbahçe — sayfa tutarsızlığı not edildi.",
+  "Vikipedi: Václav Černý ve Manuel Ugarte sayfaları anlam ayrımı sayfasına düştü; rota yapılamadı.",
+  "DFB 2348801: #88 satırı özetleyicide bozuk (Gonçalo Ramos değişiklik satırından doğrulandı).",
+  "WebFetch birçok UEFA/Vikipedi sayfasını önbellek kopyasından verdi (retrieved_at notları kayıtlarda değil; erişim tarihi 2026-12-11 yazıldı)."
+ ],
+ "checksRunByScript": [
+  {
+   "check": "tc: zorunlu üst alanlar",
+   "result": "PASS"
+  },
+  {
+   "check": "an: zorunlu üst alanlar",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: zorunlu üst alanlar",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: zorunlu üst alanlar",
+   "result": "PASS"
+  },
+  {
+   "check": "co: zorunlu üst alanlar",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: ID benzersiz (parti içi)",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: ID havuzla çakışmıyor",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: yeni oyuncu adları havuzda yok",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: yeni oyuncu ≥2 desteklenen kulüp",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: kulüp adları desteklenen listeyle birebir",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: her bağlantıda kanıt (url+yayıncı+katılım)",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: bağlantı playerId havuzda çözülüyor",
+   "result": "PASS"
+  },
+  {
+   "check": "tc: bağlantı kulübü oyuncuda zaten yok",
+   "result": "PASS"
+  },
+  {
+   "check": "tüm dosyalar: dışlanan oyuncu (Hakan Şükür / wd-Q192974) yok",
+   "result": "PASS"
+  },
+  {
+   "check": "an: ID benzersiz",
+   "result": "PASS"
+  },
+  {
+   "check": "an: normalizedAnswer = norm(answerText)",
+   "result": "PASS"
+  },
+  {
+   "check": "an: letterCount doğru",
+   "result": "PASS"
+  },
+  {
+   "check": "an: puzzle harfleri birebir",
+   "result": "PASS"
+  },
+  {
+   "check": "an: kolay ≤7 harf",
+   "result": "PASS"
+  },
+  {
+   "check": "an: süre 5/10/20",
+   "result": "PASS"
+  },
+  {
+   "check": "an: havuzla normalize tekrar yok",
+   "result": "PASS"
+  },
+  {
+   "check": "an: havuzla harf kümesi çakışması yok",
+   "result": "PASS"
+  },
+  {
+   "check": "an: parti içi cevap/oyuncu/harf kümesi benzersiz",
+   "result": "PASS"
+  },
+  {
+   "check": "an: oyuncunun havuzda anagramı yok",
+   "result": "PASS"
+  },
+  {
+   "check": "an: kimlik kanıtı her kayıtta",
+   "result": "PASS"
+  },
+  {
+   "check": "an: playerId çözülüyor (havuz/parti/null)",
+   "result": "PASS"
+  },
+  {
+   "check": "an: zorluk dağılımı 60/75/45",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: oyuncu havuz rotalarında yok",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: ID benzersiz",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: kronoloji (başlangıç≤bitiş, sıralı, açık dönem yalnız sonda)",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: ≥3 farklı A takım kulübü",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: aktif oyuncuda asOf var",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: her durakta club/startYear/endYear/loan/source/sourceType/evidenceNote",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: dönüşler ayrı durak (bilgi)",
+   "result": "PASS"
+  },
+  {
+   "check": "rt: aynı kulübe ardışık iki durak yok",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: ID benzersiz",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: correctAnswer değerlerle tutarlı",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: kendisiyle karşılaştırma yok",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: parti içinde çift+metrik+kapsam tekrarı yok",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: havuzla çift+kapsam tekrarı yok (soyad-6 eşleşmesi, metrik bağımsız — muhafazakâr)",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: bir çift en fazla 2 kez",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: bir oyuncu en fazla 8 kez",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: metrik ailesi ≤%30",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: turnuva ≤%45",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: zorluk 80/80/40",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: beraberlik %10–15",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: A/B dengesi (fark ≤10)",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: her soruda resmî kanıt",
+   "result": "PASS"
+  },
+  {
+   "check": "ml: tamamlanmış sezon",
+   "result": "PASS"
+  },
+  {
+   "check": "co: düzeltme alanları",
+   "result": "PASS"
+  }
+ ],
+ "checksBySourceReading": [
+  "İki Kulüp: her yeni bağlantı için açılmış resmî maç sayfası/PDF, DFB kişi sayfası veya UEFA kadro sayfası (MP>0).",
+  "Hangisi: 22 UEFA sezon istatistik sayfası bu oturumda açıldı; 16 eski sayfa 10.12 verisiyle betikle karşılaştırıldı (0 fark).",
+  "Rota: 34 oyuncunun Vikipedi kariyer tablosu açıldı; 19 rotada güncel durak UEFA 2026/27 kadro sayfasıyla (MP>0) desteklendi.",
+  "Anagram: kimlik, açılmış resmî kadro kaynağındaki basılı tam adla."
+ ],
+ "checksNotDone": [
+  "İki Kulüp yeni oyuncuları için Wikidata kimliği ve çoğu doğum tarihi doldurulmadı (null).",
+  "Hangisi: oyuncu tam adları kaynakta yok; playerId yalnız tekil eşleşmede dolduruldu.",
+  "Anagram zorluk etiketleri ve \"2021 sonrası tanınırlık\" editör kararı; betik yalnız harf sayısını denetledi.",
+  "Rota: Kabul edilen 2 aktif rotada (Kaan Ayhan, Yusuf Yazıcı) 2026/27 kulübü resmî kaynakla doğrulanmadı; asOf kaynak tarihidir.",
+  "Kupa maçları: Vikipedi tablolarındaki toplamlar kullanıldı; ayrı resmî kupa kaynağı açılmadı."
+ ],
+ "majorErrorsFound": [
+  "Aynı ad tuzağı: Porto'daki João Mário (d.2000) havuzdaki João Mário (wd-Q6298271, d.1993) ile otomatik eşleşiyordu — bağlantı reddedildi.",
+  "Havuz anagramlarında çok anlamlı/eksik cevaplar: TIMBER (ikiz Quinten), RAFA, DEMBELE, NESYRI, MAXIMIN, CHAMBERLAIN.",
+  "Havuz rotalarında sözleşme yılı = oyun dönemi hatası (Mount, Cengiz, Torreira, Walker, Darmian, Gordon, Uğurcan, Lukaku) ve Aké'nin 2017 Chelsea dönüşünün birleştirilmesi.",
+  "Latin dışı takma adlar (Kagawa, Kostadinov) A–Z normalizasyonunda boş anahtar üretiyor — eşleştirme riski (veri hatası değil)."
+ ],
+ "priorityGapsForFinalBatch": [
+  {
+   "gap": "İki Kulüp sıfır çiftleri: Bayern–Sevilla, Dortmund–Lyon, Dortmund–Porto, Feyenoord–Juventus, Feyenoord–Lyon, Feyenoord–Trabzonspor, Juventus–Trabzonspor, Newcastle–Trabzonspor, Real Madrid–Trabzonspor",
+   "sources": [
+    "sevillafc.es maç raporu Sevilla–Fenerbahçe 09.03.2023 (Nianzou → Bayern–Sevilla)",
+    "DFB Datencenter Porto 2019/20 UEL maçları (Fábio Silva → Dortmund–Porto)",
+    "DFB Datencenter Trabzonspor 2022/23 UEL grup maçları (diğer 5 maç)"
+   ]
+  },
+  {
+   "gap": "İki Kulüp hacmi: 70+ yeni oyuncu, 98 bağlantı eksik",
+   "sources": [
+    "DFB Datencenter: Galatasaray/Fenerbahçe/Beşiktaş/Trabzonspor UCL-UEL maçları 2019–2025 (her sayfa 22–30 isim)",
+    "UEFA FR PDF'leri: Feyenoord, Sporting, Porto, Marsilya maçları",
+    "UEFA 2026/27 kadro sayfaları: Juventus, Inter, Milan, Atlético, Chelsea, Newcastle, Ajax, PSV"
+   ]
+  },
+  {
+   "gap": "Rota: 40 eksik; 14 inceleme",
+   "sources": [
+    "UEFA 2026/27 kadro sayfaları (2026 transferlerini doğrulamak için: Al-Ittihad hariç)",
+    "Kulüp resmî maç raporları (Rennes, Benfica, Kasımpaşa, NEC)",
+    "Vikipedi: Gedson Fernandes, Masuaku, Ndombele, Ziyech, Zaha, Džeko, Immobile, Szalai, Bakasetas, Malinovskyi"
+   ]
+  },
+  {
+   "gap": "Türkiye bağlantılı pay",
+   "sources": [
+    "DFB Datencenter Türk kulüpleri maç sayfaları",
+    "UEFA UEL/UECL istatistik sayfaları (Türk kulüplü sezonlar)",
+    "TFF resmî maç sayfaları (erişilebilirse)"
+   ]
+  },
+  {
+   "gap": "Hangisi: EURO/Dünya Kupası ve lig istatistikleri yok",
+   "sources": [
+    "uefa.com/euro2024 istatistik sayfaları",
+    "fifa.com Dünya Kupası 2022 oyuncu istatistikleri",
+    "UEFA UCL 2025/26 sezon istatistik sayfası (sezon tamamlandı)"
+   ]
+  }
+ ]
+}

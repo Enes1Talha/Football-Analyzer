@@ -1,0 +1,276 @@
+{
+ "schemaVersion": "2026-12-prelaunch-1",
+ "batchId": "prelaunch-1211",
+ "researchedAt": "2026-12-11",
+ "cutoffDate": "2026-12-11",
+ "accepted": [
+  {
+   "recordId": "anagram:CHAMBERLAIN",
+   "game": "anagram",
+   "oldValue": "CHAMBERLAIN",
+   "proposedValue": "OXLADE-CHAMBERLAIN",
+   "reason": "Soyadın yarısı; \"CHAMBERLAIN\" başka oyuncularla da karışabilir.",
+   "evidence": [],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "anagram:RAFA",
+   "game": "anagram",
+   "oldValue": "RAFA",
+   "proposedValue": "RAFA SILVA (RAFASILVA), zorluk medium",
+   "reason": "\"Rafa\" tek başına çok anlamlı (Rafa Mir, Rafa Márquez, Rafinha...). Bu partide RAFA MIR ayrı cevap olarak eklendi.",
+   "evidence": [
+    "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "anagram:MAXIMIN",
+   "game": "anagram",
+   "oldValue": "MAXIMIN",
+   "proposedValue": "SAINT-MAXIMIN (SAINTMAXIMIN)",
+   "reason": "Soyadı \"Saint-Maximin\"; SAINT düşürülmüş. Zorluk hard olmalı (12 harf).",
+   "evidence": [
+    "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "anagram:NESYRI",
+   "game": "anagram",
+   "oldValue": "NESYRI",
+   "proposedValue": "EN-NESYRI (ENNESYRI)",
+   "reason": "Soyadı \"En-Nesyri\"; EN düşürülmüş (harf düşürme kuralı).",
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Youssef_En-Nesyri"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "anagram:DEMBELE",
+   "game": "anagram",
+   "oldValue": "DEMBELE",
+   "proposedValue": "OUSMANE DEMBELE",
+   "reason": "Moussa Dembélé (Lyon, Celtic) da tanınan forvet; soyad tek başına iki oyuncuya uyar.",
+   "evidence": [
+    "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "anagram:TIMBER",
+   "game": "anagram",
+   "oldValue": "TIMBER",
+   "proposedValue": "JURRIEN TIMBER (JURRIENTIMBER), zorluk hard",
+   "reason": "İkiz kardeşi Quinten Timber da üst düzey futbolcu (Feyenoord); tek soyad iki oyuncuya uyar.",
+   "evidence": [
+    "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "wd-Q154708, wd-Q342411",
+   "game": "players",
+   "oldValue": "Latin dışı takma adlar (香川真司, Емил Костадинов)",
+   "proposedValue": "değişiklik yok; uygulama normalizasyonunda boş anahtar yok sayılmalı",
+   "reason": "A–Z normalizasyonunda bu takma adlar boş dizeye iner; iki oyuncu aynı (boş) anahtarı paylaşır. Veri hatası değil, eşleştirme riski.",
+   "evidence": [],
+   "confidence": "low"
+  },
+  {
+   "recordId": "r1210-route-ferdi-kadioglu",
+   "game": "two_clubs",
+   "oldValue": "clubs: []",
+   "proposedValue": "clubs: ['Fenerbahçe']",
+   "reason": "Sevilla FC maç raporu (UEL Son 16 rövanş, 16.03.2023) Ferdi Kadıoğlu'nu Fenerbahçe ilk 11'inde gösteriyor. (Tek kulüp; İki Kulüp cevabı olmaz ama kayıt tutarlı olur.)",
+   "evidence": [
+    "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "research-alex-de-souza-career4",
+   "game": "two_clubs",
+   "oldValue": "clubs: []",
+   "proposedValue": "değişiklik yok (açıklama)",
+   "reason": "Yalnız rota için eklenmiş; desteklenen kulüp (Fenerbahçe) maçı bu partide açılmadı — silme önerilmez.",
+   "evidence": [],
+   "confidence": "low"
+  },
+  {
+   "recordId": "uzat-1128-route-gabriel-batistuta",
+   "game": "two_clubs",
+   "oldValue": "clubs: []",
+   "proposedValue": "değişiklik yok (açıklama)",
+   "reason": "Yalnız rota için eklenmiş; desteklenen kulüplerden Roma ve Inter'de oynadı — resmî kaynakla bağlantı eklenebilir.",
+   "evidence": [],
+   "confidence": "low"
+  },
+  {
+   "recordId": "uzat-1128-route-juan-roman-riquelme",
+   "game": "two_clubs",
+   "oldValue": "clubs: []",
+   "proposedValue": "değişiklik yok (açıklama)",
+   "reason": "Yalnız rota için; desteklenen kulüplerden Barcelona'da oynadı — resmî kaynakla eklenebilir.",
+   "evidence": [],
+   "confidence": "low"
+  },
+  {
+   "recordId": "research-nihat-kahveci-career4",
+   "game": "two_clubs",
+   "oldValue": "clubs: []",
+   "proposedValue": "değişiklik yok (açıklama)",
+   "reason": "Yalnız rota için; Beşiktaş bağlantısı resmî kaynakla eklenebilir.",
+   "evidence": [],
+   "confidence": "low"
+  },
+  {
+   "recordId": "wd-Q6298271",
+   "game": "two_clubs",
+   "oldValue": "João Mário (orta saha, d.1993)",
+   "proposedValue": "Porto bağlantısı EKLENMEMELİ",
+   "reason": "Porto'daki João Mário (sağ bek, d.2000; UEFA FR 2039920) farklı kişi. Ad eşleştirmesinde otomatik birleşme riski.",
+   "evidence": [
+    "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "r1210-tc-nathan-ake",
+   "game": "career_routes",
+   "oldValue": "Bournemouth 2016–2017 \"loan_to_permanent\" tek durak",
+   "proposedValue": "Bournemouth (kiralık) 2016–17 | Chelsea 2017 (geri çağrıldı, gerçek dönüş) | Bournemouth 2017–2020",
+   "reason": "Ocak 2017'de Chelsea geri çağırdı ve Chelsea'de resmî maç oynadı; kiralık ve bonservis kesintisiz değil.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "r1210-tc-viktor-gyokeres",
+   "game": "career_routes",
+   "oldValue": "Brighton 2018–2021 kesintisiz",
+   "proposedValue": "Brighton 2018–2019 (kupa maçları) | St. Pauli (kiralık) 2019–2020 | Brighton (geri) | Swansea (kiralık) 2021 | Coventry (kiralık→bonservis) …",
+   "reason": "Brighton sözleşme süresi kiralık yılları kapsıyor; oyun dönemi olarak gösterilemez.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "r1210-tc-mason-mount",
+   "game": "career_routes",
+   "oldValue": "Chelsea 2017–2023",
+   "proposedValue": "Chelsea 2019–2023 (Vitesse/Derby kiralıkları öncesi Chelsea A takım maçı yok)",
+   "reason": "Sözleşme yılları ile A takım oyun dönemi karışmış.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "wd-Q19613570",
+   "game": "career_routes",
+   "oldValue": "Roma 2017–2022",
+   "proposedValue": "Roma 2017–2020 (Leicester 2020–21 kiralık, Marsilya 2021–22 kiralık→bonservis)",
+   "reason": "Kiralık yılları Roma oyun dönemine dahil edilmiş.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "wd-Q16302330",
+   "game": "career_routes",
+   "oldValue": "Arsenal 2018–2022",
+   "proposedValue": "Arsenal 2018–2020 (Atlético 2020–21, Fiorentina 2021–22 kiralık)",
+   "reason": "Kiralık yılları Arsenal dönemine dahil.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "recordId": "r1210-tc-kyle-walker",
+   "game": "career_routes",
+   "oldValue": "Tottenham 2009–2017 / Man City span Milan kiralığını kapsıyor",
+   "proposedValue": "Kiralık dönemleri (Sheffield United, QPR, Aston Villa; Milan) ayrı, ana kulüp aralıkları bölünmeli",
+   "reason": "Sözleşme yılları oyun dönemi olarak gösterilmiş.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "r1210-tc-matteo-darmian",
+   "game": "career_routes",
+   "oldValue": "Milan 2006–2010 Padova kiralığını kapsıyor",
+   "proposedValue": "Milan 2006–2009 | Padova (kiralık) 2009 | …",
+   "reason": "Kiralık yılı ana kulübe dahil.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "r1210-tc-anthony-gordon",
+   "game": "career_routes",
+   "oldValue": "Everton 2017–2023 Preston kiralığını kapsıyor",
+   "proposedValue": "Everton 2017–2021 | Preston (kiralık) 2021 | Everton 2021–2023 (gerçek dönüş)",
+   "reason": "Kiralık sonrası gerçek dönüş ayrı durak olmalı.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "research-ugurcancakir-1996-04-05",
+   "game": "career_routes",
+   "oldValue": "Trabzonspor 2014–2025 1461 Trabzon kiralığını kapsıyor",
+   "proposedValue": "1461 Trabzon (kiralık) ayrı; Trabzonspor A takım oyun dönemi kiralık sonrası başlamalı",
+   "reason": "Kiralık yılları ana kulüp dönemine dahil.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "wd-Q313316",
+   "game": "career_routes",
+   "oldValue": "Chelsea 2011–2014 ve 2021–2024 kiralıkları kapsıyor",
+   "proposedValue": "Chelsea 2011–2012 | West Brom (kiralık) | Chelsea 2013 | Everton (kiralık)… ; 2021–2022 | Inter (kiralık) | Roma (kiralık) | Napoli",
+   "reason": "İki Chelsea dönemi de kiralık yıllarını içeriyor.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "recordId": "research-orkunkokcu-2000-12-29",
+   "game": "career_routes",
+   "oldValue": "Benfica 2023–2025 (Beşiktaş kiralığını kapsıyor olabilir)",
+   "proposedValue": "Benfica 2023–2025 aralığı Beşiktaş kiralık başlangıcıyla çakışıyorsa bölünmeli",
+   "reason": "Kontrol gerekli; kesin düzeltme için resmî maç tarihi gerekir.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "low"
+  },
+  {
+   "recordId": "r1210-tc-karim-adeyemi",
+   "game": "career_routes",
+   "oldValue": "Liefering \"B takım\" diye çıkarıldı",
+   "proposedValue": "Liefering ayrı tüzel kişilikli kulüp (Salzburg'a bağlı ama 2. Lig'de bağımsız): belirsiz durum olarak işaretli eklenmeli",
+   "reason": "B takım ile bağlı bağımsız kulüp aynı şey değil.",
+   "evidence": [
+    "https://en.wikipedia.org/"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "needsReview": [],
+ "limitations": [
+  "Düzeltmeler öneri; silme önerisi yok.",
+  "Rota düzeltmelerinin çoğu sözleşme yılı/oyun dönemi karışıklığı; kesin yıllar için oyuncu bazında resmî maç kontrolü önerilir."
+ ]
+}

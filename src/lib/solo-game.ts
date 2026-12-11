@@ -33,6 +33,7 @@ export function makeRound(kind:SoloKind,difficulty:Difficulty,lastKey=''):SoloRo
  return {key:word.word,kind,difficulty,word:word.word,playerName:word.playerName,puzzle:scramble(word.word)};
 }
 export function isCorrect(round:SoloRound,answer:string) {
+ if(!answerKey(answer)) return false;
  if(round.kind==='anagram') return answerKey(answer)===answerKey(round.word!);
  return players.some(p=>round.pair!.every(club=>p.clubs.includes(club))&&[p.name,...(p.aliases||[])].some(name=>answerKey(name)===answerKey(answer)));
 }

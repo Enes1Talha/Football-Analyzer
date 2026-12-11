@@ -200,7 +200,7 @@
     "difficulty": "medium"
   },
   {
-    "word": "CHAMBERLAIN",
+    "word": "OXLADE-CHAMBERLAIN",
     "playerName": "Alex Oxlade-Chamberlain",
     "difficulty": "hard"
   },
@@ -315,9 +315,9 @@
     "difficulty": "medium"
   },
   {
-    "word": "RAFA",
+    "word": "RAFA SILVA",
     "playerName": "Rafa Silva",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "ABOUBAKAR",
@@ -325,12 +325,12 @@
     "difficulty": "hard"
   },
   {
-    "word": "MAXIMIN",
+    "word": "SAINT-MAXIMIN",
     "playerName": "Allan Saint-Maximin",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
-    "word": "NESYRI",
+    "word": "EN-NESYRI",
     "playerName": "Youssef En-Nesyri",
     "difficulty": "medium"
   },
@@ -510,9 +510,9 @@
     "difficulty": "medium"
   },
   {
-    "word": "DEMBELE",
+    "word": "OUSMANE DEMBELE",
     "playerName": "Ousmane Dembélé",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "word": "PEPE",
@@ -1685,9 +1685,9 @@
     "difficulty": "easy"
   },
   {
-    "word": "TIMBER",
+    "word": "JURRIEN TIMBER",
     "playerName": "Jurriën Timber",
-    "difficulty": "easy"
+    "difficulty": "hard"
   },
   {
     "word": "MOUNT",
@@ -2212,6 +2212,906 @@
   {
     "word": "ENZOFERNANDEZ",
     "playerName": "Enzo Fernández",
+    "difficulty": "hard"
+  },
+  {
+    "word": "RODRI",
+    "playerName": "Rodri",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MUSIALA",
+    "playerName": "Jamal Musiala",
+    "difficulty": "easy"
+  },
+  {
+    "word": "HUMMELS",
+    "playerName": "Mats Hummels",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PAYET",
+    "playerName": "Dimitri Payet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MILNER",
+    "playerName": "James Milner",
+    "difficulty": "easy"
+  },
+  {
+    "word": "VANDIJK",
+    "playerName": "Virgil van Dijk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ANTONY",
+    "playerName": "Antony",
+    "difficulty": "easy"
+  },
+  {
+    "word": "HALLER",
+    "playerName": "Sébastien Haller",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PARTEY",
+    "playerName": "Thomas Partey",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MAINOO",
+    "playerName": "Kobbie Mainoo",
+    "difficulty": "easy"
+  },
+  {
+    "word": "DALOT",
+    "playerName": "Diogo Dalot",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MARTIAL",
+    "playerName": "Anthony Martial",
+    "difficulty": "easy"
+  },
+  {
+    "word": "AKANJI",
+    "playerName": "Manuel Akanji",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MALEN",
+    "playerName": "Donyell Malen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BRANDT",
+    "playerName": "Julian Brandt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LAIMER",
+    "playerName": "Konrad Laimer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PAREDES",
+    "playerName": "Leandro Paredes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "SARABIA",
+    "playerName": "Pablo Sarabia",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ASENSIO",
+    "playerName": "Marco Asensio",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PAQUETA",
+    "playerName": "Lucas Paquetá",
+    "difficulty": "easy"
+  },
+  {
+    "word": "AOUAR",
+    "playerName": "Houssem Aouar",
+    "difficulty": "easy"
+  },
+  {
+    "word": "HARIT",
+    "playerName": "Amine Harit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BALERDI",
+    "playerName": "Leonardo Balerdi",
+    "difficulty": "easy"
+  },
+  {
+    "word": "DRAXLER",
+    "playerName": "Julian Draxler",
+    "difficulty": "easy"
+  },
+  {
+    "word": "TRINCAO",
+    "playerName": "Trincão",
+    "difficulty": "easy"
+  },
+  {
+    "word": "UGARTE",
+    "playerName": "Manuel Ugarte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "GALENO",
+    "playerName": "Galeno",
+    "difficulty": "easy"
+  },
+  {
+    "word": "DELIGT",
+    "playerName": "Matthijs de Ligt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "EMREMOR",
+    "playerName": "Emre Mor",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MONTIEL",
+    "playerName": "Gonzalo Montiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ACUNA",
+    "playerName": "Marcos Acuña",
+    "difficulty": "easy"
+  },
+  {
+    "word": "RAFAMIR",
+    "playerName": "Rafa Mir",
+    "difficulty": "easy"
+  },
+  {
+    "word": "SUSO",
+    "playerName": "Suso",
+    "difficulty": "easy"
+  },
+  {
+    "word": "OCAMPOS",
+    "playerName": "Lucas Ocampos",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LAMELA",
+    "playerName": "Erik Lamela",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LUISAO",
+    "playerName": "Luisão",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BURKI",
+    "playerName": "Roman Bürki",
+    "difficulty": "easy"
+  },
+  {
+    "word": "WEIGL",
+    "playerName": "Julian Weigl",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LEMINA",
+    "playerName": "Mario Lemina",
+    "difficulty": "easy"
+  },
+  {
+    "word": "SAVIC",
+    "playerName": "Stefan Savić",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ONUACHU",
+    "playerName": "Paul Onuachu",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MIRETTI",
+    "playerName": "Fabio Miretti",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BELOTTI",
+    "playerName": "Andrea Belotti",
+    "difficulty": "easy"
+  },
+  {
+    "word": "PAVARD",
+    "playerName": "Benjamin Pavard",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MATUIDI",
+    "playerName": "Blaise Matuidi",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LENGLET",
+    "playerName": "Clément Lenglet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "TOLISSO",
+    "playerName": "Corentin Tolisso",
+    "difficulty": "easy"
+  },
+  {
+    "word": "DEROSSI",
+    "playerName": "Daniele De Rossi",
+    "difficulty": "easy"
+  },
+  {
+    "word": "DIMARCO",
+    "playerName": "Federico Dimarco",
+    "difficulty": "easy"
+  },
+  {
+    "word": "TOMORI",
+    "playerName": "Fikayo Tomori",
+    "difficulty": "easy"
+  },
+  {
+    "word": "KEPA",
+    "playerName": "Kepa",
+    "difficulty": "easy"
+  },
+  {
+    "word": "ORIGI",
+    "playerName": "Divock Origi",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MANOLAS",
+    "playerName": "Kostas Manolas",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LOOKMAN",
+    "playerName": "Ademola Lookman",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BANEGA",
+    "playerName": "Éver Banega",
+    "difficulty": "easy"
+  },
+  {
+    "word": "BRAHIMI",
+    "playerName": "Yacine Brahimi",
+    "difficulty": "easy"
+  },
+  {
+    "word": "KURZAWA",
+    "playerName": "Layvin Kurzawa",
+    "difficulty": "easy"
+  },
+  {
+    "word": "LEMAR",
+    "playerName": "Thomas Lemar",
+    "difficulty": "easy"
+  },
+  {
+    "word": "TONALI",
+    "playerName": "Sandro Tonali",
+    "difficulty": "easy"
+  },
+  {
+    "word": "MUDRYK",
+    "playerName": "Mykhailo Mudryk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "THOMASMULLER",
+    "playerName": "Thomas Müller",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KIMMINJAE",
+    "playerName": "Kim Min-jae",
+    "difficulty": "medium"
+  },
+  {
+    "word": "LUISDIAZ",
+    "playerName": "Luis Díaz",
+    "difficulty": "medium"
+  },
+  {
+    "word": "LUISSUAREZ",
+    "playerName": "Luis Suárez",
+    "difficulty": "medium"
+  },
+  {
+    "word": "THIAGOSILVA",
+    "playerName": "Thiago Silva",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BERNARDOSILVA",
+    "playerName": "Bernardo Silva",
+    "difficulty": "medium"
+  },
+  {
+    "word": "JOAOFELIX",
+    "playerName": "João Félix",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MKHITARYAN",
+    "playerName": "Henrikh Mkhitaryan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "THEOHERNANDEZ",
+    "playerName": "Theo Hernández",
+    "difficulty": "medium"
+  },
+  {
+    "word": "JORGINHO",
+    "playerName": "Jorginho",
+    "difficulty": "medium"
+  },
+  {
+    "word": "PAULPOGBA",
+    "playerName": "Paul Pogba",
+    "difficulty": "medium"
+  },
+  {
+    "word": "GRANITXHAKA",
+    "playerName": "Granit Xhaka",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ALPHONSODAVIES",
+    "playerName": "Alphonso Davies",
+    "difficulty": "medium"
+  },
+  {
+    "word": "GORETZKA",
+    "playerName": "Leon Goretzka",
+    "difficulty": "medium"
+  },
+  {
+    "word": "GREALISH",
+    "playerName": "Jack Grealish",
+    "difficulty": "medium"
+  },
+  {
+    "word": "STERLING",
+    "playerName": "Raheem Sterling",
+    "difficulty": "medium"
+  },
+  {
+    "word": "RASHFORD",
+    "playerName": "Marcus Rashford",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TRIPPIER",
+    "playerName": "Kieran Trippier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "LINDELOF",
+    "playerName": "Victor Lindelöf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BATSHUAYI",
+    "playerName": "Michy Batshuayi",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KLAASSEN",
+    "playerName": "Davy Klaassen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KIMPEMBE",
+    "playerName": "Presnel Kimpembe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "NDOMBELE",
+    "playerName": "Tanguy Ndombele",
+    "difficulty": "medium"
+  },
+  {
+    "word": "JEROMEBOATENG",
+    "playerName": "Jérôme Boateng",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KONDOGBIA",
+    "playerName": "Geoffrey Kondogbia",
+    "difficulty": "medium"
+  },
+  {
+    "word": "VERETOUT",
+    "playerName": "Jordan Veretout",
+    "difficulty": "medium"
+  },
+  {
+    "word": "RAMSDALE",
+    "playerName": "Aaron Ramsdale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TOMIYASU",
+    "playerName": "Takehiro Tomiyasu",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ZINCHENKO",
+    "playerName": "Oleksandr Zinchenko",
+    "difficulty": "medium"
+  },
+  {
+    "word": "PALHINHA",
+    "playerName": "João Palhinha",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DIOGOCOSTA",
+    "playerName": "Diogo Costa",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BERGHUIS",
+    "playerName": "Steven Berghuis",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KAANAYHAN",
+    "playerName": "Kaan Ayhan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ANGELINO",
+    "playerName": "Angeliño",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MCTOMINAY",
+    "playerName": "Scott McTominay",
+    "difficulty": "medium"
+  },
+  {
+    "word": "PELLISTRI",
+    "playerName": "Facundo Pellistri",
+    "difficulty": "medium"
+  },
+  {
+    "word": "WANBISSAKA",
+    "playerName": "Aaron Wan-Bissaka",
+    "difficulty": "medium"
+  },
+  {
+    "word": "LIVAKOVIC",
+    "playerName": "Dominik Livaković",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MERTMULDUR",
+    "playerName": "Mert Müldür",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ALTAYBAYINDIR",
+    "playerName": "Altay Bayındır",
+    "difficulty": "medium"
+  },
+  {
+    "word": "FERDIKADIOGLU",
+    "playerName": "Ferdi Kadıoğlu",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SERDARAZIZ",
+    "playerName": "Serdar Aziz",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ATTILASZALAI",
+    "playerName": "Attila Szalai",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ISMAILYUKSEK",
+    "playerName": "İsmail Yüksek",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ENNERVALENCIA",
+    "playerName": "Enner Valencia",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DIEGOROSSI",
+    "playerName": "Diego Rossi",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DMITROVIC",
+    "playerName": "Marko Dmitrović",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ALEXTELLES",
+    "playerName": "Alex Telles",
+    "difficulty": "medium"
+  },
+  {
+    "word": "OLIVERTORRES",
+    "playerName": "Óliver Torres",
+    "difficulty": "medium"
+  },
+  {
+    "word": "JESUSNAVAS",
+    "playerName": "Jesús Navas",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MITROGLOU",
+    "playerName": "Kostas Mitroglou",
+    "difficulty": "medium"
+  },
+  {
+    "word": "RAULJIMENEZ",
+    "playerName": "Raúl Jiménez",
+    "difficulty": "medium"
+  },
+  {
+    "word": "PISZCZEK",
+    "playerName": "Łukasz Piszczek",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SOKRATIS",
+    "playerName": "Sokratis",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SCHMELZER",
+    "playerName": "Marcel Schmelzer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "GUERREIRO",
+    "playerName": "Raphaël Guerreiro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "SCHURRLE",
+    "playerName": "André Schürrle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "YUSUFYAZICI",
+    "playerName": "Yusuf Yazıcı",
+    "difficulty": "medium"
+  },
+  {
+    "word": "MAXIGOMEZ",
+    "playerName": "Maxi Gómez",
+    "difficulty": "medium"
+  },
+  {
+    "word": "UMUTBOZOK",
+    "playerName": "Umut Bozok",
+    "difficulty": "medium"
+  },
+  {
+    "word": "BAKASETAS",
+    "playerName": "Anastasios Bakasetas",
+    "difficulty": "medium"
+  },
+  {
+    "word": "NACIUNUVAR",
+    "playerName": "Naci Ünüvar",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ONURBULUT",
+    "playerName": "Onur Bulut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "GABRIELSARA",
+    "playerName": "Gabriel Sara",
+    "difficulty": "medium"
+  },
+  {
+    "word": "UGOCHUKWU",
+    "playerName": "Lesley Ugochukwu",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DENIZGUL",
+    "playerName": "Deniz Gül",
+    "difficulty": "medium"
+  },
+  {
+    "word": "UMUTNAYIR",
+    "playerName": "Umut Nayir",
+    "difficulty": "medium"
+  },
+  {
+    "word": "DOGANALEMDAR",
+    "playerName": "Doğan Alemdar",
+    "difficulty": "medium"
+  },
+  {
+    "word": "TAYLANBULUT",
+    "playerName": "Taylan Bulut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "UMITAKDAG",
+    "playerName": "Ümit Akdağ",
+    "difficulty": "medium"
+  },
+  {
+    "word": "YASINOZCAN",
+    "playerName": "Yasin Özcan",
+    "difficulty": "medium"
+  },
+  {
+    "word": "KARTALYILMAZ",
+    "playerName": "Kartal Yılmaz",
+    "difficulty": "medium"
+  },
+  {
+    "word": "ALEXSANDRO",
+    "playerName": "Alex Sandro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "FLORENZI",
+    "playerName": "Alessandro Florenzi",
+    "difficulty": "medium"
+  },
+  {
+    "word": "CARVAJAL",
+    "playerName": "Dani Carvajal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "STRYGERLARSEN",
+    "playerName": "Jens Stryger Larsen",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ABDULKADIROMUR",
+    "playerName": "Abdülkadir Ömür",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ERSINDESTANOGLU",
+    "playerName": "Ersin Destanoğlu",
+    "difficulty": "hard"
+  },
+  {
+    "word": "GABRIELPAULISTA",
+    "playerName": "Gabriel Paulista",
+    "difficulty": "hard"
+  },
+  {
+    "word": "MUSTAFAESKIHELLAC",
+    "playerName": "Mustafa Eskihellaç",
+    "difficulty": "hard"
+  },
+  {
+    "word": "AHMETBIRCAN",
+    "playerName": "Ahmet Bircan",
+    "difficulty": "hard"
+  },
+  {
+    "word": "MALINOVSKYI",
+    "playerName": "Ruslan Malinovskyi",
+    "difficulty": "hard"
+  },
+  {
+    "word": "KAZIMCANKARATAS",
+    "playerName": "Kazımcan Karataş",
+    "difficulty": "hard"
+  },
+  {
+    "word": "MERTHAKANYANDAS",
+    "playerName": "Mert Hakan Yandaş",
+    "difficulty": "hard"
+  },
+  {
+    "word": "OSAYISAMUEL",
+    "playerName": "Bright Osayi-Samuel",
+    "difficulty": "hard"
+  },
+  {
+    "word": "OOSTERWOLDE",
+    "playerName": "Jayden Oosterwolde",
+    "difficulty": "hard"
+  },
+  {
+    "word": "VLACHODIMOS",
+    "playerName": "Odisseas Vlachodimos",
+    "difficulty": "hard"
+  },
+  {
+    "word": "TENGSTEDT",
+    "playerName": "Casper Tengstedt",
+    "difficulty": "hard"
+  },
+  {
+    "word": "OMORODION",
+    "playerName": "Samu Omorodion",
+    "difficulty": "hard"
+  },
+  {
+    "word": "PONGRACIC",
+    "playerName": "Marin Pongračić",
+    "difficulty": "hard"
+  },
+  {
+    "word": "AZPILICUETA",
+    "playerName": "César Azpilicueta",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ANDREASCHRISTENSEN",
+    "playerName": "Andreas Christensen",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ANTONIOVALENCIA",
+    "playerName": "Antonio Valencia",
+    "difficulty": "hard"
+  },
+  {
+    "word": "LORENZOPELLEGRINI",
+    "playerName": "Lorenzo Pellegrini",
+    "difficulty": "hard"
+  },
+  {
+    "word": "EMERSONPALMIERI",
+    "playerName": "Emerson Palmieri",
+    "difficulty": "hard"
+  },
+  {
+    "word": "LUCASHERNANDEZ",
+    "playerName": "Lucas Hernández",
+    "difficulty": "hard"
+  },
+  {
+    "word": "FRENKIEDEJONG",
+    "playerName": "Frenkie de Jong",
+    "difficulty": "hard"
+  },
+  {
+    "word": "THORGANHAZARD",
+    "playerName": "Thorgan Hazard",
+    "difficulty": "hard"
+  },
+  {
+    "word": "KENNYTETE",
+    "playerName": "Kenny Tete",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ALANVARELA",
+    "playerName": "Alan Varela",
+    "difficulty": "hard"
+  },
+  {
+    "word": "TIAGODJALO",
+    "playerName": "Tiago Djaló",
+    "difficulty": "hard"
+  },
+  {
+    "word": "LEODUBOIS",
+    "playerName": "Léo Dubois",
+    "difficulty": "hard"
+  },
+  {
+    "word": "JOANJORDAN",
+    "playerName": "Joan Jordán",
+    "difficulty": "hard"
+  },
+  {
+    "word": "JOSHUAKING",
+    "playerName": "Joshua King",
+    "difficulty": "hard"
+  },
+  {
+    "word": "CHOUPOMOTING",
+    "playerName": "Eric Maxim Choupo-Moting",
+    "difficulty": "hard"
+  },
+  {
+    "word": "GONCALOINACIO",
+    "playerName": "Gonçalo Inácio",
+    "difficulty": "hard"
+  },
+  {
+    "word": "RICARDOESGAIO",
+    "playerName": "Ricardo Esgaio",
+    "difficulty": "hard"
+  },
+  {
+    "word": "HECTORHERRERA",
+    "playerName": "Héctor Herrera",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ANDERHERRERA",
+    "playerName": "Ander Herrera",
+    "difficulty": "hard"
+  },
+  {
+    "word": "TOKOEKAMBI",
+    "playerName": "Karl Toko Ekambi",
+    "difficulty": "hard"
+  },
+  {
+    "word": "KOLOMUANI",
+    "playerName": "Randal Kolo Muani",
+    "difficulty": "hard"
+  },
+  {
+    "word": "CALETACAR",
+    "playerName": "Duje Ćaleta-Car",
+    "difficulty": "hard"
+  },
+  {
+    "word": "VRSALJKO",
+    "playerName": "Šime Vrsaljko",
+    "difficulty": "hard"
+  },
+  {
+    "word": "STANISIC",
+    "playerName": "Josip Stanišić",
+    "difficulty": "hard"
+  },
+  {
+    "word": "STRAHINJAPAVLOVIC",
+    "playerName": "Strahinja Pavlović",
+    "difficulty": "hard"
+  },
+  {
+    "word": "KASSOUMOUATTARA",
+    "playerName": "Kassoum Ouattara",
+    "difficulty": "hard"
+  },
+  {
+    "word": "LUUKDEJONG",
+    "playerName": "Luuk de Jong",
+    "difficulty": "hard"
+  },
+  {
+    "word": "DALEYBLIND",
+    "playerName": "Daley Blind",
+    "difficulty": "hard"
+  },
+  {
+    "word": "JOELMATIP",
+    "playerName": "Joël Matip",
+    "difficulty": "hard"
+  },
+  {
+    "word": "ANDREONANA",
+    "playerName": "André Onana",
     "difficulty": "hard"
   }
 ]

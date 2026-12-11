@@ -31,3 +31,5 @@ assert.equal(recordResult(missed,true,800).bestMs,800);
 assert.deepEqual(validRecord({played:-1}),emptyRecord);
 assert.deepEqual(validRecord(JSON.parse(JSON.stringify(missed))),missed);
 console.log(`PASS: ${words.length} anagrams preserve letters, ${soloPairs.length} answerable pairs, normalization, no immediate repeats and isolated practice records.`);
+
+for(const answer of ['', '   ', '香川真司', '!!!']) assert.equal(isCorrect({kind:'clubs',key:'empty',difficulty:'easy',pair:['Manchester United','Borussia Dortmund']},answer),false);

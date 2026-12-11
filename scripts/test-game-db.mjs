@@ -615,6 +615,8 @@ console.log('PASS: normal matches excluded, league matches included, current wee
 const resultsBefore=await db.query('select * from public.game_rooms order by code');
 const recentMigration=readFileSync(new URL('202612110001_recent_research.sql',migrations),'utf8');
 await db.exec(recentMigration);await db.exec(recentMigration);
+const prelaunchMigration=readFileSync(new URL('202612120001_prelaunch_research.sql',migrations),'utf8');
+await db.exec(prelaunchMigration);await db.exec(prelaunchMigration);
 assert.deepEqual((await db.query('select * from public.game_rooms order by code')).rows,resultsBefore.rows);
 assert.deepEqual((await db.query('select id,name,clubs from public.game_players order by id')).rows,latestPlayers.map(({id,name,clubs})=>({id,name,clubs:[...clubs]})).sort((a,b)=>a.id.localeCompare(b.id)));
 for(const [table,file] of [['game_careers','career-trails'],['game_more_less_questions','more-less-questions']]){
@@ -624,7 +626,7 @@ for(const [table,file] of [['game_careers','career-trails'],['game_more_less_que
 }
 const latestWords=JSON.parse(readFileSync(new URL('../src/lib/solo-anagrams.json',import.meta.url),'utf8'));
 assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,latestWords.map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
-assert.equal(latestPlayers.length,630);assert.equal(latestWords.length,443);
-assert.equal((await db.query("select count(*)::int as n from public.game_careers where data->'stages' @> '[{\"endYear\":null}]'::jsonb")).rows[0].n,33);
-console.log('PASS: recent batch catalog parity, 630 players, 443 anagrams, 89 careers, 365 questions; repeat-safe migration and unchanged results.');
+assert.equal(latestPlayers.length,673);assert.equal(latestWords.length,623);
+assert.equal((await db.query("select count(*)::int as n from public.game_careers where data->'stages' @> '[{\"endYear\":null}]'::jsonb")).rows[0].n,JSON.parse(readFileSync(new URL('../src/lib/career-trails.json',import.meta.url),'utf8')).filter(r=>r.stages.some(s=>s.endYear===null)).length);
+console.log('PASS: recent batch catalog parity, 673 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
 await db.close();

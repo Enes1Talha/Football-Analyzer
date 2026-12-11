@@ -1,0 +1,2549 @@
+{
+ "schemaVersion": "2026-12-prelaunch-1",
+ "batchId": "prelaunch-1211",
+ "researchedAt": "2026-12-11",
+ "cutoffDate": "2026-12-11",
+ "accepted": {
+  "newPlayers": [
+   {
+    "id": "p1211-tc-alejandrogrimaldo",
+    "name": "Alejandro Grimaldo",
+    "aliases": [
+     "Alejandro Grimaldo"
+    ],
+    "clubs": [
+     "Atlético Madrid",
+     "Benfica"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Atlético Madrid",
+      "evidence": [
+       {
+        "club": "Atlético Madrid",
+        "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2049608",
+        "matchDate": "2026-11-03",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2026-11-03: kaynak oyuncuyu Atlético Madrid formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Atlético Madrid",
+        "url": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2049560",
+        "matchDate": "2026-09-09",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2026-09-09: kaynak oyuncuyu Atlético Madrid formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2348801",
+        "matchDate": "2022-10-05",
+        "competition": "UCL group H",
+        "opponent": "Benfica–PSG 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group H 2022-10-05: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor. Not: #88 satırı özette \"Diogo Gonçalves\" okundu; değişiklik listesinde \"Goncalo Ramos\" 70. dakikada çıkıyor. #88 Gonçalo Ramos; katılımı değişiklik satırıyla kanıtlı ama ilk 11 adı bozuk."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-alexandernubel",
+    "name": "Alexander Nübel",
+    "aliases": [
+     "Alexander Nübel"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Beşiktaş"
+    ],
+    "position": "GK",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": "1996-09-30",
+    "dobSource": "DFB Datencenter kişi sayfası",
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Bayern Munich",
+      "evidence": [
+       {
+        "club": "Bayern Munich",
+        "url": "https://datencenter.dfb.de/datencenter/personen/alexander-nuebel/spieler",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_player_stats",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Bayern Munich: resmî istatistikte en az bir maç. Not: 2020/21 BL 1, UCL 2, Pokal 1 (Bayern); d. 30.09.1996"
+       }
+      ]
+     },
+     {
+      "club": "Beşiktaş",
+      "evidence": [
+       {
+        "club": "Beşiktaş",
+        "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2050071",
+        "matchDate": "2026-09-17",
+        "competition": "UEL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UEL league phase 2026-09-17: kaynak oyuncuyu Beşiktaş formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-anderherrera",
+    "name": "Ander Herrera",
+    "aliases": [
+     "Ander Herrera"
+    ],
+    "clubs": [
+     "Manchester United",
+     "Paris Saint-Germain"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Manchester United",
+      "evidence": [
+       {
+        "club": "Manchester United",
+        "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2019702",
+        "matchDate": "2017-05-24",
+        "competition": "UEL final",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UEL final 2017-05-24: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "evidence": [
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302462",
+        "matchDate": "2020-08-23",
+        "competition": "UCL final",
+        "opponent": "Bayern–PSG 1-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL final 2020-08-23: kaynak oyuncuyu Paris Saint-Germain formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-antony",
+    "name": "Antony",
+    "aliases": [
+     "Antony"
+    ],
+    "clubs": [
+     "Ajax",
+     "Manchester United"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Ajax",
+      "evidence": [
+       {
+        "club": "Ajax",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2335259",
+        "matchDate": "2021-10-19",
+        "competition": "UCL group C",
+        "opponent": "Ajax–Dortmund 4-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group C 2021-10-19: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Manchester United",
+      "evidence": [
+       {
+        "club": "Manchester United",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364926",
+        "matchDate": "2023-11-29",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Manchester United 3-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-11-29: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-brunoguimaraes",
+    "name": "Bruno Guimarães",
+    "aliases": [
+     "Bruno Guimarães"
+    ],
+    "clubs": [
+     "Lyon",
+     "Newcastle United"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Lyon",
+      "evidence": [
+       {
+        "club": "Lyon",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/halbfinale/olympique-lyon-bayern-muenchen-2302465",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302465",
+        "matchDate": "2020-08-19",
+        "competition": "UCL SF",
+        "opponent": "Lyon–Bayern 0-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL SF 2020-08-19: kaynak oyuncuyu Lyon formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Newcastle United",
+      "evidence": [
+       {
+        "club": "Newcastle United",
+        "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2039110",
+        "matchDate": "2023-10-04",
+        "competition": "UCL group stage",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL group stage 2023-10-04: kaynak oyuncuyu Newcastle United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-davidneres",
+    "name": "David Neres",
+    "aliases": [
+     "David Neres"
+    ],
+    "clubs": [
+     "Ajax",
+     "Benfica"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Ajax",
+      "evidence": [
+       {
+        "club": "Ajax",
+        "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2027155",
+        "matchDate": "2019-04-16",
+        "competition": "UCL QF",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL QF 2019-04-16: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Ajax",
+        "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2032725",
+        "matchDate": "2021-11-24",
+        "competition": "UCL group stage",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL group stage 2021-11-24: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2348801",
+        "matchDate": "2022-10-05",
+        "competition": "UCL group H",
+        "opponent": "Benfica–PSG 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group H 2022-10-05: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor. Not: #88 satırı özette \"Diogo Gonçalves\" okundu; değişiklik listesinde \"Goncalo Ramos\" 70. dakikada çıkıyor. #88 Gonçalo Ramos; katılımı değişiklik satırıyla kanıtlı ama ilk 11 adı bozuk."
+       },
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2374203",
+        "matchDate": "2024-04-11",
+        "competition": "UEL QF",
+        "opponent": "Benfica–Marseille 2-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2024-04-11: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-enzofernandez",
+    "name": "Enzo Fernández",
+    "aliases": [
+     "Enzo Fernández"
+    ],
+    "clubs": [
+     "Benfica",
+     "Chelsea"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2348801",
+        "matchDate": "2022-10-05",
+        "competition": "UCL group H",
+        "opponent": "Benfica–PSG 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group H 2022-10-05: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor. Not: #88 satırı özette \"Diogo Gonçalves\" okundu; değişiklik listesinde \"Goncalo Ramos\" 70. dakikada çıkıyor. #88 Gonçalo Ramos; katılımı değişiklik satırıyla kanıtlı ama ilk 11 adı bozuk."
+       }
+      ]
+     },
+     {
+      "club": "Chelsea",
+      "evidence": [
+       {
+        "club": "Chelsea",
+        "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2036585",
+        "matchDate": "2023-02-15",
+        "competition": "UCL R16",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL R16 2023-02-15: kaynak oyuncuyu Chelsea formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Chelsea",
+        "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2045976",
+        "matchDate": "2025-11-25",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2025-11-25: kaynak oyuncuyu Chelsea formasıyla 'ilk 11' olarak gösteriyor. Not: Gittens/Acheampong subs inferred by summarizer, not used"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-erenelmali",
+    "name": "Eren Elmalı",
+    "aliases": [
+     "Eren Elmalı"
+    ],
+    "clubs": [
+     "Galatasaray",
+     "Trabzonspor"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Galatasaray",
+      "evidence": [
+       {
+        "club": "Galatasaray",
+        "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2049576",
+        "matchDate": "2026-10-13",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2026-10-13: kaynak oyuncuyu Galatasaray formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Galatasaray",
+        "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_squad_page_mp",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç (UCL 2026/27, MP>0)",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Galatasaray: resmî istatistikte en az bir maç (UCL 2026/27, MP>0)."
+       }
+      ]
+     },
+     {
+      "club": "Trabzonspor",
+      "evidence": [
+       {
+        "club": "Trabzonspor",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2348902",
+        "matchDate": "2022-10-06",
+        "competition": "UEL group H",
+        "opponent": "Monaco–Trabzonspor 3-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL group H 2022-10-06: kaynak oyuncuyu Trabzonspor formasıyla 'ilk 11' olarak gösteriyor. Not: \"Mahmoud Hassan\" = Trézéguet"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-ericmaximchoupomoting",
+    "name": "Eric Maxim Choupo-Moting",
+    "aliases": [
+     "Eric Maxim Choupo-Moting"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Paris Saint-Germain"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Bayern Munich",
+      "evidence": [
+       {
+        "club": "Bayern Munich",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364894",
+        "matchDate": "2023-10-24",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Bayern 1-3",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-10-24: kaynak oyuncuyu Bayern Munich formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "evidence": [
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302462",
+        "matchDate": "2020-08-23",
+        "competition": "UCL final",
+        "opponent": "Bayern–PSG 1-0",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL final 2020-08-23: kaynak oyuncuyu Paris Saint-Germain formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-ernestmuci",
+    "name": "Ernest Muçi",
+    "aliases": [
+     "Ernest Muçi"
+    ],
+    "clubs": [
+     "Beşiktaş",
+     "Trabzonspor"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Beşiktaş",
+      "evidence": [
+       {
+        "club": "Beşiktaş",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/2024-2025/matchday/2388919",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2388919",
+        "matchDate": "2024-10-03",
+        "competition": "UEL league phase MD2",
+        "opponent": "Beşiktaş–Frankfurt 1-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD2 2024-10-03: kaynak oyuncuyu Beşiktaş formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Trabzonspor",
+      "evidence": [
+       {
+        "club": "Trabzonspor",
+        "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_squad_page_mp",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Trabzonspor: resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-fabiovieira",
+    "name": "Fábio Vieira",
+    "aliases": [
+     "Fábio Vieira"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Porto"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Arsenal",
+      "evidence": [
+       {
+        "club": "Arsenal",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2351486",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16",
+        "opponent": "Arsenal–Sporting 1-1 (3-5 pen)",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2023-03-16: kaynak oyuncuyu Arsenal formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfa Zinchenko'yu Almanca transliterasyonla \"Oleksandr Sintschenko\" (#35) yazıyor."
+       }
+      ]
+     },
+     {
+      "club": "Porto",
+      "evidence": [
+       {
+        "club": "Porto",
+        "url": "https://datencenter.dfb.de/datencenter/europa-league/2024-2025/3/fc-porto-tsg-hoffenheim-2388933",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2388933",
+        "matchDate": "2024-10-24",
+        "competition": "UEL league phase MD3",
+        "opponent": "Porto–Hoffenheim 2-0",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD3 2024-10-24: kaynak oyuncuyu Porto formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-jorginho",
+    "name": "Jorginho",
+    "aliases": [
+     "Jorginho"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Chelsea"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Arsenal",
+      "evidence": [
+       {
+        "club": "Arsenal",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2351486",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16",
+        "opponent": "Arsenal–Sporting 1-1 (3-5 pen)",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2023-03-16: kaynak oyuncuyu Arsenal formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfa Zinchenko'yu Almanca transliterasyonla \"Oleksandr Sintschenko\" (#35) yazıyor."
+       }
+      ]
+     },
+     {
+      "club": "Chelsea",
+      "evidence": [
+       {
+        "club": "Chelsea",
+        "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2029498",
+        "matchDate": "2021-05-29",
+        "competition": "UCL final",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL final 2021-05-29: kaynak oyuncuyu Chelsea formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-joshuazirkzee",
+    "name": "Joshua Zirkzee",
+    "aliases": [
+     "Joshua Zirkzee"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Manchester United"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": "2001-05-22",
+    "dobSource": "DFB Datencenter kişi sayfası",
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Bayern Munich",
+      "evidence": [
+       {
+        "club": "Bayern Munich",
+        "url": "https://datencenter.dfb.de/datencenter/personen/joshua-zirkzee/spieler",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_player_stats",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Bayern Munich: resmî istatistikte en az bir maç. Not: 2019/20 BL 9, UCL 1, Pokal 2; 2020/21 BL 3, UCL 1 (Bayern A takım); d. 22.05.2001"
+       }
+      ]
+     },
+     {
+      "club": "Manchester United",
+      "evidence": [
+       {
+        "club": "Manchester United",
+        "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2044465",
+        "matchDate": "2025-05-21",
+        "competition": "UEL final",
+        "opponent": null,
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UEL final 2025-05-21: kaynak oyuncuyu Manchester United formasıyla 'oyuna girdi' olarak gösteriyor."
+       },
+       {
+        "club": "Manchester United",
+        "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "UEFA-FR-2042124",
+        "matchDate": "2024-10-24",
+        "competition": "UEL league phase MD3",
+        "opponent": "Fenerbahçe–Manchester United 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD3 2024-10-24: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-joaoneves",
+    "name": "João Neves",
+    "aliases": [
+     "João Neves"
+    ],
+    "clubs": [
+     "Benfica",
+     "Paris Saint-Germain"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2374203",
+        "matchDate": "2024-04-11",
+        "competition": "UEL QF",
+        "opponent": "Benfica–Marseille 2-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2024-04-11: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "evidence": [
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2044466",
+        "matchDate": "2025-05-31",
+        "competition": "UCL final",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL final 2025-05-31: kaynak oyuncuyu Paris Saint-Germain formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2024-25/spieltag/bayern-muenchen-paris-saint-germain-2388753",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2388753",
+        "matchDate": "2024-11-26",
+        "competition": "UCL league phase",
+        "opponent": "Bayern–PSG 1-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL league phase 2024-11-26: kaynak oyuncuyu Paris Saint-Germain formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-joaopalhinha",
+    "name": "João Palhinha",
+    "aliases": [
+     "João Palhinha"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Sporting CP"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": "1995-07-09",
+    "dobSource": "DFB Datencenter kişi sayfası",
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Bayern Munich",
+      "evidence": [
+       {
+        "club": "Bayern Munich",
+        "url": "https://datencenter.dfb.de/datencenter/personen/joao-palhinha/spieler",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_player_stats",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Bayern Munich: resmî istatistikte en az bir maç. Not: 2024/25 Bundesliga 17, UCL 5, DFB-Pokal 2 maç (Bayern); d. 09.07.1995"
+       }
+      ]
+     },
+     {
+      "club": "Sporting CP",
+      "evidence": [
+       {
+        "club": "Sporting CP",
+        "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2022/statistics/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_season_statistics_row",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "Sporting CP: resmî istatistikte en az bir maç. Not: UCL 2021/22 Tackles tablosu: \"João Palhinha, Sporting CP\" 29 (erişim 2026-12-10)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-juliandraxler",
+    "name": "Julian Draxler",
+    "aliases": [
+     "Julian Draxler"
+    ],
+    "clubs": [
+     "Benfica",
+     "Paris Saint-Germain"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2348801",
+        "matchDate": "2022-10-05",
+        "competition": "UCL group H",
+        "opponent": "Benfica–PSG 1-1",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group H 2022-10-05: kaynak oyuncuyu Benfica formasıyla 'oyuna girdi' olarak gösteriyor. Not: #88 satırı özette \"Diogo Gonçalves\" okundu; değişiklik listesinde \"Goncalo Ramos\" 70. dakikada çıkıyor. #88 Gonçalo Ramos; katılımı değişiklik satırıyla kanıtlı ama ilk 11 adı bozuk."
+       }
+      ]
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "evidence": [
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302462",
+        "matchDate": "2020-08-23",
+        "competition": "UCL final",
+        "opponent": "Bayern–PSG 1-0",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL final 2020-08-23: kaynak oyuncuyu Paris Saint-Germain formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-jurrientimber",
+    "name": "Jurriën Timber",
+    "aliases": [
+     "Jurriën Timber"
+    ],
+    "clubs": [
+     "Ajax",
+     "Arsenal"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Ajax",
+      "evidence": [
+       {
+        "club": "Ajax",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2335259",
+        "matchDate": "2021-10-19",
+        "competition": "UCL group C",
+        "opponent": "Ajax–Dortmund 4-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group C 2021-10-19: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Arsenal",
+      "evidence": [
+       {
+        "club": "Arsenal",
+        "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2041994",
+        "matchDate": "2024-11-26",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2024-11-26: kaynak oyuncuyu Arsenal formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Arsenal",
+        "url": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_squad_page_mp",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç (2026/27 MP>0)",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "Arsenal: resmî istatistikte en az bir maç (2026/27 MP>0)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-leonardobalerdi",
+    "name": "Leonardo Balerdi",
+    "aliases": [
+     "Leonardo Balerdi"
+    ],
+    "clubs": [
+     "Borussia Dortmund",
+     "Marseille"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": "1999-01-26",
+    "dobSource": "DFB Datencenter kişi sayfası",
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Borussia Dortmund",
+      "evidence": [
+       {
+        "club": "Borussia Dortmund",
+        "url": "https://datencenter.dfb.de/datencenter/personen/leonardo-balerdi/spieler",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_player_stats",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Borussia Dortmund: resmî istatistikte en az bir maç. Not: 2019/20 BL 7, UCL 1 (Dortmund A takım); d. 26.01.1999"
+       }
+      ]
+     },
+     {
+      "club": "Marseille",
+      "evidence": [
+       {
+        "club": "Marseille",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2374203",
+        "matchDate": "2024-04-11",
+        "competition": "UEL QF",
+        "opponent": "Benfica–Marseille 2-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2024-04-11: kaynak oyuncuyu Marseille formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-malogusto",
+    "name": "Malo Gusto",
+    "aliases": [
+     "Malo Gusto"
+    ],
+    "clubs": [
+     "Chelsea",
+     "Lyon"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Chelsea",
+      "evidence": [
+       {
+        "club": "Chelsea",
+        "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2045976",
+        "matchDate": "2025-11-25",
+        "competition": "UCL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL league phase 2025-11-25: kaynak oyuncuyu Chelsea formasıyla 'ilk 11' olarak gösteriyor. Not: Gittens/Acheampong subs inferred by summarizer, not used"
+       }
+      ]
+     },
+     {
+      "club": "Lyon",
+      "evidence": [
+       {
+        "club": "Lyon",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2337752",
+        "matchDate": "2022-04-07",
+        "competition": "UEL QF",
+        "opponent": "West Ham–Lyon 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2022-04-07: kaynak oyuncuyu Lyon formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-manuelugarte",
+    "name": "Manuel Ugarte",
+    "aliases": [
+     "Manuel Ugarte"
+    ],
+    "clubs": [
+     "Manchester United",
+     "Paris Saint-Germain",
+     "Sporting CP"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Manchester United",
+      "evidence": [
+       {
+        "club": "Manchester United",
+        "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "UEFA-FR-2042124",
+        "matchDate": "2024-10-24",
+        "competition": "UEL league phase MD3",
+        "opponent": "Fenerbahçe–Manchester United 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD3 2024-10-24: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "evidence": [
+       {
+        "club": "Paris Saint-Germain",
+        "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2039110",
+        "matchDate": "2023-10-04",
+        "competition": "UCL group stage",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL group stage 2023-10-04: kaynak oyuncuyu Paris Saint-Germain formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Sporting CP",
+      "evidence": [
+       {
+        "club": "Sporting CP",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2351486",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16",
+        "opponent": "Arsenal–Sporting 1-1 (3-5 pen)",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2023-03-16: kaynak oyuncuyu Sporting CP formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-niklassule",
+    "name": "Niklas Süle",
+    "aliases": [
+     "Niklas Süle"
+    ],
+    "clubs": [
+     "Bayern Munich",
+     "Borussia Dortmund"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Bayern Munich",
+      "evidence": [
+       {
+        "club": "Bayern Munich",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302462",
+        "matchDate": "2020-08-23",
+        "competition": "UCL final",
+        "opponent": "Bayern–PSG 1-0",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL final 2020-08-23: kaynak oyuncuyu Bayern Munich formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Borussia Dortmund",
+      "evidence": [
+       {
+        "club": "Borussia Dortmund",
+        "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2036585",
+        "matchDate": "2023-02-15",
+        "competition": "UCL R16",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL R16 2023-02-15: kaynak oyuncuyu Borussia Dortmund formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-oleksandrzinchenko",
+    "name": "Oleksandr Zinchenko",
+    "aliases": [
+     "Oleksandr Zinchenko"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Manchester City"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": "DFB 2351486 Almanca transliterasyonla \"Oleksandr Sintschenko\" (#35) basıyor; Man City kaydı UEFA FR.",
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Arsenal",
+      "evidence": [
+       {
+        "club": "Arsenal",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2351486",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16",
+        "opponent": "Arsenal–Sporting 1-1 (3-5 pen)",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2023-03-16: kaynak oyuncuyu Arsenal formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfa Zinchenko'yu Almanca transliterasyonla \"Oleksandr Sintschenko\" (#35) yazıyor."
+       }
+      ]
+     },
+     {
+      "club": "Manchester City",
+      "evidence": [
+       {
+        "club": "Manchester City",
+        "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2029498",
+        "matchDate": "2021-05-29",
+        "competition": "UCL final",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL final 2021-05-29: kaynak oyuncuyu Manchester City formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-rayancherki",
+    "name": "Rayan Cherki",
+    "aliases": [
+     "Rayan Cherki"
+    ],
+    "clubs": [
+     "Lyon",
+     "Manchester City"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Lyon",
+      "evidence": [
+       {
+        "club": "Lyon",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/halbfinale/olympique-lyon-bayern-muenchen-2302465",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2302465",
+        "matchDate": "2020-08-19",
+        "competition": "UCL SF",
+        "opponent": "Lyon–Bayern 0-3",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL SF 2020-08-19: kaynak oyuncuyu Lyon formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Manchester City",
+      "evidence": [
+       {
+        "club": "Manchester City",
+        "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_squad_page_mp",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç (2026/27 MP>0)",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "Manchester City: resmî istatistikte en az bir maç (2026/27 MP>0)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-reissnelson",
+    "name": "Reiss Nelson",
+    "aliases": [
+     "Reiss Nelson"
+    ],
+    "clubs": [
+     "Arsenal",
+     "Feyenoord"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Arsenal",
+      "evidence": [
+       {
+        "club": "Arsenal",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2351486",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16",
+        "opponent": "Arsenal–Sporting 1-1 (3-5 pen)",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2023-03-16: kaynak oyuncuyu Arsenal formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfa Zinchenko'yu Almanca transliterasyonla \"Oleksandr Sintschenko\" (#35) yazıyor."
+       }
+      ]
+     },
+     {
+      "club": "Feyenoord",
+      "evidence": [
+       {
+        "club": "Feyenoord",
+        "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2022/2033451_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2033451",
+        "matchDate": "2022-05-25",
+        "competition": "UECL final",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UECL final 2022-05-25: kaynak oyuncuyu Feyenoord formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Feyenoord",
+        "url": "https://www.uefa.com/news/0274-1504f35f5360-9087ce3351b9-1000--highlights-report-feyenoord-edge-thriller/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_match_report_article",
+        "matchId": "UEFA-article-FEY-OM-2022",
+        "matchDate": "2022-04-28",
+        "competition": "UECL SF (UEFA.com match report)",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UECL SF (UEFA.com match report) 2022-04-28: kaynak oyuncuyu Feyenoord formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-sametakaydin",
+    "name": "Samet Akaydin",
+    "aliases": [
+     "Samet Akaydin"
+    ],
+    "clubs": [
+     "Fenerbahçe",
+     "Trabzonspor"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Fenerbahçe",
+      "evidence": [
+       {
+        "club": "Fenerbahçe",
+        "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+        "publisher": "Sevilla FC (kulüp)",
+        "sourceType": "official_club",
+        "evidenceKind": "club_match_report",
+        "matchId": "SFC-2023-03-16",
+        "matchDate": "2023-03-16",
+        "competition": "UEL R16 2nd leg",
+        "opponent": "Fenerbahçe–Sevilla 1-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL R16 2nd leg 2023-03-16: kaynak oyuncuyu Fenerbahçe formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfada tarih yok; maç tarihi UEFA/ESPN kayıtlarıyla eşleştirildi (16.03.2023)."
+       }
+      ]
+     },
+     {
+      "club": "Trabzonspor",
+      "evidence": [
+       {
+        "club": "Trabzonspor",
+        "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050337_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2050337",
+        "matchDate": "2026-10-22",
+        "competition": "UECL league phase",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UECL league phase 2026-10-22: kaynak oyuncuyu Trabzonspor formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Trabzonspor",
+        "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_squad_page_mp",
+        "matchId": null,
+        "matchDate": null,
+        "competition": null,
+        "opponent": null,
+        "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "Trabzonspor: resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-sebastienhaller",
+    "name": "Sébastien Haller",
+    "aliases": [
+     "Sébastien Haller"
+    ],
+    "clubs": [
+     "Ajax",
+     "Borussia Dortmund"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Ajax",
+      "evidence": [
+       {
+        "club": "Ajax",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2335259",
+        "matchDate": "2021-10-19",
+        "competition": "UCL group C",
+        "opponent": "Ajax–Dortmund 4-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group C 2021-10-19: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Borussia Dortmund",
+      "evidence": [
+       {
+        "club": "Borussia Dortmund",
+        "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2036585",
+        "matchDate": "2023-02-15",
+        "competition": "UCL R16",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL R16 2023-02-15: kaynak oyuncuyu Borussia Dortmund formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-tanguyndombele",
+    "name": "Tanguy Ndombele",
+    "aliases": [
+     "Tanguy Ndombele"
+    ],
+    "clubs": [
+     "Galatasaray",
+     "Lyon"
+    ],
+    "position": "MID",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Galatasaray",
+      "evidence": [
+       {
+        "club": "Galatasaray",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364926",
+        "matchDate": "2023-11-29",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Manchester United 3-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-11-29: kaynak oyuncuyu Galatasaray formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Galatasaray",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364894",
+        "matchDate": "2023-10-24",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Bayern 1-3",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-10-24: kaynak oyuncuyu Galatasaray formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Lyon",
+      "evidence": [
+       {
+        "club": "Lyon",
+        "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2026851",
+        "matchDate": "2019-02-19",
+        "competition": "UCL R16",
+        "opponent": null,
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UCL R16 2019-02-19: kaynak oyuncuyu Lyon formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Lyon",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2337752",
+        "matchDate": "2022-04-07",
+        "competition": "UEL QF",
+        "opponent": "West Ham–Lyon 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2022-04-07: kaynak oyuncuyu Lyon formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-tete",
+    "name": "Tetê",
+    "aliases": [
+     "Tetê"
+    ],
+    "clubs": [
+     "Galatasaray",
+     "Lyon"
+    ],
+    "position": "FWD",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Galatasaray",
+      "evidence": [
+       {
+        "club": "Galatasaray",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364894",
+        "matchDate": "2023-10-24",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Bayern 1-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-10-24: kaynak oyuncuyu Galatasaray formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Lyon",
+      "evidence": [
+       {
+        "club": "Lyon",
+        "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2337752",
+        "matchDate": "2022-04-07",
+        "competition": "UEL QF",
+        "opponent": "West Ham–Lyon 1-1",
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL QF 2022-04-07: kaynak oyuncuyu Lyon formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-tiagodjalo",
+    "name": "Tiago Djaló",
+    "aliases": [
+     "Tiago Djaló"
+    ],
+    "clubs": [
+     "Beşiktaş",
+     "Porto"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": true,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Beşiktaş",
+      "evidence": [
+       {
+        "club": "Beşiktaş",
+        "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "2050071",
+        "matchDate": "2026-09-17",
+        "competition": "UEL league phase",
+        "opponent": null,
+        "participation": "oyuna girdi",
+        "accessedAt": "2026-12-10",
+        "evidenceNote": "UEL league phase 2026-09-17: kaynak oyuncuyu Beşiktaş formasıyla 'oyuna girdi' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Porto",
+      "evidence": [
+       {
+        "club": "Porto",
+        "url": "https://datencenter.dfb.de/datencenter/europa-league/2024-2025/3/fc-porto-tsg-hoffenheim-2388933",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2388933",
+        "matchDate": "2024-10-24",
+        "competition": "UEL league phase MD3",
+        "opponent": "Porto–Hoffenheim 2-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD3 2024-10-24: kaynak oyuncuyu Porto formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p1211-tc-victorlindelof",
+    "name": "Victor Lindelöf",
+    "aliases": [
+     "Victor Lindelöf"
+    ],
+    "clubs": [
+     "Benfica",
+     "Manchester United"
+    ],
+    "position": "DEF",
+    "positionSource": "editör (kaynakta yok)",
+    "dateOfBirth": null,
+    "dobSource": null,
+    "wikidataId": null,
+    "identityNote": null,
+    "turkeyLinked": false,
+    "recentEra": true,
+    "activeSince2021": true,
+    "links": [
+     {
+      "club": "Benfica",
+      "evidence": [
+       {
+        "club": "Benfica",
+        "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2245896",
+        "matchDate": "2017-02-14",
+        "competition": "UCL R16",
+        "opponent": "Benfica–Dortmund 1-0",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL R16 2017-02-14: kaynak oyuncuyu Benfica formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     },
+     {
+      "club": "Manchester United",
+      "evidence": [
+       {
+        "club": "Manchester United",
+        "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+        "publisher": "UEFA",
+        "sourceType": "official",
+        "evidenceKind": "uefa_full_time_report",
+        "matchId": "UEFA-FR-2042124",
+        "matchDate": "2024-10-24",
+        "competition": "UEL league phase MD3",
+        "opponent": "Fenerbahçe–Manchester United 1-1",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UEL league phase MD3 2024-10-24: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       },
+       {
+        "club": "Manchester United",
+        "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+        "publisher": "DFB Datencenter",
+        "sourceType": "official",
+        "evidenceKind": "federation_match_page",
+        "matchId": "DFB-2364926",
+        "matchDate": "2023-11-29",
+        "competition": "UCL group A",
+        "opponent": "Galatasaray–Manchester United 3-3",
+        "participation": "ilk 11",
+        "accessedAt": "2026-12-11",
+        "evidenceNote": "UCL group A 2023-11-29: kaynak oyuncuyu Manchester United formasıyla 'ilk 11' olarak gösteriyor."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "newLinksToExistingPlayers": [
+   {
+    "id": "p1211-link-ferdikadioglu-fenerbahce",
+    "playerId": "r1210-route-ferdi-kadioglu",
+    "playerName": "Ferdi Kadıoğlu",
+    "club": "Fenerbahçe",
+    "evidence": [
+     {
+      "club": "Fenerbahçe",
+      "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+      "publisher": "Sevilla FC (kulüp)",
+      "sourceType": "official_club",
+      "evidenceKind": "club_match_report",
+      "matchId": "SFC-2023-03-16",
+      "matchDate": "2023-03-16",
+      "competition": "UEL R16 2nd leg",
+      "opponent": "Fenerbahçe–Sevilla 1-0",
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "UEL R16 2nd leg 2023-03-16: kaynak oyuncuyu Fenerbahçe formasıyla 'ilk 11' olarak gösteriyor. Not: Sayfada tarih yok; maç tarihi UEFA/ESPN kayıtlarıyla eşleştirildi (16.03.2023)."
+     }
+    ]
+   },
+   {
+    "id": "p1211-link-noussairmazraoui-bayernmunich",
+    "playerId": "r1210-tc-noussair-mazraoui",
+    "playerName": "Noussair Mazraoui",
+    "club": "Bayern Munich",
+    "evidence": [
+     {
+      "club": "Bayern Munich",
+      "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+      "publisher": "DFB Datencenter",
+      "sourceType": "official",
+      "evidenceKind": "federation_match_page",
+      "matchId": "DFB-2364894",
+      "matchDate": "2023-10-24",
+      "competition": "UCL group A",
+      "opponent": "Galatasaray–Bayern 1-3",
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "UCL group A 2023-10-24: kaynak oyuncuyu Bayern Munich formasıyla 'ilk 11' olarak gösteriyor."
+     }
+    ]
+   }
+  ]
+ },
+ "needsReview": {
+  "newPlayers": [
+   {
+    "name": "Andrey Santos",
+    "provenClubs": [
+     "Chelsea"
+    ],
+    "unprovenClubs": [
+     "Manchester United"
+    ],
+    "reason": "Bir kulüp yalnız 2026/27 kadro sayfasıyla (şaşırtıcı transfer) destekli; tarihli resmî maç ve ikinci resmî kaynak gerekli.",
+    "evidence": [
+     {
+      "club": "Chelsea",
+      "url": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2045976",
+      "matchDate": "2025-11-25",
+      "competition": "UCL league phase",
+      "opponent": null,
+      "participation": "oyuna girdi",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UCL league phase 2025-11-25: kaynak oyuncuyu Chelsea formasıyla 'oyuna girdi' olarak gösteriyor. Not: Gittens/Acheampong subs inferred by summarizer, not used"
+     },
+     {
+      "club": "Manchester United",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_squad_page_mp",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç (2026/27 MP>0)",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "Manchester United: resmî istatistikte en az bir maç (2026/27 MP>0). Not: şaşırtıcı 2026 transferi; tarihli maç kanıtı yok"
+     }
+    ]
+   },
+   {
+    "name": "Danilo Pereira",
+    "provenClubs": [
+     "Paris Saint-Germain",
+     "Porto"
+    ],
+    "unprovenClubs": [],
+    "reason": "PSG kaydı yalnız \"Danilo\" (#15) adıyla; soyadsız eşleştirme yasak. İkinci resmî PSG kaynağı gerekli.",
+    "evidence": [
+     {
+      "club": "Porto",
+      "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2027156",
+      "matchDate": "2019-04-17",
+      "competition": "UCL QF",
+      "opponent": null,
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UCL QF 2019-04-17: kaynak oyuncuyu Porto formasıyla 'ilk 11' olarak gösteriyor."
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+      "publisher": "DFB Datencenter",
+      "sourceType": "official",
+      "evidenceKind": "federation_match_page",
+      "matchId": "DFB-2348801",
+      "matchDate": "2022-10-05",
+      "competition": "UCL group H",
+      "opponent": "Benfica–PSG 1-1",
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "UCL group H 2022-10-05: kaynak oyuncuyu Paris Saint-Germain formasıyla 'ilk 11' olarak gösteriyor. Not: \"Danilo\" #15 = Danilo Pereira (PSG 2022/23 #15)"
+     }
+    ]
+   },
+   {
+    "name": "Iliman Ndiaye",
+    "provenClubs": [
+     "Marseille"
+    ],
+    "unprovenClubs": [
+     "Manchester City"
+    ],
+    "reason": "Bir kulüp yalnız 2026/27 kadro sayfasıyla (şaşırtıcı transfer) destekli; tarihli resmî maç ve ikinci resmî kaynak gerekli.",
+    "evidence": [
+     {
+      "club": "Marseille",
+      "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+      "publisher": "DFB Datencenter",
+      "sourceType": "official",
+      "evidenceKind": "federation_match_page",
+      "matchId": "DFB-2374203",
+      "matchDate": "2024-04-11",
+      "competition": "UEL QF",
+      "opponent": "Benfica–Marseille 2-1",
+      "participation": "oyuna girdi",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "UEL QF 2024-04-11: kaynak oyuncuyu Marseille formasıyla 'oyuna girdi' olarak gösteriyor."
+     },
+     {
+      "club": "Manchester City",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52919--manchester-city/squad/",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_squad_page_mp",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç (2026/27 MP>0)",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "Manchester City: resmî istatistikte en az bir maç (2026/27 MP>0). Not: şaşırtıcı 2026 transferi; tarihli maç kanıtı yok"
+     }
+    ]
+   },
+   {
+    "name": "Mert Günok",
+    "provenClubs": [
+     "Beşiktaş"
+    ],
+    "unprovenClubs": [
+     "Fenerbahçe"
+    ],
+    "reason": "Bir kulüp yalnız 2026/27 kadro sayfasıyla (şaşırtıcı transfer) destekli; tarihli resmî maç ve ikinci resmî kaynak gerekli.",
+    "evidence": [
+     {
+      "club": "Beşiktaş",
+      "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2032725",
+      "matchDate": "2021-11-24",
+      "competition": "UCL group stage",
+      "opponent": null,
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UCL group stage 2021-11-24: kaynak oyuncuyu Beşiktaş formasıyla 'ilk 11' olarak gösteriyor."
+     },
+     {
+      "club": "Fenerbahçe",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52692--fenerbahce/squad/",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_squad_page_mp",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç (UCL 2026/27, MP>0)",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Fenerbahçe: resmî istatistikte en az bir maç (UCL 2026/27, MP>0). Not: şaşırtıcı/2026 transferi; tarihli maç kanıtı yok"
+     }
+    ]
+   },
+   {
+    "name": "Mika Godts",
+    "provenClubs": [
+     "Ajax"
+    ],
+    "unprovenClubs": [
+     "Paris Saint-Germain"
+    ],
+    "reason": "Bir kulüp yalnız 2026/27 kadro sayfasıyla (şaşırtıcı transfer) destekli; tarihli resmî maç ve ikinci resmî kaynak gerekli.",
+    "evidence": [
+     {
+      "club": "Ajax",
+      "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2042089",
+      "matchDate": "2024-09-26",
+      "competition": "UEL league phase",
+      "opponent": null,
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UEL league phase 2024-09-26: kaynak oyuncuyu Ajax formasıyla 'ilk 11' olarak gösteriyor."
+     },
+     {
+      "club": "Paris Saint-Germain",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-saint-germain/squad/",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_squad_page_mp",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç (2026/27 MP>0)",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "Paris Saint-Germain: resmî istatistikte en az bir maç (2026/27 MP>0). Not: şaşırtıcı 2026 transferi; tarihli maç kanıtı yok"
+     }
+    ]
+   },
+   {
+    "name": "Fábio Silva",
+    "provenClubs": [
+     "Borussia Dortmund"
+    ],
+    "unprovenClubs": [
+     "Porto"
+    ],
+    "reason": "Dortmund: UEFA UCL 2026/27 kadro MP 5. Porto 2019/20 yalnız Vikipedi (ikincil); resmî maç sayfası açılmadı.",
+    "evidence": [
+     {
+      "club": "Borussia Dortmund",
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_squad_page_mp",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç (UCL 2026/27, MP>0)",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Borussia Dortmund: resmî istatistikte en az bir maç (UCL 2026/27, MP>0)."
+     }
+    ]
+   },
+   {
+    "name": "Tanguy Nianzou",
+    "provenClubs": [
+     "Bayern Munich"
+    ],
+    "unprovenClubs": [
+     "Sevilla"
+    ],
+    "reason": "Bayern: DFB kişi sayfası. Sevilla: sevillafc.es maç raporu (09.03.2023) erişilemedi (istemci hatası).",
+    "evidence": [
+     {
+      "club": "Bayern Munich",
+      "url": "https://datencenter.dfb.de/datencenter/personen/tanguy-nianzou/spieler",
+      "publisher": "DFB Datencenter",
+      "sourceType": "official",
+      "evidenceKind": "federation_player_stats",
+      "matchId": null,
+      "matchDate": null,
+      "competition": null,
+      "opponent": null,
+      "participation": "resmî istatistikte en az bir maç",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Bayern Munich: resmî istatistikte en az bir maç. Not: 2020/21 BL 6; 2021/22 BL 17, UCL 4, Pokal 1 (Bayern); d. 07.06.2002"
+     }
+    ]
+   },
+   {
+    "name": "Kim Min-jae",
+    "provenClubs": [
+     "Bayern Munich"
+    ],
+    "unprovenClubs": [
+     "Fenerbahçe"
+    ],
+    "reason": "Bayern: DFB 2364894/2388753 ilk 11. Fenerbahçe 2021/22 resmî maç kaydı bu partide açılmadı.",
+    "evidence": [
+     {
+      "club": "Bayern Munich",
+      "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2049608",
+      "matchDate": "2026-11-03",
+      "competition": "UCL league phase",
+      "opponent": null,
+      "participation": "oyuna girdi",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UCL league phase 2026-11-03: kaynak oyuncuyu Bayern Munich formasıyla 'oyuna girdi' olarak gösteriyor."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "playerId": "wd-Q6298271",
+    "playerName": "João Mário",
+    "club": "Porto",
+    "reason": "Aynı ad tuzağı: Porto'daki João Mário (sağ bek, d. 2000) havuzdaki wd-Q6298271 (orta saha, d. 1993) ile farklı kişi. Bağlantı EKLENMEDİ; Porto oyuncusu ayrı kayıt olarak araştırılmalı.",
+    "evidence": [
+     {
+      "club": "Porto",
+      "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+      "publisher": "UEFA",
+      "sourceType": "official",
+      "evidenceKind": "uefa_full_time_report",
+      "matchId": "2039920",
+      "matchDate": "2024-02-21",
+      "competition": "UCL R16",
+      "opponent": null,
+      "participation": "ilk 11",
+      "accessedAt": "2026-12-10",
+      "evidenceNote": "UCL R16 2024-02-21: kaynak oyuncuyu Porto formasıyla 'ilk 11' olarak gösteriyor."
+     }
+    ]
+   }
+  ]
+ },
+ "pairAnalysis": {
+  "zeroPairsBefore": [
+   "Ajax|Borussia Dortmund",
+   "Arsenal|Porto",
+   "Bayern Munich|Sevilla",
+   "Bayern Munich|Sporting CP",
+   "Borussia Dortmund|Lyon",
+   "Borussia Dortmund|Porto",
+   "Feyenoord|Juventus",
+   "Feyenoord|Lyon",
+   "Feyenoord|Trabzonspor",
+   "Juventus|Trabzonspor",
+   "Newcastle United|Trabzonspor",
+   "Real Madrid|Trabzonspor"
+  ],
+  "openedFromZero": [
+   "Ajax|Borussia Dortmund",
+   "Arsenal|Porto",
+   "Bayern Munich|Sporting CP"
+  ],
+  "stillZero": [
+   "Bayern Munich|Sevilla",
+   "Borussia Dortmund|Lyon",
+   "Borussia Dortmund|Porto",
+   "Feyenoord|Juventus",
+   "Feyenoord|Lyon",
+   "Feyenoord|Trabzonspor",
+   "Juventus|Trabzonspor",
+   "Newcastle United|Trabzonspor",
+   "Real Madrid|Trabzonspor"
+  ],
+  "strengthened": [
+   {
+    "pair": "Lyon|Manchester City",
+    "before": 1,
+    "after": 2
+   },
+   {
+    "pair": "Paris Saint-Germain|Sporting CP",
+    "before": 1,
+    "after": 2
+   },
+   {
+    "pair": "Bayern Munich|Beşiktaş",
+    "before": 2,
+    "after": 3
+   },
+   {
+    "pair": "Borussia Dortmund|Marseille",
+    "before": 2,
+    "after": 3
+   },
+   {
+    "pair": "Ajax|Benfica",
+    "before": 3,
+    "after": 4
+   },
+   {
+    "pair": "Arsenal|Feyenoord",
+    "before": 3,
+    "after": 4
+   },
+   {
+    "pair": "Bayern Munich|Paris Saint-Germain",
+    "before": 3,
+    "after": 4
+   },
+   {
+    "pair": "Benfica|Manchester United",
+    "before": 3,
+    "after": 4
+   },
+   {
+    "pair": "Galatasaray|Lyon",
+    "before": 3,
+    "after": 5
+   },
+   {
+    "pair": "Ajax|Bayern Munich",
+    "before": 4,
+    "after": 5
+   },
+   {
+    "pair": "Beşiktaş|Porto",
+    "before": 4,
+    "after": 5
+   },
+   {
+    "pair": "Lyon|Newcastle United",
+    "before": 4,
+    "after": 5
+   },
+   {
+    "pair": "Ajax|Arsenal",
+    "before": 5,
+    "after": 6
+   },
+   {
+    "pair": "Bayern Munich|Manchester United",
+    "before": 5,
+    "after": 7
+   },
+   {
+    "pair": "Benfica|Chelsea",
+    "before": 5,
+    "after": 6
+   },
+   {
+    "pair": "Manchester United|Sporting CP",
+    "before": 5,
+    "after": 6
+   },
+   {
+    "pair": "Beşiktaş|Trabzonspor",
+    "before": 6,
+    "after": 7
+   },
+   {
+    "pair": "Chelsea|Lyon",
+    "before": 6,
+    "after": 7
+   },
+   {
+    "pair": "Galatasaray|Trabzonspor",
+    "before": 6,
+    "after": 7
+   },
+   {
+    "pair": "Manchester United|Paris Saint-Germain",
+    "before": 6,
+    "after": 8
+   },
+   {
+    "pair": "Benfica|Paris Saint-Germain",
+    "before": 7,
+    "after": 9
+   },
+   {
+    "pair": "Fenerbahçe|Trabzonspor",
+    "before": 8,
+    "after": 9
+   },
+   {
+    "pair": "Arsenal|Manchester City",
+    "before": 9,
+    "after": 10
+   },
+   {
+    "pair": "Atlético Madrid|Benfica",
+    "before": 9,
+    "after": 10
+   },
+   {
+    "pair": "Ajax|Manchester United",
+    "before": 11,
+    "after": 12
+   },
+   {
+    "pair": "Bayern Munich|Borussia Dortmund",
+    "before": 11,
+    "after": 12
+   },
+   {
+    "pair": "Arsenal|Chelsea",
+    "before": 16,
+    "after": 17
+   }
+  ]
+ },
+ "newClubSuggestions": [
+  {
+   "club": "Olympiacos",
+   "reason": "Yusuf Yazıcı, El Kaabi vb. Türkiye bağlantılı ve UEL/UECL istatistiklerinde sık; şu an desteklenmiyor."
+  },
+  {
+   "club": "Bodø/Glimt",
+   "reason": "UEL 2024/25 istatistik tablolarında baskın; kulüp önerisi, kayıt eklenmedi."
+  }
+ ],
+ "limitations": [
+  "Hedef 100 yeni oyuncu + 100 yeni bağlantı; gerçekleşen çok altında (aşağıdaki sayılar). Standart düşürülmedi.",
+  "Kanıtlar: UEFA FR PDF'leri (10.12.2026 açıldı), DFB Datencenter maç/kişi sayfaları, UEFA 2026/27 kadro sayfaları (MP>0), Sevilla FC maç raporu.",
+  "UEFA kadro sayfası MP>0 yalnız \"en az bir resmî UEFA maçı\" kanıtıdır; tarih/rakip vermez.",
+  "Havuz zaten iyi kürate; açılan resmî maç kadrolarındaki mevcut oyuncuların çoğu bu kulüplere zaten bağlı (yeni bağlantı verimi düşük).",
+  "Sevilla–Fenerbahçe 1. maç raporu (sevillafc.es) erişilemedi; Bayern–Sevilla sıfır çifti açılamadı."
+ ]
+}

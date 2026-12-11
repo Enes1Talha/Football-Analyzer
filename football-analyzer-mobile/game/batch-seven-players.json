@@ -1,0 +1,504 @@
+[
+  {
+    "id": "p1211-tc-alejandrogrimaldo",
+    "name": "Alejandro Grimaldo",
+    "aliases": [
+      "Alejandro Grimaldo"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Benfica"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-alexandernubel",
+    "name": "Alexander Nübel",
+    "aliases": [
+      "Alexander Nübel"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Beşiktaş"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/personen/alexander-nuebel/spieler"
+  },
+  {
+    "id": "p1211-tc-anderherrera",
+    "name": "Ander Herrera",
+    "aliases": [
+      "Ander Herrera"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Paris Saint-Germain"
+    ],
+    "source": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-antony",
+    "name": "Antony",
+    "aliases": [
+      "Antony"
+    ],
+    "clubs": [
+      "Ajax",
+      "Manchester United"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259"
+  },
+  {
+    "id": "p1211-tc-brunoguimaraes",
+    "name": "Bruno Guimarães",
+    "aliases": [
+      "Bruno Guimarães"
+    ],
+    "clubs": [
+      "Lyon",
+      "Newcastle United"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/halbfinale/olympique-lyon-bayern-muenchen-2302465"
+  },
+  {
+    "id": "p1211-tc-davidneres",
+    "name": "David Neres",
+    "aliases": [
+      "David Neres"
+    ],
+    "clubs": [
+      "Ajax",
+      "Benfica"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-enzofernandez",
+    "name": "Enzo Fernández",
+    "aliases": [
+      "Enzo Fernández"
+    ],
+    "clubs": [
+      "Benfica",
+      "Chelsea"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801"
+  },
+  {
+    "id": "p1211-tc-erenelmali",
+    "name": "Eren Elmalı",
+    "aliases": [
+      "Eren Elmalı"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Trabzonspor"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-ericmaximchoupomoting",
+    "name": "Eric Maxim Choupo-Moting",
+    "aliases": [
+      "Eric Maxim Choupo-Moting"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Paris Saint-Germain"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894"
+  },
+  {
+    "id": "p1211-tc-ernestmuci",
+    "name": "Ernest Muçi",
+    "aliases": [
+      "Ernest Muçi"
+    ],
+    "clubs": [
+      "Beşiktaş",
+      "Trabzonspor"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/2024-2025/matchday/2388919"
+  },
+  {
+    "id": "p1211-tc-fabiovieira",
+    "name": "Fábio Vieira",
+    "aliases": [
+      "Fábio Vieira"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Porto"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486"
+  },
+  {
+    "id": "p1211-tc-jorginho",
+    "name": "Jorginho",
+    "aliases": [
+      "Jorginho"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Chelsea"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486"
+  },
+  {
+    "id": "p1211-tc-joshuazirkzee",
+    "name": "Joshua Zirkzee",
+    "aliases": [
+      "Joshua Zirkzee"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Manchester United"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/personen/joshua-zirkzee/spieler"
+  },
+  {
+    "id": "p1211-tc-joaoneves",
+    "name": "João Neves",
+    "aliases": [
+      "João Neves"
+    ],
+    "clubs": [
+      "Benfica",
+      "Paris Saint-Germain"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203"
+  },
+  {
+    "id": "p1211-tc-joaopalhinha",
+    "name": "João Palhinha",
+    "aliases": [
+      "João Palhinha"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Sporting CP"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/personen/joao-palhinha/spieler"
+  },
+  {
+    "id": "p1211-tc-juliandraxler",
+    "name": "Julian Draxler",
+    "aliases": [
+      "Julian Draxler"
+    ],
+    "clubs": [
+      "Benfica",
+      "Paris Saint-Germain"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801"
+  },
+  {
+    "id": "p1211-tc-jurrientimber",
+    "name": "Jurriën Timber",
+    "aliases": [
+      "Jurriën Timber"
+    ],
+    "clubs": [
+      "Ajax",
+      "Arsenal"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259"
+  },
+  {
+    "id": "p1211-tc-leonardobalerdi",
+    "name": "Leonardo Balerdi",
+    "aliases": [
+      "Leonardo Balerdi"
+    ],
+    "clubs": [
+      "Borussia Dortmund",
+      "Marseille"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/personen/leonardo-balerdi/spieler"
+  },
+  {
+    "id": "p1211-tc-malogusto",
+    "name": "Malo Gusto",
+    "aliases": [
+      "Malo Gusto"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Lyon"
+    ],
+    "source": "https://www.uefa.com/newsfiles/UCL/2026/2045976_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-manuelugarte",
+    "name": "Manuel Ugarte",
+    "aliases": [
+      "Manuel Ugarte"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Paris Saint-Germain",
+      "Sporting CP"
+    ],
+    "source": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-niklassule",
+    "name": "Niklas Süle",
+    "aliases": [
+      "Niklas Süle"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Borussia Dortmund"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462"
+  },
+  {
+    "id": "p1211-tc-oleksandrzinchenko",
+    "name": "Oleksandr Zinchenko",
+    "aliases": [
+      "Oleksandr Zinchenko"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Manchester City"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486"
+  },
+  {
+    "id": "p1211-tc-rayancherki",
+    "name": "Rayan Cherki",
+    "aliases": [
+      "Rayan Cherki"
+    ],
+    "clubs": [
+      "Lyon",
+      "Manchester City"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/halbfinale/olympique-lyon-bayern-muenchen-2302465"
+  },
+  {
+    "id": "p1211-tc-reissnelson",
+    "name": "Reiss Nelson",
+    "aliases": [
+      "Reiss Nelson"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Feyenoord"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486"
+  },
+  {
+    "id": "p1211-tc-sametakaydin",
+    "name": "Samet Akaydin",
+    "aliases": [
+      "Samet Akaydin"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Trabzonspor"
+    ],
+    "source": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223"
+  },
+  {
+    "id": "p1211-tc-sebastienhaller",
+    "name": "Sébastien Haller",
+    "aliases": [
+      "Sébastien Haller"
+    ],
+    "clubs": [
+      "Ajax",
+      "Borussia Dortmund"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259"
+  },
+  {
+    "id": "p1211-tc-tanguyndombele",
+    "name": "Tanguy Ndombele",
+    "aliases": [
+      "Tanguy Ndombele"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Lyon"
+    ],
+    "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926"
+  },
+  {
+    "id": "p1211-tc-tete",
+    "name": "Tetê",
+    "aliases": [
+      "Tetê"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Lyon"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894"
+  },
+  {
+    "id": "p1211-tc-tiagodjalo",
+    "name": "Tiago Djaló",
+    "aliases": [
+      "Tiago Djaló"
+    ],
+    "clubs": [
+      "Beşiktaş",
+      "Porto"
+    ],
+    "source": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf"
+  },
+  {
+    "id": "p1211-tc-victorlindelof",
+    "name": "Victor Lindelöf",
+    "aliases": [
+      "Victor Lindelöf"
+    ],
+    "clubs": [
+      "Benfica",
+      "Manchester United"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896"
+  },
+  {
+    "id": "r1210-route-ferdi-kadioglu",
+    "name": "Ferdi Kadıoğlu",
+    "aliases": [
+      "Kadıoğlu"
+    ],
+    "clubs": [
+      "Fenerbahçe"
+    ],
+    "source": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223"
+  },
+  {
+    "id": "r1210-tc-noussair-mazraoui",
+    "name": "Noussair Mazraoui",
+    "aliases": [
+      "Mazraoui"
+    ],
+    "clubs": [
+      "Ajax",
+      "Manchester United",
+      "Bayern Munich"
+    ],
+    "source": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894"
+  },
+  {
+    "id": "p1211-route-kaanayhan",
+    "name": "Kaan Ayhan",
+    "aliases": [
+      "Kaan Ayhan"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan"
+  },
+  {
+    "id": "p1211-route-yusufyazici",
+    "name": "Yusuf Yazıcı",
+    "aliases": [
+      "Yusuf Yazıcı"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1"
+  },
+  {
+    "id": "p1211-route-mertmuldur",
+    "name": "Mert Müldür",
+    "aliases": [
+      "Mert Müldür"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Mert_M%C3%BCld%C3%BCr"
+  },
+  {
+    "id": "p1211-route-serdaraziz",
+    "name": "Serdar Aziz",
+    "aliases": [
+      "Serdar Aziz"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Serdar_Aziz"
+  },
+  {
+    "id": "p1211-route-barisalperyilmaz",
+    "name": "Barış Alper Yılmaz",
+    "aliases": [
+      "Barış Alper Yılmaz"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz"
+  },
+  {
+    "id": "p1211-route-yunusakgun",
+    "name": "Yunus Akgün",
+    "aliases": [
+      "Yunus Akgün"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn"
+  },
+  {
+    "id": "p1211-route-ismailjakobs",
+    "name": "Ismail Jakobs",
+    "aliases": [
+      "Ismail Jakobs"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Ismail_Jakobs"
+  },
+  {
+    "id": "p1211-route-rolandsallai",
+    "name": "Roland Sallai",
+    "aliases": [
+      "Roland Sallai"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Roland_Sallai"
+  },
+  {
+    "id": "p1211-route-wilfriedsingo",
+    "name": "Wilfried Singo",
+    "aliases": [
+      "Wilfried Singo"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Wilfried_Singo"
+  },
+  {
+    "id": "p1211-route-gabrielsara",
+    "name": "Gabriel Sara",
+    "aliases": [
+      "Gabriel Sara"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Gabriel_Sara"
+  },
+  {
+    "id": "p1211-route-wilfredndidi",
+    "name": "Wilfred Ndidi",
+    "aliases": [
+      "Wilfred Ndidi"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Wilfred_Ndidi"
+  },
+  {
+    "id": "p1211-route-paulonuachu",
+    "name": "Paul Onuachu",
+    "aliases": [
+      "Paul Onuachu"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/Paul_Onuachu"
+  },
+  {
+    "id": "p1211-route-fabiosilva",
+    "name": "Fábio Silva",
+    "aliases": [
+      "Fábio Silva"
+    ],
+    "clubs": [],
+    "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)"
+  }
+]

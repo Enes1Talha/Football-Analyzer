@@ -1,0 +1,5677 @@
+{
+ "schemaVersion": "2026-12-prelaunch-1",
+ "batchId": "prelaunch-1211",
+ "researchedAt": "2026-12-11",
+ "cutoffDate": "2026-12-11",
+ "accepted": [
+  {
+   "id": "p1211-ana-001",
+   "playerId": "wd-Q20994118",
+   "displayName": "Rodri",
+   "answerText": "RODRI",
+   "normalizedAnswer": "RODRI",
+   "puzzleText": "RIORD",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Rodri",
+    "Rodrigo Hernández"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2037765",
+    "matchDate": "2023-06-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Rodri",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Futbol adı; Real Betis'teki Rodri (Rodrigo Sánchez) daha az tanınır — not."
+  },
+  {
+   "id": "p1211-ana-002",
+   "playerId": null,
+   "displayName": "Jamal Musiala",
+   "answerText": "MUSIALA",
+   "normalizedAnswer": "MUSIALA",
+   "puzzleText": "IUAAMLS",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jamal Musiala"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2037770",
+    "matchDate": "2023-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Jamal Musiala",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-003",
+   "playerId": "wd-Q110053",
+   "displayName": "Mats Hummels",
+   "answerText": "HUMMELS",
+   "normalizedAnswer": "HUMMELS",
+   "puzzleText": "MLUEMSH",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Mats Hummels"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2335259",
+    "matchDate": "2021-10-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Mats Hummels",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Jonas Hummels alt liglerde oynadı; üst düzeyde tek tanınan Hummels."
+  },
+  {
+   "id": "p1211-ana-004",
+   "playerId": null,
+   "displayName": "Dimitri Payet",
+   "answerText": "PAYET",
+   "normalizedAnswer": "PAYET",
+   "puzzleText": "EPATY",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Dimitri Payet"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/news/0274-1504f35f5360-9087ce3351b9-1000--highlights-report-feyenoord-edge-thriller/",
+    "publisher": "UEFA",
+    "club": "Marseille",
+    "matchId": "UEFA-article-FEY-OM-2022",
+    "matchDate": "2022-04-28",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Dimitri Payet",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-005",
+   "playerId": "wd-Q191136",
+   "displayName": "James Milner",
+   "answerText": "MILNER",
+   "normalizedAnswer": "MILNER",
+   "puzzleText": "EMLRIN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "James Milner"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Liverpool",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "James Milner",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-006",
+   "playerId": null,
+   "displayName": "Virgil van Dijk",
+   "answerText": "VAN DIJK",
+   "normalizedAnswer": "VANDIJK",
+   "puzzleText": "DINAVJK",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": [
+    3,
+    4
+   ],
+   "acceptedAliases": [
+    "Virgil van Dijk"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Liverpool",
+    "matchId": "2034586",
+    "matchDate": "2022-05-28",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Virgil van Dijk",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-007",
+   "playerId": "p1211-tc-antony",
+   "displayName": "Antony",
+   "answerText": "ANTONY",
+   "normalizedAnswer": "ANTONY",
+   "puzzleText": "OAYNTN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Antony",
+    "Antony Matheus dos Santos"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+    "publisher": "DFB Datencenter",
+    "club": "Ajax",
+    "matchId": "DFB-2335259",
+    "matchDate": "2021-10-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Antony",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-008",
+   "playerId": "p1211-tc-sebastienhaller",
+   "displayName": "Sébastien Haller",
+   "answerText": "HALLER",
+   "normalizedAnswer": "HALLER",
+   "puzzleText": "LLAHER",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Sébastien Haller"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Borussia Dortmund",
+    "matchId": "2036585",
+    "matchDate": "2023-02-15",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Sébastien Haller",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-009",
+   "playerId": "r1210-tc-thomas-partey",
+   "displayName": "Thomas Partey",
+   "answerText": "PARTEY",
+   "normalizedAnswer": "PARTEY",
+   "puzzleText": "YPRTEA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Thomas Partey"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Arsenal",
+    "matchId": "2041994",
+    "matchDate": "2024-11-26",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Thomas Partey",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-010",
+   "playerId": null,
+   "displayName": "Kobbie Mainoo",
+   "answerText": "MAINOO",
+   "normalizedAnswer": "MAINOO",
+   "puzzleText": "OOIMNA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Kobbie Mainoo"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "matchDate": "2025-05-21",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Kobbie Mainoo",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-011",
+   "playerId": "wd-Q26255506",
+   "displayName": "Diogo Dalot",
+   "answerText": "DALOT",
+   "normalizedAnswer": "DALOT",
+   "puzzleText": "DLOTA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Diogo Dalot"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2025/2044465_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2044465",
+    "matchDate": "2025-05-21",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Diogo Dalot",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-012",
+   "playerId": "wd-Q2091463",
+   "displayName": "Anthony Martial",
+   "answerText": "MARTIAL",
+   "normalizedAnswer": "MARTIAL",
+   "puzzleText": "RMTILAA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Anthony Martial"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Manchester United",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Anthony Martial",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-013",
+   "playerId": "wd-Q19938984",
+   "displayName": "Manuel Akanji",
+   "answerText": "AKANJI",
+   "normalizedAnswer": "AKANJI",
+   "puzzleText": "NIAKJA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Manuel Akanji"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2037765",
+    "matchDate": "2023-06-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Manuel Akanji",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-014",
+   "playerId": null,
+   "displayName": "Donyell Malen",
+   "answerText": "MALEN",
+   "normalizedAnswer": "MALEN",
+   "puzzleText": "AENLM",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Donyell Malen"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2335259",
+    "matchDate": "2021-10-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Donyell Malen",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-015",
+   "playerId": null,
+   "displayName": "Julian Brandt",
+   "answerText": "BRANDT",
+   "normalizedAnswer": "BRANDT",
+   "puzzleText": "RTDABN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Julian Brandt"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Borussia Dortmund",
+    "matchId": "2036585",
+    "matchDate": "2023-02-15",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Julian Brandt",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-016",
+   "playerId": null,
+   "displayName": "Konrad Laimer",
+   "answerText": "LAIMER",
+   "normalizedAnswer": "LAIMER",
+   "puzzleText": "REALIM",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Konrad Laimer"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2049608",
+    "matchDate": "2026-11-03",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Konrad Laimer",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-017",
+   "playerId": null,
+   "displayName": "Leandro Paredes",
+   "answerText": "PAREDES",
+   "normalizedAnswer": "PAREDES",
+   "puzzleText": "RPEDESA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Leandro Paredes"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+    "publisher": "DFB Datencenter",
+    "club": "Paris Saint-Germain",
+    "matchId": "DFB-2302462",
+    "matchDate": "2020-08-23",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Leandro Paredes",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Paraguaylı Carlos Paredes daha eski ve daha az tanınır — not."
+  },
+  {
+   "id": "p1211-ana-018",
+   "playerId": null,
+   "displayName": "Pablo Sarabia",
+   "answerText": "SARABIA",
+   "normalizedAnswer": "SARABIA",
+   "puzzleText": "AABRASI",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Pablo Sarabia"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+    "publisher": "DFB Datencenter",
+    "club": "Paris Saint-Germain",
+    "matchId": "DFB-2348801",
+    "matchDate": "2022-10-05",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Pablo Sarabia",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-019",
+   "playerId": "wd-Q16148978",
+   "displayName": "Marco Asensio",
+   "answerText": "ASENSIO",
+   "normalizedAnswer": "ASENSIO",
+   "puzzleText": "SNAIEOS",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marco Asensio"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2024-25/spieltag/bayern-muenchen-paris-saint-germain-2388753",
+    "publisher": "DFB Datencenter",
+    "club": "Paris Saint-Germain",
+    "matchId": "DFB-2388753",
+    "matchDate": "2024-11-26",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Marco Asensio",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-020",
+   "playerId": null,
+   "displayName": "Lucas Paquetá",
+   "answerText": "PAQUETA",
+   "normalizedAnswer": "PAQUETA",
+   "puzzleText": "QAUEATP",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Lucas Paquetá"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+    "publisher": "DFB Datencenter",
+    "club": "Lyon",
+    "matchId": "DFB-2337752",
+    "matchDate": "2022-04-07",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Lucas Paquetá",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-021",
+   "playerId": null,
+   "displayName": "Houssem Aouar",
+   "answerText": "AOUAR",
+   "normalizedAnswer": "AOUAR",
+   "puzzleText": "AARUO",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Houssem Aouar"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Lyon",
+    "matchId": "2026851",
+    "matchDate": "2019-02-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Houssem Aouar",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-022",
+   "playerId": null,
+   "displayName": "Amine Harit",
+   "answerText": "HARIT",
+   "normalizedAnswer": "HARIT",
+   "puzzleText": "RHITA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Amine Harit"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Marseille",
+    "matchId": "2050071",
+    "matchDate": "2026-09-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Amine Harit",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-023",
+   "playerId": "p1211-tc-leonardobalerdi",
+   "displayName": "Leonardo Balerdi",
+   "answerText": "BALERDI",
+   "normalizedAnswer": "BALERDI",
+   "puzzleText": "DIELRAB",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Leonardo Balerdi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+    "publisher": "DFB Datencenter",
+    "club": "Marseille",
+    "matchId": "DFB-2374203",
+    "matchDate": "2024-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Leonardo Balerdi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-024",
+   "playerId": "p1211-tc-juliandraxler",
+   "displayName": "Julian Draxler",
+   "answerText": "DRAXLER",
+   "normalizedAnswer": "DRAXLER",
+   "puzzleText": "ADLRERX",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Julian Draxler"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2348801",
+    "matchDate": "2022-10-05",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Julian Draxler",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-025",
+   "playerId": null,
+   "displayName": "Trincão",
+   "answerText": "TRINCAO",
+   "normalizedAnswer": "TRINCAO",
+   "puzzleText": "IRCANTO",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Francisco Trincão",
+    "Trincão"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sporting CP",
+    "matchId": "2041994",
+    "matchDate": "2024-11-26",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Francisco Trincão",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-026",
+   "playerId": "p1211-tc-manuelugarte",
+   "displayName": "Manuel Ugarte",
+   "answerText": "UGARTE",
+   "normalizedAnswer": "UGARTE",
+   "puzzleText": "AUGETR",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Manuel Ugarte"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Paris Saint-Germain",
+    "matchId": "2039110",
+    "matchDate": "2023-10-04",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Manuel Ugarte",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-027",
+   "playerId": null,
+   "displayName": "Galeno",
+   "answerText": "GALENO",
+   "normalizedAnswer": "GALENO",
+   "puzzleText": "OEGANL",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Galeno",
+    "Wenderson Galeno"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2039920",
+    "matchDate": "2024-02-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Galeno",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-028",
+   "playerId": "wd-Q26259982",
+   "displayName": "Matthijs de Ligt",
+   "answerText": "DE LIGT",
+   "normalizedAnswer": "DELIGT",
+   "puzzleText": "GETLDI",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": [
+    2,
+    4
+   ],
+   "acceptedAliases": [
+    "Matthijs de Ligt"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Ajax",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Matthijs de Ligt",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-029",
+   "playerId": "wd-Q22007007",
+   "displayName": "Emre Mor",
+   "answerText": "EMRE MOR",
+   "normalizedAnswer": "EMREMOR",
+   "puzzleText": "OEERMRM",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": [
+    4,
+    3
+   ],
+   "acceptedAliases": [
+    "Emre Mor"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Emre Mor",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": "Türk oyuncu; tam ad 7 harf."
+  },
+  {
+   "id": "p1211-ana-030",
+   "playerId": null,
+   "displayName": "Gonzalo Montiel",
+   "answerText": "MONTIEL",
+   "normalizedAnswer": "MONTIEL",
+   "puzzleText": "MTNIEOL",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Gonzalo Montiel"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Gonzalo Montiel",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-031",
+   "playerId": null,
+   "displayName": "Marcos Acuña",
+   "answerText": "ACUNA",
+   "normalizedAnswer": "ACUNA",
+   "puzzleText": "UACNA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marcos Acuña"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Marcos Acuña",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-032",
+   "playerId": null,
+   "displayName": "Rafa Mir",
+   "answerText": "RAFA MIR",
+   "normalizedAnswer": "RAFAMIR",
+   "puzzleText": "RMFRIAA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": [
+    4,
+    3
+   ],
+   "acceptedAliases": [
+    "Rafa Mir"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Rafa Mir",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-033",
+   "playerId": null,
+   "displayName": "Suso",
+   "answerText": "SUSO",
+   "normalizedAnswer": "SUSO",
+   "puzzleText": "SSOU",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 4,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jesús Joaquín Fernández",
+    "Suso"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Suso",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-034",
+   "playerId": "wd-Q194579",
+   "displayName": "Lucas Ocampos",
+   "answerText": "OCAMPOS",
+   "normalizedAnswer": "OCAMPOS",
+   "puzzleText": "AOOSCPM",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Lucas Ocampos"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Lucas Ocampos",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-035",
+   "playerId": null,
+   "displayName": "Erik Lamela",
+   "answerText": "LAMELA",
+   "normalizedAnswer": "LAMELA",
+   "puzzleText": "MLALEA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Erik Lamela"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Erik Lamela",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-036",
+   "playerId": null,
+   "displayName": "Luisão",
+   "answerText": "LUISAO",
+   "normalizedAnswer": "LUISAO",
+   "puzzleText": "UOISLA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Anderson Luís da Silva",
+    "Luisão"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Luisão",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-037",
+   "playerId": null,
+   "displayName": "Roman Bürki",
+   "answerText": "BURKI",
+   "normalizedAnswer": "BURKI",
+   "puzzleText": "IRUBK",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Roman Bürki"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Roman Bürki",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-038",
+   "playerId": null,
+   "displayName": "Julian Weigl",
+   "answerText": "WEIGL",
+   "normalizedAnswer": "WEIGL",
+   "puzzleText": "WGIEL",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Julian Weigl"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Julian Weigl",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-039",
+   "playerId": "wd-Q13780454",
+   "displayName": "Mario Lemina",
+   "answerText": "LEMINA",
+   "normalizedAnswer": "LEMINA",
+   "puzzleText": "IAMLEN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Mario Lemina"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "matchDate": "2026-10-13",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Mario Lemina",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-040",
+   "playerId": "wd-Q219884",
+   "displayName": "Stefan Savić",
+   "answerText": "SAVIC",
+   "normalizedAnswer": "SAVIC",
+   "puzzleText": "VSAIC",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Stefan Savić"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Atlético Madrid",
+    "matchId": "2027125",
+    "matchDate": "2020-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Stefan Savić",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-041",
+   "playerId": null,
+   "displayName": "Paul Onuachu",
+   "answerText": "ONUACHU",
+   "normalizedAnswer": "ONUACHU",
+   "puzzleText": "NUAOCHU",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Paul Onuachu"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+    "publisher": "UEFA",
+    "club": "Trabzonspor",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Paul Onuachu",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-042",
+   "playerId": null,
+   "displayName": "Fabio Miretti",
+   "answerText": "MIRETTI",
+   "normalizedAnswer": "MIRETTI",
+   "puzzleText": "IMTIRTE",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Fabio Miretti"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "matchDate": "2026-09-17",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Fabio Miretti",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-043",
+   "playerId": null,
+   "displayName": "Andrea Belotti",
+   "answerText": "BELOTTI",
+   "normalizedAnswer": "BELOTTI",
+   "puzzleText": "LOIBETT",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Andrea Belotti"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Benfica",
+    "matchId": "2044823",
+    "matchDate": "2025-03-05",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Andrea Belotti",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-044",
+   "playerId": "wd-Q19599124",
+   "displayName": "Benjamin Pavard",
+   "answerText": "PAVARD",
+   "normalizedAnswer": "PAVARD",
+   "puzzleText": "ADPRVA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Benjamin Pavard"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Inter",
+    "matchId": "2044466",
+    "matchDate": "2025-05-31",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Benjamin Pavard",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-045",
+   "playerId": null,
+   "displayName": "Blaise Matuidi",
+   "answerText": "MATUIDI",
+   "normalizedAnswer": "MATUIDI",
+   "puzzleText": "IIMTAUD",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Blaise Matuidi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Juventus",
+    "matchId": "2027155",
+    "matchDate": "2019-04-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Blaise Matuidi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-046",
+   "playerId": "wd-Q16236859",
+   "displayName": "Clément Lenglet",
+   "answerText": "LENGLET",
+   "normalizedAnswer": "LENGLET",
+   "puzzleText": "GLETELN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Clément Lenglet"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Barcelona",
+    "matchId": "2026851",
+    "matchDate": "2019-02-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Clément Lenglet",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-047",
+   "playerId": null,
+   "displayName": "Corentin Tolisso",
+   "answerText": "TOLISSO",
+   "normalizedAnswer": "TOLISSO",
+   "puzzleText": "IOSSOLT",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Corentin Tolisso"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+    "publisher": "DFB Datencenter",
+    "club": "Bayern Munich",
+    "matchId": "DFB-2302462",
+    "matchDate": "2020-08-23",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Corentin Tolisso",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-048",
+   "playerId": null,
+   "displayName": "Daniele De Rossi",
+   "answerText": "DE ROSSI",
+   "normalizedAnswer": "DEROSSI",
+   "puzzleText": "SROIEDS",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": [
+    2,
+    5
+   ],
+   "acceptedAliases": [
+    "Daniele De Rossi"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Roma",
+    "matchId": "2021705",
+    "matchDate": "2018-04-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Daniele De Rossi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-049",
+   "playerId": null,
+   "displayName": "Federico Dimarco",
+   "answerText": "DIMARCO",
+   "normalizedAnswer": "DIMARCO",
+   "puzzleText": "COMDIRA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Federico Dimarco"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Inter",
+    "matchId": "2037765",
+    "matchDate": "2023-06-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Federico Dimarco",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-050",
+   "playerId": null,
+   "displayName": "Fikayo Tomori",
+   "answerText": "TOMORI",
+   "normalizedAnswer": "TOMORI",
+   "puzzleText": "TMORIO",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Fikayo Tomori"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf",
+    "publisher": "UEFA",
+    "club": "AC Milan",
+    "matchId": "2044476",
+    "matchDate": "2025-02-12",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Fikayo Tomori",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-051",
+   "playerId": "wd-Q3195361",
+   "displayName": "Kepa",
+   "answerText": "KEPA",
+   "normalizedAnswer": "KEPA",
+   "puzzleText": "PKAE",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 4,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Kepa",
+    "Kepa Arrizabalaga"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Chelsea",
+    "matchId": "2036585",
+    "matchDate": "2023-02-15",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Kepa Arrizabalaga",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-052",
+   "playerId": null,
+   "displayName": "Divock Origi",
+   "answerText": "ORIGI",
+   "normalizedAnswer": "ORIGI",
+   "puzzleText": "IIGOR",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Divock Origi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Liverpool",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Divock Origi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-053",
+   "playerId": null,
+   "displayName": "Kostas Manolas",
+   "answerText": "MANOLAS",
+   "normalizedAnswer": "MANOLAS",
+   "puzzleText": "LAONAMS",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Kostas Manolas"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Roma",
+    "matchId": "2021705",
+    "matchDate": "2018-04-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Kostas Manolas",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-054",
+   "playerId": null,
+   "displayName": "Ademola Lookman",
+   "answerText": "LOOKMAN",
+   "normalizedAnswer": "LOOKMAN",
+   "puzzleText": "OOMKLAN",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Ademola Lookman"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Atlético Madrid",
+    "matchId": "2049608",
+    "matchDate": "2026-11-03",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Ademola Lookman",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-055",
+   "playerId": "wd-Q19392",
+   "displayName": "Éver Banega",
+   "answerText": "BANEGA",
+   "normalizedAnswer": "BANEGA",
+   "puzzleText": "GBNAEA",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Éver Banega"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Éver Banega",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-056",
+   "playerId": null,
+   "displayName": "Yacine Brahimi",
+   "answerText": "BRAHIMI",
+   "normalizedAnswer": "BRAHIMI",
+   "puzzleText": "HRBIAIM",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Yacine Brahimi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Yacine Brahimi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-057",
+   "playerId": null,
+   "displayName": "Layvin Kurzawa",
+   "answerText": "KURZAWA",
+   "normalizedAnswer": "KURZAWA",
+   "puzzleText": "UAKRWAZ",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 7,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Layvin Kurzawa"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+    "publisher": "DFB Datencenter",
+    "club": "Paris Saint-Germain",
+    "matchId": "DFB-2302462",
+    "matchDate": "2020-08-23",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Layvin Kurzawa",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-058",
+   "playerId": null,
+   "displayName": "Thomas Lemar",
+   "answerText": "LEMAR",
+   "normalizedAnswer": "LEMAR",
+   "puzzleText": "MAELR",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 5,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Thomas Lemar"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Atlético Madrid",
+    "matchId": "2027125",
+    "matchDate": "2020-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Thomas Lemar",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-059",
+   "playerId": null,
+   "displayName": "Sandro Tonali",
+   "answerText": "TONALI",
+   "normalizedAnswer": "TONALI",
+   "puzzleText": "AITONL",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Sandro Tonali"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Newcastle United",
+    "matchId": "2039110",
+    "matchDate": "2023-10-04",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Sandro Tonali",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-060",
+   "playerId": null,
+   "displayName": "Mykhailo Mudryk",
+   "answerText": "MUDRYK",
+   "normalizedAnswer": "MUDRYK",
+   "puzzleText": "KYRMUD",
+   "difficulty": "easy",
+   "timeLimitSec": 5,
+   "letterCount": 6,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Mykhailo Mudryk"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Chelsea",
+    "matchId": "2036585",
+    "matchDate": "2023-02-15",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Mykhailo Mudryk",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-061",
+   "playerId": null,
+   "displayName": "Thomas Müller",
+   "answerText": "THOMAS MÜLLER",
+   "normalizedAnswer": "THOMASMULLER",
+   "puzzleText": "MLOMSEAULTRH",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "Thomas Müller"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2024-25/spieltag/bayern-muenchen-paris-saint-germain-2388753",
+    "publisher": "DFB Datencenter",
+    "club": "Bayern Munich",
+    "matchId": "DFB-2388753",
+    "matchDate": "2024-11-26",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Thomas Müller",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Gerd Müller ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-062",
+   "playerId": null,
+   "displayName": "Kim Min-jae",
+   "answerText": "KIM MIN JAE",
+   "normalizedAnswer": "KIMMINJAE",
+   "puzzleText": "INAMKIMJE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    3,
+    3,
+    3
+   ],
+   "acceptedAliases": [
+    "Kim Min-jae",
+    "Min-Jae Kim",
+    "Minjae Kim"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2049608",
+    "matchDate": "2026-11-03",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Kim Min-jae",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-063",
+   "playerId": "wd-Q28531111",
+   "displayName": "Luis Díaz",
+   "answerText": "LUIS DÍAZ",
+   "normalizedAnswer": "LUISDIAZ",
+   "puzzleText": "IUZIDALS",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": [
+    4,
+    4
+   ],
+   "acceptedAliases": [
+    "Luis Díaz"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Liverpool",
+    "matchId": "2034586",
+    "matchDate": "2022-05-28",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Luis Díaz",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Yaygın soyad; tam ad."
+  },
+  {
+   "id": "p1211-ana-064",
+   "playerId": "wd-Q26517",
+   "displayName": "Luis Suárez",
+   "answerText": "LUIS SUÁREZ",
+   "normalizedAnswer": "LUISSUAREZ",
+   "puzzleText": "LEUURISSZA",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Luis Suárez"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Barcelona",
+    "matchId": "2026851",
+    "matchDate": "2019-02-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Luis Suárez",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Denis Suárez vb. nedeniyle tam ad. Kolombiyalı aynı adlı forvet (Luis Javier Suárez) var — not."
+  },
+  {
+   "id": "p1211-ana-065",
+   "playerId": "wd-Q210453",
+   "displayName": "Thiago Silva",
+   "answerText": "THIAGO SILVA",
+   "normalizedAnswer": "THIAGOSILVA",
+   "puzzleText": "ILGIAVTHSAO",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    6,
+    5
+   ],
+   "acceptedAliases": [
+    "Thiago Silva"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Thiago Silva",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-066",
+   "playerId": "wd-Q15521306",
+   "displayName": "Bernardo Silva",
+   "answerText": "BERNARDO SILVA",
+   "normalizedAnswer": "BERNARDOSILVA",
+   "puzzleText": "ROVASLANIERBD",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    8,
+    5
+   ],
+   "acceptedAliases": [
+    "Bernardo Silva"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Bernardo Silva",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-067",
+   "playerId": "wd-Q27049064",
+   "displayName": "João Félix",
+   "answerText": "JOÃO FÉLIX",
+   "normalizedAnswer": "JOAOFELIX",
+   "puzzleText": "AXJLOIFOE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "João Félix"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "publisher": "UEFA",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "matchDate": "2025-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "João Félix",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-068",
+   "playerId": "wd-Q196219",
+   "displayName": "Henrikh Mkhitaryan",
+   "answerText": "MKHITARYAN",
+   "normalizedAnswer": "MKHITARYAN",
+   "puzzleText": "KMAINHRAYT",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Henrikh Mkhitaryan"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Inter",
+    "matchId": "2044466",
+    "matchDate": "2025-05-31",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Henrikh Mkhitaryan",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-069",
+   "playerId": null,
+   "displayName": "Theo Hernández",
+   "answerText": "THEO HERNÁNDEZ",
+   "normalizedAnswer": "THEOHERNANDEZ",
+   "puzzleText": "EZOHENNERTHDA",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    4,
+    9
+   ],
+   "acceptedAliases": [
+    "Theo Hernández"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "publisher": "UEFA",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "matchDate": "2025-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Theo Hernández",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Lucas Hernández; tam ad zorunlu."
+  },
+  {
+   "id": "p1211-ana-070",
+   "playerId": "p1211-tc-jorginho",
+   "displayName": "Jorginho",
+   "answerText": "JORGINHO",
+   "normalizedAnswer": "JORGINHO",
+   "puzzleText": "OGIJOHRN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jorge Luiz Frello Filho",
+    "Jorginho"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Jorginho",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-071",
+   "playerId": null,
+   "displayName": "Paul Pogba",
+   "answerText": "PAUL POGBA",
+   "normalizedAnswer": "PAULPOGBA",
+   "puzzleText": "OGBAPLPAU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Paul Pogba"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Paul Pogba",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Ağabeyleri Florentin ve Mathias Pogba da futbolcu; tam ad."
+  },
+  {
+   "id": "p1211-ana-072",
+   "playerId": null,
+   "displayName": "Granit Xhaka",
+   "answerText": "GRANIT XHAKA",
+   "normalizedAnswer": "GRANITXHAKA",
+   "puzzleText": "AHGIKANXART",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    6,
+    5
+   ],
+   "acceptedAliases": [
+    "Granit Xhaka"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+    "publisher": "DFB Datencenter",
+    "club": "Arsenal",
+    "matchId": "DFB-2351486",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Granit Xhaka",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Ağabeyi Taulant Xhaka; tam ad."
+  },
+  {
+   "id": "p1211-ana-073",
+   "playerId": null,
+   "displayName": "Alphonso Davies",
+   "answerText": "ALPHONSO DAVIES",
+   "normalizedAnswer": "ALPHONSODAVIES",
+   "puzzleText": "HSAIOLEPNVSOAD",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 14,
+   "answerWordLengths": [
+    8,
+    6
+   ],
+   "acceptedAliases": [
+    "Alphonso Davies"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2037770",
+    "matchDate": "2023-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Alphonso Davies",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-074",
+   "playerId": null,
+   "displayName": "Leon Goretzka",
+   "answerText": "GORETZKA",
+   "normalizedAnswer": "GORETZKA",
+   "puzzleText": "RAKZOETG",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Leon Goretzka"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037770_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2037770",
+    "matchDate": "2023-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Leon Goretzka",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-075",
+   "playerId": null,
+   "displayName": "Jack Grealish",
+   "answerText": "GREALISH",
+   "normalizedAnswer": "GREALISH",
+   "puzzleText": "GEHASRIL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jack Grealish"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2037765",
+    "matchDate": "2023-06-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Jack Grealish",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-076",
+   "playerId": "wd-Q312157",
+   "displayName": "Raheem Sterling",
+   "answerText": "STERLING",
+   "normalizedAnswer": "STERLING",
+   "puzzleText": "GTLRSNIE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Raheem Sterling"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Raheem Sterling",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-077",
+   "playerId": "research-marcus-rashford-batch4",
+   "displayName": "Marcus Rashford",
+   "answerText": "RASHFORD",
+   "normalizedAnswer": "RASHFORD",
+   "puzzleText": "SFRDHROA",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marcus Rashford"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Marcus Rashford",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-078",
+   "playerId": null,
+   "displayName": "Kieran Trippier",
+   "answerText": "TRIPPIER",
+   "normalizedAnswer": "TRIPPIER",
+   "puzzleText": "TPPIREIR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Kieran Trippier"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Newcastle United",
+    "matchId": "2039110",
+    "matchDate": "2023-10-04",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Kieran Trippier",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-079",
+   "playerId": "p1211-tc-victorlindelof",
+   "displayName": "Victor Lindelöf",
+   "answerText": "LINDELÖF",
+   "normalizedAnswer": "LINDELOF",
+   "puzzleText": "LOILEFDN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Victor Lindelöf"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "UEFA-FR-2042124",
+    "matchDate": "2024-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Victor Lindelöf",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-080",
+   "playerId": "wd-Q2301910",
+   "displayName": "Michy Batshuayi",
+   "answerText": "BATSHUAYI",
+   "normalizedAnswer": "BATSHUAYI",
+   "puzzleText": "STAHBYIAU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Michy Batshuayi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Michy Batshuayi",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-081",
+   "playerId": null,
+   "displayName": "Davy Klaassen",
+   "answerText": "KLAASSEN",
+   "normalizedAnswer": "KLAASSEN",
+   "puzzleText": "LNAKSESA",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Davy Klaassen"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Ajax",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Davy Klaassen",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-082",
+   "playerId": null,
+   "displayName": "Presnel Kimpembe",
+   "answerText": "KIMPEMBE",
+   "normalizedAnswer": "KIMPEMBE",
+   "puzzleText": "EPMBMEKI",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Presnel Kimpembe"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18124/0/2302462",
+    "publisher": "DFB Datencenter",
+    "club": "Paris Saint-Germain",
+    "matchId": "DFB-2302462",
+    "matchDate": "2020-08-23",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Presnel Kimpembe",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-083",
+   "playerId": "p1211-tc-tanguyndombele",
+   "displayName": "Tanguy Ndombele",
+   "answerText": "NDOMBELE",
+   "normalizedAnswer": "NDOMBELE",
+   "puzzleText": "EOBELMDN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Tanguy Ndombele"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Lyon",
+    "matchId": "2026851",
+    "matchDate": "2019-02-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Tanguy Ndombele",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-084",
+   "playerId": "wd-Q151260",
+   "displayName": "Jérôme Boateng",
+   "answerText": "JÉRÔME BOATENG",
+   "normalizedAnswer": "JEROMEBOATENG",
+   "puzzleText": "MNBAOEEERGJOT",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    6,
+    7
+   ],
+   "acceptedAliases": [
+    "Jérôme Boateng"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+    "publisher": "DFB Datencenter",
+    "club": "Lyon",
+    "matchId": "DFB-2337752",
+    "matchDate": "2022-04-07",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Jérôme Boateng",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Kevin-Prince Boateng; tam ad."
+  },
+  {
+   "id": "p1211-ana-085",
+   "playerId": null,
+   "displayName": "Geoffrey Kondogbia",
+   "answerText": "KONDOGBIA",
+   "normalizedAnswer": "KONDOGBIA",
+   "puzzleText": "DBOIOKNAG",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Geoffrey Kondogbia"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+    "publisher": "DFB Datencenter",
+    "club": "Marseille",
+    "matchId": "DFB-2374203",
+    "matchDate": "2024-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Geoffrey Kondogbia",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-086",
+   "playerId": null,
+   "displayName": "Jordan Veretout",
+   "answerText": "VERETOUT",
+   "normalizedAnswer": "VERETOUT",
+   "puzzleText": "RTUOVETE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jordan Veretout"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+    "publisher": "DFB Datencenter",
+    "club": "Marseille",
+    "matchId": "DFB-2374203",
+    "matchDate": "2024-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Jordan Veretout",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-087",
+   "playerId": null,
+   "displayName": "Aaron Ramsdale",
+   "answerText": "RAMSDALE",
+   "normalizedAnswer": "RAMSDALE",
+   "puzzleText": "LMADRAES",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Aaron Ramsdale"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+    "publisher": "DFB Datencenter",
+    "club": "Arsenal",
+    "matchId": "DFB-2351486",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Aaron Ramsdale",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-088",
+   "playerId": null,
+   "displayName": "Takehiro Tomiyasu",
+   "answerText": "TOMIYASU",
+   "normalizedAnswer": "TOMIYASU",
+   "puzzleText": "TSYMOAIU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Takehiro Tomiyasu"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+    "publisher": "DFB Datencenter",
+    "club": "Arsenal",
+    "matchId": "DFB-2351486",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Takehiro Tomiyasu",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-089",
+   "playerId": "p1211-tc-oleksandrzinchenko",
+   "displayName": "Oleksandr Zinchenko",
+   "answerText": "ZINCHENKO",
+   "normalizedAnswer": "ZINCHENKO",
+   "puzzleText": "IEKNCZNHO",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Oleksandr Zinchenko"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester City",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Oleksandr Zinchenko",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-090",
+   "playerId": "p1211-tc-joaopalhinha",
+   "displayName": "João Palhinha",
+   "answerText": "PALHINHA",
+   "normalizedAnswer": "PALHINHA",
+   "puzzleText": "IPNALAHH",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "João Palhinha"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/personen/joao-palhinha/spieler",
+    "publisher": "DFB Datencenter",
+    "club": "Bayern Munich",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç",
+    "accessedAt": "2026-12-11",
+    "printedName": "João Palhinha",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-091",
+   "playerId": null,
+   "displayName": "Diogo Costa",
+   "answerText": "DIOGO COSTA",
+   "normalizedAnswer": "DIOGOCOSTA",
+   "puzzleText": "CGOOITAODS",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Diogo Costa"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2039920",
+    "matchDate": "2024-02-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Diogo Costa",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-092",
+   "playerId": null,
+   "displayName": "Steven Berghuis",
+   "answerText": "BERGHUIS",
+   "normalizedAnswer": "BERGHUIS",
+   "puzzleText": "BIGERUSH",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Steven Berghuis"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2032725_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Ajax",
+    "matchId": "2032725",
+    "matchDate": "2021-11-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Steven Berghuis",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-093",
+   "playerId": null,
+   "displayName": "Kaan Ayhan",
+   "answerText": "KAAN AYHAN",
+   "normalizedAnswer": "KAANAYHAN",
+   "puzzleText": "AAKNHAYAN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Kaan Ayhan"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Galatasaray",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kaan Ayhan",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-094",
+   "playerId": "wd-Q20688718",
+   "displayName": "Angeliño",
+   "answerText": "ANGELIÑO",
+   "normalizedAnswer": "ANGELINO",
+   "puzzleText": "NGNOIAEL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Angeliño",
+    "José Ángel Esmorís Tasende"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Galatasaray",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Angeliño",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-095",
+   "playerId": null,
+   "displayName": "Scott McTominay",
+   "answerText": "MCTOMINAY",
+   "normalizedAnswer": "MCTOMINAY",
+   "puzzleText": "YMNOACITM",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Scott McTominay"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Manchester United",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Scott McTominay",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-096",
+   "playerId": null,
+   "displayName": "Facundo Pellistri",
+   "answerText": "PELLISTRI",
+   "normalizedAnswer": "PELLISTRI",
+   "puzzleText": "EPLSLIIRT",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Facundo Pellistri"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Manchester United",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Facundo Pellistri",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-097",
+   "playerId": null,
+   "displayName": "Aaron Wan-Bissaka",
+   "answerText": "WAN-BISSAKA",
+   "normalizedAnswer": "WANBISSAKA",
+   "puzzleText": "AIAWKASSBN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    3,
+    7
+   ],
+   "acceptedAliases": [
+    "Aaron Wan-Bissaka"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+    "publisher": "DFB Datencenter",
+    "club": "Manchester United",
+    "matchId": "DFB-2364926",
+    "matchDate": "2023-11-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Aaron Wan-Bissaka",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-098",
+   "playerId": null,
+   "displayName": "Dominik Livaković",
+   "answerText": "LIVAKOVIĆ",
+   "normalizedAnswer": "LIVAKOVIC",
+   "puzzleText": "AICVOIVKL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Dominik Livaković"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Fenerbahçe",
+    "matchId": "UEFA-FR-2042124",
+    "matchDate": "2024-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Dominik Livaković",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-099",
+   "playerId": null,
+   "displayName": "Mert Müldür",
+   "answerText": "MERT MÜLDÜR",
+   "normalizedAnswer": "MERTMULDUR",
+   "puzzleText": "UDMETMURRL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Mert Müldür"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Fenerbahçe",
+    "matchId": "UEFA-FR-2042124",
+    "matchDate": "2024-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Mert Müldür",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-100",
+   "playerId": null,
+   "displayName": "Altay Bayındır",
+   "answerText": "ALTAY BAYINDIR",
+   "normalizedAnswer": "ALTAYBAYINDIR",
+   "puzzleText": "DNIBLATRAYIAY",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    5,
+    8
+   ],
+   "acceptedAliases": [
+    "Altay Bayındır"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Altay Bayındır",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-101",
+   "playerId": "r1210-route-ferdi-kadioglu",
+   "displayName": "Ferdi Kadıoğlu",
+   "answerText": "FERDİ KADIOĞLU",
+   "normalizedAnswer": "FERDIKADIOGLU",
+   "puzzleText": "IAEUDRFGDIOLK",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    5,
+    8
+   ],
+   "acceptedAliases": [
+    "Ferdi Kadıoğlu"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ferdi Kadıoğlu",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-102",
+   "playerId": null,
+   "displayName": "Serdar Aziz",
+   "answerText": "SERDAR AZİZ",
+   "normalizedAnswer": "SERDARAZIZ",
+   "puzzleText": "ZZRIAEDSAR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    6,
+    4
+   ],
+   "acceptedAliases": [
+    "Serdar Aziz"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Serdar Aziz",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-103",
+   "playerId": null,
+   "displayName": "Attila Szalai",
+   "answerText": "ATTILA SZALAI",
+   "normalizedAnswer": "ATTILASZALAI",
+   "puzzleText": "IZSLAAATTIAL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "Attila Szalai"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Attila Szalai",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": "Ádám Szalai ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-104",
+   "playerId": null,
+   "displayName": "İsmail Yüksek",
+   "answerText": "İSMAİL YÜKSEK",
+   "normalizedAnswer": "ISMAILYUKSEK",
+   "puzzleText": "LIKMKSIAYSEU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "İsmail Yüksek"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "İsmail Yüksek",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-105",
+   "playerId": null,
+   "displayName": "Enner Valencia",
+   "answerText": "ENNER VALENCIA",
+   "normalizedAnswer": "ENNERVALENCIA",
+   "puzzleText": "EANANENLCVEIR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 13,
+   "answerWordLengths": [
+    5,
+    8
+   ],
+   "acceptedAliases": [
+    "Enner Valencia"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Enner Valencia",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-106",
+   "playerId": null,
+   "displayName": "Diego Rossi",
+   "answerText": "DIEGO ROSSI",
+   "normalizedAnswer": "DIEGOROSSI",
+   "puzzleText": "ERGDISOSOI",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Diego Rossi"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Diego Rossi",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-107",
+   "playerId": null,
+   "displayName": "Marko Dmitrović",
+   "answerText": "DMITROVIĆ",
+   "normalizedAnswer": "DMITROVIC",
+   "puzzleText": "COMITRVID",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marko Dmitrović"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Marko Dmitrović",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-108",
+   "playerId": "wd-Q15214940",
+   "displayName": "Alex Telles",
+   "answerText": "ALEX TELLES",
+   "normalizedAnswer": "ALEXTELLES",
+   "puzzleText": "AELELSETLX",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Alex Telles"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Alex Telles",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-109",
+   "playerId": null,
+   "displayName": "Óliver Torres",
+   "answerText": "ÓLIVER TORRES",
+   "normalizedAnswer": "OLIVERTORRES",
+   "puzzleText": "RORSEVRTOELI",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "Óliver Torres"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Sevilla",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Óliver Torres",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-110",
+   "playerId": "research-jesus-navas-batch4",
+   "displayName": "Jesús Navas",
+   "answerText": "JESÚS NAVAS",
+   "normalizedAnswer": "JESUSNAVAS",
+   "puzzleText": "SSSANEUJAV",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Jesús Navas"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Jesús Navas",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-111",
+   "playerId": "wd-Q312534",
+   "displayName": "Kostas Mitroglou",
+   "answerText": "MITROGLOU",
+   "normalizedAnswer": "MITROGLOU",
+   "puzzleText": "OGRLTIOMU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Kostas Mitroglou"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kostas Mitroglou",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-112",
+   "playerId": null,
+   "displayName": "Raúl Jiménez",
+   "answerText": "RAÚL JIMÉNEZ",
+   "normalizedAnswer": "RAULJIMENEZ",
+   "puzzleText": "ZEENUAIJLRM",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    4,
+    7
+   ],
+   "acceptedAliases": [
+    "Raúl Jiménez"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Raúl Jiménez",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-113",
+   "playerId": null,
+   "displayName": "Łukasz Piszczek",
+   "answerText": "PISZCZEK",
+   "normalizedAnswer": "PISZCZEK",
+   "puzzleText": "EKISZPCZ",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Łukasz Piszczek"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Łukasz Piszczek",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-114",
+   "playerId": null,
+   "displayName": "Sokratis",
+   "answerText": "SOKRATIS",
+   "normalizedAnswer": "SOKRATIS",
+   "puzzleText": "KROAISTS",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Sokratis",
+    "Sokratis Papastathopoulos"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Sokratis",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-115",
+   "playerId": null,
+   "displayName": "Marcel Schmelzer",
+   "answerText": "SCHMELZER",
+   "normalizedAnswer": "SCHMELZER",
+   "puzzleText": "RCZEHMLSE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marcel Schmelzer"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Marcel Schmelzer",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-116",
+   "playerId": "research-raphael-guerreiro-batch4",
+   "displayName": "Raphaël Guerreiro",
+   "answerText": "GUERREIRO",
+   "normalizedAnswer": "GUERREIRO",
+   "puzzleText": "ERGUIEROR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Raphaël Guerreiro"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Borussia Dortmund",
+    "matchId": "2036585",
+    "matchDate": "2023-02-15",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Raphaël Guerreiro",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-117",
+   "playerId": null,
+   "displayName": "André Schürrle",
+   "answerText": "SCHÜRRLE",
+   "normalizedAnswer": "SCHURRLE",
+   "puzzleText": "UESRHLRC",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "André Schürrle"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2016-2017/achtelfinale/benfica-lissabon-borussia-dortmund-2245896",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2245896",
+    "matchDate": "2017-02-14",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "André Schürrle",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-118",
+   "playerId": null,
+   "displayName": "Yusuf Yazıcı",
+   "answerText": "YUSUF YAZICI",
+   "normalizedAnswer": "YUSUFYAZICI",
+   "puzzleText": "ZUIYSUYACIF",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    5,
+    6
+   ],
+   "acceptedAliases": [
+    "Yusuf Yazıcı"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Yusuf Yazıcı",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-119",
+   "playerId": null,
+   "displayName": "Maxi Gómez",
+   "answerText": "MAXI GÓMEZ",
+   "normalizedAnswer": "MAXIGOMEZ",
+   "puzzleText": "AEZIXMGMO",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Maxi Gómez"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Maxi Gómez",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-120",
+   "playerId": null,
+   "displayName": "Umut Bozok",
+   "answerText": "UMUT BOZOK",
+   "normalizedAnswer": "UMUTBOZOK",
+   "puzzleText": "UKUTOOZBM",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Umut Bozok"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Umut Bozok",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-121",
+   "playerId": null,
+   "displayName": "Anastasios Bakasetas",
+   "answerText": "BAKASETAS",
+   "normalizedAnswer": "BAKASETAS",
+   "puzzleText": "ESASTAAKB",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Anastasios Bakasetas"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Anastasios Bakasetas",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-122",
+   "playerId": null,
+   "displayName": "Naci Ünüvar",
+   "answerText": "NACİ ÜNÜVAR",
+   "normalizedAnswer": "NACIUNUVAR",
+   "puzzleText": "UNICAUAVRN",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Naci Ünüvar"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Naci Ünüvar",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-123",
+   "playerId": null,
+   "displayName": "Onur Bulut",
+   "answerText": "ONUR BULUT",
+   "normalizedAnswer": "ONURBULUT",
+   "puzzleText": "RBOUULTNU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Onur Bulut"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/2024-2025/matchday/2388919",
+    "publisher": "DFB Datencenter",
+    "club": "Beşiktaş",
+    "matchId": "DFB-2388919",
+    "matchDate": "2024-10-03",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Onur Bulut",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-124",
+   "playerId": null,
+   "displayName": "Gabriel Sara",
+   "answerText": "GABRIEL SARA",
+   "normalizedAnswer": "GABRIELSARA",
+   "puzzleText": "AERASRGIBAL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    7,
+    4
+   ],
+   "acceptedAliases": [
+    "Gabriel Sara"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "matchDate": "2026-10-13",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Gabriel Sara",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-125",
+   "playerId": null,
+   "displayName": "Lesley Ugochukwu",
+   "answerText": "UGOCHUKWU",
+   "normalizedAnswer": "UGOCHUKWU",
+   "puzzleText": "KGUOCHWUU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Lesley Ugochukwu"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049576_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Galatasaray",
+    "matchId": "2049576",
+    "matchDate": "2026-10-13",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Lesley Ugochukwu",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-126",
+   "playerId": null,
+   "displayName": "Deniz Gül",
+   "answerText": "DENİZ GÜL",
+   "normalizedAnswer": "DENIZGUL",
+   "puzzleText": "LZDNGEIU",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": [
+    5,
+    3
+   ],
+   "acceptedAliases": [
+    "Deniz Gül"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+    "publisher": "UEFA",
+    "club": "Galatasaray",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UCL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Deniz Gül",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-127",
+   "playerId": null,
+   "displayName": "Umut Nayir",
+   "answerText": "UMUT NAYİR",
+   "normalizedAnswer": "UMUTNAYIR",
+   "puzzleText": "YUMURNATI",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Umut Nayir"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+    "publisher": "UEFA",
+    "club": "Trabzonspor",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Umut Nayir",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-128",
+   "playerId": null,
+   "displayName": "Doğan Alemdar",
+   "answerText": "DOĞAN ALEMDAR",
+   "normalizedAnswer": "DOGANALEMDAR",
+   "puzzleText": "MALADNOAGDRE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    5,
+    7
+   ],
+   "acceptedAliases": [
+    "Doğan Alemdar"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Doğan Alemdar",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-129",
+   "playerId": null,
+   "displayName": "Taylan Bulut",
+   "answerText": "TAYLAN BULUT",
+   "normalizedAnswer": "TAYLANBULUT",
+   "puzzleText": "LBTAUYAUTNL",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 11,
+   "answerWordLengths": [
+    6,
+    5
+   ],
+   "acceptedAliases": [
+    "Taylan Bulut"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Taylan Bulut",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-130",
+   "playerId": null,
+   "displayName": "Ümit Akdağ",
+   "answerText": "ÜMİT AKDAĞ",
+   "normalizedAnswer": "UMITAKDAG",
+   "puzzleText": "MIUAATDGK",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Ümit Akdağ"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ümit Akdağ",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-131",
+   "playerId": null,
+   "displayName": "Yasin Özcan",
+   "answerText": "YASİN ÖZCAN",
+   "normalizedAnswer": "YASINOZCAN",
+   "puzzleText": "AAZOISCNNY",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Yasin Özcan"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Yasin Özcan",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-132",
+   "playerId": null,
+   "displayName": "Kartal Yılmaz",
+   "answerText": "KARTAL YILMAZ",
+   "normalizedAnswer": "KARTALYILMAZ",
+   "puzzleText": "LATMILKZAAYR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "Kartal Yılmaz"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kartal Yılmaz",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-133",
+   "playerId": null,
+   "displayName": "Alex Sandro",
+   "answerText": "ALEX SANDRO",
+   "normalizedAnswer": "ALEXSANDRO",
+   "puzzleText": "XEADASLRON",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Alex Sandro"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Juventus",
+    "matchId": "2027155",
+    "matchDate": "2019-04-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Alex Sandro",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-134",
+   "playerId": "wd-Q1378371",
+   "displayName": "Alessandro Florenzi",
+   "answerText": "FLORENZI",
+   "normalizedAnswer": "FLORENZI",
+   "puzzleText": "FIZORNLE",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Alessandro Florenzi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2018/2021705_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Roma",
+    "matchId": "2021705",
+    "matchDate": "2018-04-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Alessandro Florenzi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-135",
+   "playerId": null,
+   "displayName": "Dani Carvajal",
+   "answerText": "CARVAJAL",
+   "normalizedAnswer": "CARVAJAL",
+   "puzzleText": "AJACLAVR",
+   "difficulty": "medium",
+   "timeLimitSec": 10,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Dani Carvajal"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Real Madrid",
+    "matchId": "2034586",
+    "matchDate": "2022-05-28",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Dani Carvajal",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-136",
+   "playerId": null,
+   "displayName": "Jens Stryger Larsen",
+   "answerText": "STRYGER LARSEN",
+   "normalizedAnswer": "STRYGERLARSEN",
+   "puzzleText": "GYRRTARESSNEL",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    7,
+    6
+   ],
+   "acceptedAliases": [
+    "Jens Stryger Larsen"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Jens Stryger Larsen",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-137",
+   "playerId": null,
+   "displayName": "Abdülkadir Ömür",
+   "answerText": "ABDÜLKADİR ÖMÜR",
+   "normalizedAnswer": "ABDULKADIROMUR",
+   "puzzleText": "UKBOMRLAAUDRDI",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 14,
+   "answerWordLengths": [
+    10,
+    4
+   ],
+   "acceptedAliases": [
+    "Abdülkadir Ömür"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+    "publisher": "DFB Datencenter",
+    "club": "Trabzonspor",
+    "matchId": "DFB-2348902",
+    "matchDate": "2022-10-06",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Abdülkadir Ömür",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-138",
+   "playerId": null,
+   "displayName": "Ersin Destanoğlu",
+   "answerText": "ERSİN DESTANOĞLU",
+   "normalizedAnswer": "ERSINDESTANOGLU",
+   "puzzleText": "LTOIEAUSDERNGSN",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    5,
+    10
+   ],
+   "acceptedAliases": [
+    "Ersin Destanoğlu"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/2024-2025/matchday/2388919",
+    "publisher": "DFB Datencenter",
+    "club": "Beşiktaş",
+    "matchId": "DFB-2388919",
+    "matchDate": "2024-10-03",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ersin Destanoğlu",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-139",
+   "playerId": "wd-Q14602686",
+   "displayName": "Gabriel Paulista",
+   "answerText": "GABRIEL PAULISTA",
+   "normalizedAnswer": "GABRIELPAULISTA",
+   "puzzleText": "SBUATEAIAPGIRLL",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    7,
+    8
+   ],
+   "acceptedAliases": [
+    "Gabriel Paulista"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042089_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": "2042089",
+    "matchDate": "2024-09-26",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Gabriel Paulista",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-140",
+   "playerId": null,
+   "displayName": "Mustafa Eskihellaç",
+   "answerText": "MUSTAFA ESKİHELLAÇ",
+   "normalizedAnswer": "MUSTAFAESKIHELLAC",
+   "puzzleText": "MKESASLACEAFTIHLU",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 17,
+   "answerWordLengths": [
+    7,
+    10
+   ],
+   "acceptedAliases": [
+    "Mustafa Eskihellaç"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+    "publisher": "UEFA",
+    "club": "Trabzonspor",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Mustafa Eskihellaç",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-141",
+   "playerId": null,
+   "displayName": "Ahmet Bircan",
+   "answerText": "AHMET BİRCAN",
+   "normalizedAnswer": "AHMETBIRCAN",
+   "puzzleText": "HIRTMNAEABC",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": [
+    5,
+    6
+   ],
+   "acceptedAliases": [
+    "Ahmet Bircan"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ahmet Bircan",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-142",
+   "playerId": null,
+   "displayName": "Ruslan Malinovskyi",
+   "answerText": "MALINOVSKYI",
+   "normalizedAnswer": "MALINOVSKYI",
+   "puzzleText": "OVNKIYAMLIS",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Ruslan Malinovskyi"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+    "publisher": "UEFA",
+    "club": "Trabzonspor",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27 (eleme maçları; sayfa başlığı Trabzonspor, navigasyon bağlantıları Fenerbahçe — sayfa hatası notu), MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ruslan Malinovskyi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-143",
+   "playerId": null,
+   "displayName": "Kazımcan Karataş",
+   "answerText": "KAZIMCAN KARATAŞ",
+   "normalizedAnswer": "KAZIMCANKARATAS",
+   "puzzleText": "TRAAISCKNAAMZKA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    8,
+    7
+   ],
+   "acceptedAliases": [
+    "Kazımcan Karataş"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+    "publisher": "DFB Datencenter",
+    "club": "Galatasaray",
+    "matchId": "DFB-2364894",
+    "matchDate": "2023-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kazımcan Karataş",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-144",
+   "playerId": null,
+   "displayName": "Mert Hakan Yandaş",
+   "answerText": "MERT HAKAN YANDAŞ",
+   "normalizedAnswer": "MERTHAKANYANDAS",
+   "puzzleText": "YKAARHNNSDMTEAA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    4,
+    5,
+    6
+   ],
+   "acceptedAliases": [
+    "Mert Hakan Yandaş"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": true,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Mert Hakan Yandaş",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-145",
+   "playerId": null,
+   "displayName": "Bright Osayi-Samuel",
+   "answerText": "OSAYI-SAMUEL",
+   "normalizedAnswer": "OSAYISAMUEL",
+   "puzzleText": "YULEOAASIMS",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": [
+    5,
+    6
+   ],
+   "acceptedAliases": [
+    "Bright Osayi-Samuel"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/uefacup/2025/2042124_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Fenerbahçe",
+    "matchId": "UEFA-FR-2042124",
+    "matchDate": "2024-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Bright Osayi-Samuel",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-146",
+   "playerId": null,
+   "displayName": "Jayden Oosterwolde",
+   "answerText": "OOSTERWOLDE",
+   "normalizedAnswer": "OOSTERWOLDE",
+   "puzzleText": "DTERSOOOWLE",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Jayden Oosterwolde"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Jayden Oosterwolde",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-147",
+   "playerId": null,
+   "displayName": "Odisseas Vlachodimos",
+   "answerText": "VLACHODIMOS",
+   "normalizedAnswer": "VLACHODIMOS",
+   "puzzleText": "LCOIOVAMDSH",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Odisseas Vlachodimos"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-h/2348801",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2348801",
+    "matchDate": "2022-10-05",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Odisseas Vlachodimos",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-148",
+   "playerId": null,
+   "displayName": "Casper Tengstedt",
+   "answerText": "TENGSTEDT",
+   "normalizedAnswer": "TENGSTEDT",
+   "puzzleText": "ESTEGTNTD",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Casper Tengstedt"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203",
+    "publisher": "DFB Datencenter",
+    "club": "Benfica",
+    "matchId": "DFB-2374203",
+    "matchDate": "2024-04-11",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Casper Tengstedt",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-149",
+   "playerId": null,
+   "displayName": "Samu Omorodion",
+   "answerText": "OMORODION",
+   "normalizedAnswer": "OMORODION",
+   "puzzleText": "MONOOODRI",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Samu Aghehowa",
+    "Samu Omorodion"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/europa-league/2024-2025/3/fc-porto-tsg-hoffenheim-2388933",
+    "publisher": "DFB Datencenter",
+    "club": "Porto",
+    "matchId": "DFB-2388933",
+    "matchDate": "2024-10-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Samu Omorodion",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Oyuncu 2025'te soyadını Aghehowa olarak kullanmaya başladı; kaynak (2024) Omorodion basıyor. Kabul edilen takma ad eklendi."
+  },
+  {
+   "id": "p1211-ana-150",
+   "playerId": null,
+   "displayName": "Marin Pongračić",
+   "answerText": "PONGRAČIĆ",
+   "normalizedAnswer": "PONGRACIC",
+   "puzzleText": "NACCIOPRG",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Marin Pongračić"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2335259",
+    "matchDate": "2021-10-19",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Marin Pongračić",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-151",
+   "playerId": "wd-Q294806",
+   "displayName": "César Azpilicueta",
+   "answerText": "AZPILICUETA",
+   "normalizedAnswer": "AZPILICUETA",
+   "puzzleText": "IUTLPCIAEZA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 11,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "César Azpilicueta"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2021/2029498_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Chelsea",
+    "matchId": "2029498",
+    "matchDate": "2021-05-29",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "César Azpilicueta",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-152",
+   "playerId": "uzat-1128-andreas-christensen",
+   "displayName": "Andreas Christensen",
+   "answerText": "ANDREAS CHRISTENSEN",
+   "normalizedAnswer": "ANDREASCHRISTENSEN",
+   "puzzleText": "ACTHSEENNINSSAREDR",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 18,
+   "answerWordLengths": [
+    7,
+    11
+   ],
+   "acceptedAliases": [
+    "Andreas Christensen"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049561_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Barcelona",
+    "matchId": "2049561",
+    "matchDate": "2026-09-09",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Andreas Christensen",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-153",
+   "playerId": null,
+   "displayName": "Antonio Valencia",
+   "answerText": "ANTONIO VALENCIA",
+   "normalizedAnswer": "ANTONIOVALENCIA",
+   "puzzleText": "ALOCAANEVNONITI",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    7,
+    8
+   ],
+   "acceptedAliases": [
+    "Antonio Valencia"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Antonio Valencia",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-154",
+   "playerId": null,
+   "displayName": "Lorenzo Pellegrini",
+   "answerText": "LORENZO PELLEGRINI",
+   "normalizedAnswer": "LORENZOPELLEGRINI",
+   "puzzleText": "PRIZGEINLNLREOLEO",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 17,
+   "answerWordLengths": [
+    7,
+    10
+   ],
+   "acceptedAliases": [
+    "Lorenzo Pellegrini"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2022/2033451_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Roma",
+    "matchId": "2033451",
+    "matchDate": "2022-05-25",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Lorenzo Pellegrini",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-155",
+   "playerId": "wd-Q5370912",
+   "displayName": "Emerson Palmieri",
+   "answerText": "EMERSON PALMIERI",
+   "normalizedAnswer": "EMERSONPALMIERI",
+   "puzzleText": "EOLSIMEPERANMRI",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    7,
+    8
+   ],
+   "acceptedAliases": [
+    "Emerson Palmieri"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Marseille",
+    "matchId": "2050071",
+    "matchDate": "2026-09-17",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Emerson Palmieri",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-156",
+   "playerId": "wd-Q18924954",
+   "displayName": "Lucas Hernández",
+   "answerText": "LUCAS HERNÁNDEZ",
+   "normalizedAnswer": "LUCASHERNANDEZ",
+   "puzzleText": "AENCDRLNUESZHA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 14,
+   "answerWordLengths": [
+    5,
+    9
+   ],
+   "acceptedAliases": [
+    "Lucas Hernández"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044466_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Paris Saint-Germain",
+    "matchId": "2044466",
+    "matchDate": "2025-05-31",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Lucas Hernández",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Theo Hernández; tam ad."
+  },
+  {
+   "id": "p1211-ana-157",
+   "playerId": "r1210-tc-frenkie-de-jong",
+   "displayName": "Frenkie de Jong",
+   "answerText": "FRENKIE DE JONG",
+   "normalizedAnswer": "FRENKIEDEJONG",
+   "puzzleText": "DGKEFIORENENJ",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    7,
+    2,
+    4
+   ],
+   "acceptedAliases": [
+    "Frenkie de Jong"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027155_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Ajax",
+    "matchId": "2027155",
+    "matchDate": "2019-04-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Frenkie de Jong",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Luuk de Jong ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-158",
+   "playerId": null,
+   "displayName": "Thorgan Hazard",
+   "answerText": "THORGAN HAZARD",
+   "normalizedAnswer": "THORGANHAZARD",
+   "puzzleText": "HHGANRTAARZOD",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    7,
+    6
+   ],
+   "acceptedAliases": [
+    "Thorgan Hazard"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259",
+    "publisher": "DFB Datencenter",
+    "club": "Borussia Dortmund",
+    "matchId": "DFB-2335259",
+    "matchDate": "2021-10-19",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Thorgan Hazard",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Eden Hazard havuzda; tam ad."
+  },
+  {
+   "id": "p1211-ana-159",
+   "playerId": null,
+   "displayName": "Kenny Tete",
+   "answerText": "KENNY TETE",
+   "normalizedAnswer": "KENNYTETE",
+   "puzzleText": "TETNEYNEK",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": [
+    5,
+    4
+   ],
+   "acceptedAliases": [
+    "Kenny Tete"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/halbfinale/olympique-lyon-bayern-muenchen-2302465",
+    "publisher": "DFB Datencenter",
+    "club": "Lyon",
+    "matchId": "DFB-2302465",
+    "matchDate": "2020-08-19",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kenny Tete",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Tetê (Brezilyalı kanat) ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-160",
+   "playerId": null,
+   "displayName": "Alan Varela",
+   "answerText": "ALAN VARELA",
+   "normalizedAnswer": "ALANVARELA",
+   "puzzleText": "VNAARLLAAE",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Alan Varela"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039920_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2039920",
+    "matchDate": "2024-02-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Alan Varela",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-161",
+   "playerId": "p1211-tc-tiagodjalo",
+   "displayName": "Tiago Djaló",
+   "answerText": "TIAGO DJALÓ",
+   "normalizedAnswer": "TIAGODJALO",
+   "puzzleText": "LDOGIJAOTA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Tiago Djaló"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": "2050071",
+    "matchDate": "2026-09-17",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-10",
+    "printedName": "Tiago Djaló",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-162",
+   "playerId": null,
+   "displayName": "Léo Dubois",
+   "answerText": "LÉO DUBOIS",
+   "normalizedAnswer": "LEODUBOIS",
+   "puzzleText": "BOUEODILS",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": [
+    3,
+    6
+   ],
+   "acceptedAliases": [
+    "Léo Dubois"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2026851_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Lyon",
+    "matchId": "2026851",
+    "matchDate": "2019-02-19",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Léo Dubois",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-163",
+   "playerId": null,
+   "displayName": "Joan Jordán",
+   "answerText": "JOAN JORDÁN",
+   "normalizedAnswer": "JOANJORDAN",
+   "puzzleText": "JDNAOJNORA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Joan Jordán"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Joan Jordán",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-164",
+   "playerId": null,
+   "displayName": "Joshua King",
+   "answerText": "JOSHUA KING",
+   "normalizedAnswer": "JOSHUAKING",
+   "puzzleText": "JOAGSKIUHN",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    6,
+    4
+   ],
+   "acceptedAliases": [
+    "Joshua King"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223",
+    "publisher": "Sevilla FC (kulüp)",
+    "club": "Fenerbahçe",
+    "matchId": "SFC-2023-03-16",
+    "matchDate": "2023-03-16",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Joshua King",
+    "sourceType": "official_club"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-165",
+   "playerId": "p1211-tc-ericmaximchoupomoting",
+   "displayName": "Eric Maxim Choupo-Moting",
+   "answerText": "CHOUPO-MOTING",
+   "normalizedAnswer": "CHOUPOMOTING",
+   "puzzleText": "POOONUMTCHGI",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 12,
+   "answerWordLengths": [
+    6,
+    6
+   ],
+   "acceptedAliases": [
+    "Eric Maxim Choupo-Moting"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/datencenter/champions-league/2023-24/3/galatasaray-istanbul-bayern-muenchen-2364894",
+    "publisher": "DFB Datencenter",
+    "club": "Bayern Munich",
+    "matchId": "DFB-2364894",
+    "matchDate": "2023-10-24",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Eric Maxim Choupo-Moting",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-166",
+   "playerId": null,
+   "displayName": "Gonçalo Inácio",
+   "answerText": "GONÇALO INÁCIO",
+   "normalizedAnswer": "GONCALOINACIO",
+   "puzzleText": "COIANLGNICOAO",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    7,
+    6
+   ],
+   "acceptedAliases": [
+    "Gonçalo Inácio"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://uefa.com/newsfiles/UCL/2025/2041994_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sporting CP",
+    "matchId": "2041994",
+    "matchDate": "2024-11-26",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Gonçalo Inácio",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-167",
+   "playerId": null,
+   "displayName": "Ricardo Esgaio",
+   "answerText": "RICARDO ESGAIO",
+   "normalizedAnswer": "RICARDOESGAIO",
+   "puzzleText": "SGIRDEAAOIRCO",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    7,
+    6
+   ],
+   "acceptedAliases": [
+    "Ricardo Esgaio"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/round-of-sixteen/2351486",
+    "publisher": "DFB Datencenter",
+    "club": "Sporting CP",
+    "matchId": "DFB-2351486",
+    "matchDate": "2023-03-16",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-11",
+    "printedName": "Ricardo Esgaio",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-168",
+   "playerId": "uzat-1128-hector-herrera",
+   "displayName": "Héctor Herrera",
+   "answerText": "HÉCTOR HERRERA",
+   "normalizedAnswer": "HECTORHERRERA",
+   "puzzleText": "RROECRHRAEEHT",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 13,
+   "answerWordLengths": [
+    6,
+    7
+   ],
+   "acceptedAliases": [
+    "Héctor Herrera"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Porto",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Héctor Herrera",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Ander Herrera ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-169",
+   "playerId": "p1211-tc-anderherrera",
+   "displayName": "Ander Herrera",
+   "answerText": "ANDER HERRERA",
+   "normalizedAnswer": "ANDERHERRERA",
+   "puzzleText": "ENERRRAREADH",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 12,
+   "answerWordLengths": [
+    5,
+    7
+   ],
+   "acceptedAliases": [
+    "Ander Herrera"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Ander Herrera",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Héctor Herrera ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-170",
+   "playerId": null,
+   "displayName": "Karl Toko Ekambi",
+   "answerText": "TOKO EKAMBI",
+   "normalizedAnswer": "TOKOEKAMBI",
+   "puzzleText": "MKETKBIOOA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    6
+   ],
+   "acceptedAliases": [
+    "Karl Toko Ekambi"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://datencenter.dfb.de/en/data-center/europa-league/18488/quarter-final/2337752",
+    "publisher": "DFB Datencenter",
+    "club": "Lyon",
+    "matchId": "DFB-2337752",
+    "matchDate": "2022-04-07",
+    "participation": "oyuna girdi",
+    "accessedAt": "2026-12-11",
+    "printedName": "Karl Toko Ekambi",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-171",
+   "playerId": null,
+   "displayName": "Randal Kolo Muani",
+   "answerText": "KOLO MUANI",
+   "normalizedAnswer": "KOLOMUANI",
+   "puzzleText": "LUOOAMKIN",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Randal Kolo Muani"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Paris Saint-Germain",
+    "matchId": "2039110",
+    "matchDate": "2023-10-04",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Randal Kolo Muani",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-172",
+   "playerId": null,
+   "displayName": "Duje Ćaleta-Car",
+   "answerText": "ĆALETA-CAR",
+   "normalizedAnswer": "CALETACAR",
+   "puzzleText": "ERACATLAC",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": [
+    6,
+    3
+   ],
+   "acceptedAliases": [
+    "Duje Ćaleta-Car"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/news/0274-1504f35f5360-9087ce3351b9-1000--highlights-report-feyenoord-edge-thriller/",
+    "publisher": "UEFA",
+    "club": "Marseille",
+    "matchId": "UEFA-article-FEY-OM-2022",
+    "matchDate": "2022-04-28",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Duje Ćaleta-Car",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-173",
+   "playerId": null,
+   "displayName": "Šime Vrsaljko",
+   "answerText": "VRSALJKO",
+   "normalizedAnswer": "VRSALJKO",
+   "puzzleText": "LAOSKVJR",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Šime Vrsaljko"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2020/2027125_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Atlético Madrid",
+    "matchId": "2027125",
+    "matchDate": "2020-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Šime Vrsaljko",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-174",
+   "playerId": null,
+   "displayName": "Josip Stanišić",
+   "answerText": "STANIŠIĆ",
+   "normalizedAnswer": "STANISIC",
+   "puzzleText": "NCSASIIT",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 8,
+   "answerWordLengths": null,
+   "acceptedAliases": [
+    "Josip Stanišić"
+   ],
+   "fullNameRequired": false,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Bayern Munich",
+    "matchId": "2049608",
+    "matchDate": "2026-11-03",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Josip Stanišić",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-175",
+   "playerId": null,
+   "displayName": "Strahinja Pavlović",
+   "answerText": "STRAHINJA PAVLOVIĆ",
+   "normalizedAnswer": "STRAHINJAPAVLOVIC",
+   "puzzleText": "PAINOALATHCVVJRIS",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 17,
+   "answerWordLengths": [
+    9,
+    8
+   ],
+   "acceptedAliases": [
+    "Strahinja Pavlović"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf",
+    "publisher": "UEFA",
+    "club": "AC Milan",
+    "matchId": "2044484",
+    "matchDate": "2025-02-18",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Strahinja Pavlović",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-176",
+   "playerId": null,
+   "displayName": "Kassoum Ouattara",
+   "answerText": "KASSOUM OUATTARA",
+   "normalizedAnswer": "KASSOUMOUATTARA",
+   "puzzleText": "UUSAMOTAOTASRAK",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 15,
+   "answerWordLengths": [
+    7,
+    8
+   ],
+   "acceptedAliases": [
+    "Kassoum Ouattara"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+    "publisher": "UEFA",
+    "club": "Beşiktaş",
+    "matchId": null,
+    "matchDate": null,
+    "participation": "resmî istatistikte en az bir maç (UEL 2026/27, MP>0)",
+    "accessedAt": "2026-12-11",
+    "printedName": "Kassoum Ouattara",
+    "sourceType": "official"
+   },
+   "ambiguityNote": null
+  },
+  {
+   "id": "p1211-ana-177",
+   "playerId": "wd-Q313911",
+   "displayName": "Luuk de Jong",
+   "answerText": "LUUK DE JONG",
+   "normalizedAnswer": "LUUKDEJONG",
+   "puzzleText": "UNELGKUOJD",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    4,
+    2,
+    4
+   ],
+   "acceptedAliases": [
+    "Luuk de Jong"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2020/2030143_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Sevilla",
+    "matchId": "2030143",
+    "matchDate": "2020-08-21",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Luuk de Jong",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Frenkie de Jong ile karışmasın diye tam ad."
+  },
+  {
+   "id": "p1211-ana-178",
+   "playerId": "wd-Q128912",
+   "displayName": "Daley Blind",
+   "answerText": "DALEY BLIND",
+   "normalizedAnswer": "DALEYBLIND",
+   "puzzleText": "IDLDELAYNB",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "Daley Blind"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/uefacup/2017/2019702_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Manchester United",
+    "matchId": "2019702",
+    "matchDate": "2017-05-24",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Daley Blind",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Babası Danny Blind; tam ad."
+  },
+  {
+   "id": "p1211-ana-179",
+   "playerId": null,
+   "displayName": "Joël Matip",
+   "answerText": "JOËL MATIP",
+   "normalizedAnswer": "JOELMATIP",
+   "puzzleText": "AOIPEJMLT",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 9,
+   "answerWordLengths": [
+    4,
+    5
+   ],
+   "acceptedAliases": [
+    "Joël Matip"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2019/2027156_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Liverpool",
+    "matchId": "2027156",
+    "matchDate": "2019-04-17",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "Joël Matip",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kardeşi Marvin Matip; tam ad."
+  },
+  {
+   "id": "p1211-ana-180",
+   "playerId": "wd-Q19116103",
+   "displayName": "André Onana",
+   "answerText": "ANDRÉ ONANA",
+   "normalizedAnswer": "ANDREONANA",
+   "puzzleText": "NROEAANNDA",
+   "difficulty": "hard",
+   "timeLimitSec": 20,
+   "letterCount": 10,
+   "answerWordLengths": [
+    5,
+    5
+   ],
+   "acceptedAliases": [
+    "André Onana"
+   ],
+   "fullNameRequired": true,
+   "turkeyLinked": false,
+   "recentEra": true,
+   "identityEvidence": {
+    "url": "https://www.uefa.com/newsfiles/UCL/2023/2037765_FR.pdf",
+    "publisher": "UEFA",
+    "club": "Inter",
+    "matchId": "2037765",
+    "matchDate": "2023-06-10",
+    "participation": "ilk 11",
+    "accessedAt": "2026-12-10",
+    "printedName": "André Onana",
+    "sourceType": "official"
+   },
+   "ambiguityNote": "Kuzeni Jean Onana da futbolcu; tam ad."
+  }
+ ],
+ "needsReview": [],
+ "limitations": [
+  "Kimlik: her oyuncu açılan resmî maç kadrosu/kadro sayfasında tam adıyla görünüyor (identityEvidence.printedName).",
+  "Zorluk: kolay ≤7 harf + tanınırlık; orta/zor uzunluk ve tanınırlık editör kararı.",
+  "puzzleText harfleri normalizedAnswer ile birebir aynı (boşluksuz)."
+ ]
+}

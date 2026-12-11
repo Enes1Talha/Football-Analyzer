@@ -1,0 +1,3422 @@
+{
+ "schemaVersion": "2026-12-prelaunch-1",
+ "batchId": "prelaunch-1211",
+ "researchedAt": "2026-12-11",
+ "cutoffDate": "2026-12-11",
+ "accepted": [
+  {
+   "id": "p1211-route-kaanayhan",
+   "playerId": null,
+   "playerName": "Kaan Ayhan",
+   "aliases": [
+    "Kaan Ayhan"
+   ],
+   "stages": [
+    {
+     "club": "Schalke 04",
+     "startYear": 2013,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Schalke 04 2013–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "startYear": 2016,
+     "endYear": 2016,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Eintracht Frankfurt 2016–2016 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fortuna Düsseldorf",
+     "startYear": 2016,
+     "endYear": 2020,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fortuna Düsseldorf 2016–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sassuolo",
+     "startYear": 2020,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sassuolo 2020–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": "Ocak 2023 kiralık, Temmuz 2023 bonservis; kesintisiz dönem birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2023–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-a/2364926",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-06-26",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": "2026/27 UEFA kadro sayfasında MP>0 görünmüyor (MP=0 kadrodan çıktığı anlamına gelmez); son doğrulanan tarih Vikipedi tablo tarihi.",
+   "excludedStages": [
+    "Schalke 04 II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kaan_Ayhan",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-06-26",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 5,
+   "newPlayerRecordProposal": {
+    "name": "Kaan Ayhan",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-yusufyazici",
+   "playerId": null,
+   "playerName": "Yusuf Yazıcı",
+   "aliases": [
+    "Yusuf Yazıcı"
+   ],
+   "stages": [
+    {
+     "club": "Trabzonspor",
+     "startYear": 2015,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2015–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Lille",
+     "startYear": 2019,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Lille 2019–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "CSKA Moscow",
+     "startYear": 2022,
+     "endYear": 2022,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: CSKA Moscow 2022–2022 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Lille",
+     "startYear": 2022,
+     "endYear": 2022,
+     "loan": false,
+     "note": "Gerçek dönüş: 2022–23 başında Lille formasıyla 4 maç (tümü kiralık öncesi).",
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Lille 2022–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2022–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Lille",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": false,
+     "note": "Gerçek dönüş: 2023–24 Lille 41 maç.",
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Lille 2023–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Olympiacos",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Olympiacos 2024–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-01-03",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": "Son durak Vikipedi (tablo 3 Ocak 2026); 2026/27 resmî maç kanıtı açılmadı.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Yusuf_Yaz%C4%B1c%C4%B1",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-01-03",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": {
+    "name": "Yusuf Yazıcı",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-mertmuldur",
+   "playerId": null,
+   "playerName": "Mert Müldür",
+   "aliases": [
+    "Mert Müldür"
+   ],
+   "stages": [
+    {
+     "club": "Rapid Wien",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Mert_M%C3%BCld%C3%BCr",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Rapid Wien 2017–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sassuolo",
+     "startYear": 2019,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Mert_M%C3%BCld%C3%BCr",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sassuolo 2019–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Mert_M%C3%BCld%C3%BCr",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2023–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52692--fenerbahce/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Fenerbahçe kadrosu: MP 5.",
+   "excludedStages": [
+    "Rapid Wien II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mert_M%C3%BCld%C3%BCr",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-17",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52692--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Fenerbahçe kadrosu: MP 5."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Mert Müldür",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-serdaraziz",
+   "playerId": null,
+   "playerName": "Serdar Aziz",
+   "aliases": [
+    "Serdar Aziz"
+   ],
+   "stages": [
+    {
+     "club": "Bursaspor",
+     "startYear": 2008,
+     "endYear": 2016,
+     "loan": false,
+     "note": "2009–10 sezonunda 0 maç; aynı kulüpte kesintisiz sözleşme, ayrı durak değil.",
+     "source": "https://en.wikipedia.org/wiki/Serdar_Aziz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Bursaspor 2008–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2016,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serdar_Aziz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2016–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2019,
+     "endYear": 2024,
+     "loan": false,
+     "note": "2024–25 sezonunda 0 maç; Temmuz 2024 ayrılık. Son resmî maç 2023–24.",
+     "source": "https://en.wikipedia.org/wiki/Serdar_Aziz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2019–2024; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": null,
+   "activeStatus": "unknown",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": "Fenerbahçe sonrası kulübü kaynakta yok; eski kulüp güncel gösterilmedi.",
+   "excludedStages": [
+    "Merinosspor (gençlik kiralığı)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Serdar_Aziz",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": null,
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Serdar Aziz",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-davinsonsanchez",
+   "playerId": "research-davinsonsanchez-batch2",
+   "playerName": "Davinson Sánchez",
+   "aliases": [
+    "Davinson Sánchez"
+   ],
+   "stages": [
+    {
+     "club": "Atlético Nacional",
+     "startYear": 2013,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Davinson_S%C3%A1nchez",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Atlético Nacional 2013–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Ajax",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": false,
+     "note": "2017–18 başında 2 Avrupa eleme maçı.",
+     "source": "https://en.wikipedia.org/wiki/Davinson_S%C3%A1nchez",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ajax 2016–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "startYear": 2017,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Davinson_S%C3%A1nchez",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Tottenham Hotspur 2017–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Davinson_S%C3%A1nchez",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2023–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0; ayrıca DFB 2364894 (24.10.2023) ilk 11.",
+   "excludedStages": [
+    "Jong Ajax (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Davinson_S%C3%A1nchez",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-09",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0; ayrıca DFB 2364894 (24.10.2023) ilk 11."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-driesmertens",
+   "playerId": "research-driesmertens-batch2",
+   "playerName": "Dries Mertens",
+   "aliases": [
+    "Dries Mertens"
+   ],
+   "stages": [
+    {
+     "club": "Eendracht Aalst",
+     "startYear": 2005,
+     "endYear": 2006,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Eendracht Aalst 2005–2006 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "AGOVV Apeldoorn",
+     "startYear": 2006,
+     "endYear": 2009,
+     "loan": false,
+     "note": "2006–07 kiralık (Gent'ten), 2007'de bonservis; kesintisiz dönem birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: AGOVV Apeldoorn 2006–2009; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Utrecht",
+     "startYear": 2009,
+     "endYear": 2011,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Utrecht 2009–2011; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "PSV Eindhoven",
+     "startYear": 2011,
+     "endYear": 2013,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: PSV Eindhoven 2011–2013; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Napoli",
+     "startYear": 2013,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Napoli 2013–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2022–2025; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": null,
+   "activeStatus": "retired",
+   "completeness": "complete_career",
+   "currentStopVerified": false,
+   "currentStopNote": "Haziran 2025'te futbolu bıraktı (Vikipedi).",
+   "excludedStages": [
+    "Gent (A takımda resmî maç yok)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dries_Mertens",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2025-05-30",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 6,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-milotrashica",
+   "playerId": "research-milotrashica-1996-06-28",
+   "playerName": "Milot Rashica",
+   "aliases": [
+    "Milot Rashica"
+   ],
+   "stages": [
+    {
+     "club": "Vushtrria",
+     "startYear": 2013,
+     "endYear": 2015,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Vushtrria 2013–2015; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Vitesse",
+     "startYear": 2015,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Vitesse 2015–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Werder Bremen",
+     "startYear": 2018,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Werder Bremen 2018–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Norwich City",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": false,
+     "note": "2022–23 başında 5 maç, sonra kiralık.",
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Norwich City 2021–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2022–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Beşiktaş 2023–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UEL 2026/27 Beşiktaş kadrosu MP>0; ayrıca DFB 2388919 (03.10.2024) ilk 11.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Milot_Rashica",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-03-31",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UEL 2026/27 Beşiktaş kadrosu MP>0; ayrıca DFB 2388919 (03.10.2024) ilk 11."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 6,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-barisalperyilmaz",
+   "playerId": null,
+   "playerName": "Barış Alper Yılmaz",
+   "aliases": [
+    "Barış Alper Yılmaz"
+   ],
+   "stages": [
+    {
+     "club": "Ankara Demirspor",
+     "startYear": 2017,
+     "endYear": 2020,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ankara Demirspor 2017–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Ankara Keçiörengücü",
+     "startYear": 2020,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ankara Keçiörengücü 2020–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2021,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2021–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": "Ankara Demirspor o dönem TFF 2./3. Lig (profesyonel lig) — not.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-02",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Barış Alper Yılmaz",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-erenelmali",
+   "playerId": "p1211-tc-erenelmali",
+   "playerName": "Eren Elmalı",
+   "aliases": [
+    "Eren Elmalı"
+   ],
+   "stages": [
+    {
+     "club": "Silivrispor",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Eren_Elmal%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Silivrispor 2019–2020 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Kasımpaşa",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": false,
+     "note": "Vikipedi sezon tablosu yok; Kasımpaşa başlangıcı kiralık dönüşü olarak alındı. 2019'da kiralık öncesi Kasımpaşa maçı varsa eksik olabilir.",
+     "source": "https://en.wikipedia.org/wiki/Eren_Elmal%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Kasımpaşa 2020–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2022,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Eren_Elmal%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2022–2025; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Eren_Elmal%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eren_Elmal%C4%B1",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-11-15",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-yunusakgun",
+   "playerId": null,
+   "playerName": "Yunus Akgün",
+   "aliases": [
+    "Yunus Akgün"
+   ],
+   "stages": [
+    {
+     "club": "Galatasaray",
+     "startYear": 2018,
+     "endYear": 2020,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2018–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Adana Demirspor",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Adana Demirspor 2020–2022 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": false,
+     "note": "Gerçek dönüş (2022–23 28 maç). 2021–22'de 1 GS maçı var; kiralığa göre sırası belirsiz.",
+     "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2022–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Leicester City",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Leicester City 2023–2024 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Yunus_Akg%C3%BCn",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-21",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Yunus Akgün",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-ismailjakobs",
+   "playerId": null,
+   "playerName": "Ismail Jakobs",
+   "aliases": [
+    "Ismail Jakobs"
+   ],
+   "stages": [
+    {
+     "club": "1. FC Köln",
+     "startYear": 2019,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ismail_Jakobs",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: 1. FC Köln 2019–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Monaco",
+     "startYear": 2021,
+     "endYear": 2024,
+     "loan": false,
+     "note": "2024–25 başında 2 maç.",
+     "source": "https://en.wikipedia.org/wiki/Ismail_Jakobs",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Monaco 2021–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": "2024–25 kiralık, 2025 bonservis; kesintisiz dönem birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Ismail_Jakobs",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [
+    "1. FC Köln II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ismail_Jakobs",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-17",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Ismail Jakobs",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-rolandsallai",
+   "playerId": null,
+   "playerName": "Roland Sallai",
+   "aliases": [
+    "Roland Sallai"
+   ],
+   "stages": [
+    {
+     "club": "Puskás Akadémia",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "note": "2013–14'te 1 kupa maçı var; Vikipedi bilgi kutusu 2014 diyor.",
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Puskás Akadémia 2014–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Palermo",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Palermo 2016–2017 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Puskás Akadémia",
+     "startYear": 2017,
+     "endYear": 2017,
+     "loan": false,
+     "note": "Gerçek dönüş: 2017–18 1 maç.",
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Puskás Akadémia 2017–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "APOEL",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: APOEL 2017–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "SC Freiburg",
+     "startYear": 2018,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: SC Freiburg 2018–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Roland_Sallai",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-06-06",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 5,
+   "newPlayerRecordProposal": {
+    "name": "Roland Sallai",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-wilfriedsingo",
+   "playerId": null,
+   "playerName": "Wilfried Singo",
+   "aliases": [
+    "Wilfried Singo"
+   ],
+   "stages": [
+    {
+     "club": "Torino",
+     "startYear": 2020,
+     "endYear": 2023,
+     "loan": false,
+     "note": "2023–24 başında 1 kupa maçı.",
+     "source": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Torino 2020–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Monaco",
+     "startYear": 2023,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Monaco 2023–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-17",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Wilfried Singo",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-gabrielsara",
+   "playerId": null,
+   "playerName": "Gabriel Sara",
+   "aliases": [
+    "Gabriel Sara"
+   ],
+   "stages": [
+    {
+     "club": "São Paulo",
+     "startYear": 2017,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Sara",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: São Paulo 2017–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Norwich City",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Sara",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Norwich City 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Gabriel_Sara",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gabriel_Sara",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-30",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Galatasaray kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Gabriel Sara",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-wilfredndidi",
+   "playerId": null,
+   "playerName": "Wilfred Ndidi",
+   "aliases": [
+    "Wilfred Ndidi"
+   ],
+   "stages": [
+    {
+     "club": "Genk",
+     "startYear": 2015,
+     "endYear": 2017,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Wilfred_Ndidi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Genk 2015–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Leicester City",
+     "startYear": 2017,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Wilfred_Ndidi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Leicester City 2017–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Wilfred_Ndidi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Beşiktaş 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UEL 2026/27 Beşiktaş kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wilfred_Ndidi",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-09-18",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/50157--besiktas/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UEL 2026/27 Beşiktaş kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Wilfred Ndidi",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-stefansavic",
+   "playerId": "wd-Q219884",
+   "playerName": "Stefan Savić",
+   "aliases": [
+    "Stefan Savić"
+   ],
+   "stages": [
+    {
+     "club": "BSK Borča",
+     "startYear": 2009,
+     "endYear": 2010,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: BSK Borča 2009–2010; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Partizan",
+     "startYear": 2010,
+     "endYear": 2011,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Partizan 2010–2011; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Manchester City",
+     "startYear": 2011,
+     "endYear": 2012,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Manchester City 2011–2012; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fiorentina",
+     "startYear": 2012,
+     "endYear": 2015,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fiorentina 2012–2015; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2015,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Atlético Madrid 2015–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UEL 2026/27 Trabzonspor kadrosu (eleme) MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Stefan_Savi%C4%87",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-08-27",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UEL 2026/27 Trabzonspor kadrosu (eleme) MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 6,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-paulonuachu",
+   "playerId": null,
+   "playerName": "Paul Onuachu",
+   "aliases": [
+    "Paul Onuachu"
+   ],
+   "stages": [
+    {
+     "club": "Midtjylland",
+     "startYear": 2012,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Midtjylland 2012–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Vejle",
+     "startYear": 2015,
+     "endYear": 2015,
+     "loan": true,
+     "note": "Vikipedi bilgi kutusu 2015, tablo 2014–15 sezonu: tutarlı (sezon ortası).",
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Vejle 2015–2015 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Midtjylland",
+     "startYear": 2015,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Midtjylland 2015–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Genk",
+     "startYear": 2019,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Genk 2019–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Southampton",
+     "startYear": 2023,
+     "endYear": 2023,
+     "loan": false,
+     "note": "Ocak 2023 transfer; 2023–24 başında 1 kupa maçı.",
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Southampton 2023–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2023–2024 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Southampton",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "note": "Gerçek dönüş: 2024–25 28 maç.",
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Southampton 2024–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UEL 2026/27 Trabzonspor kadrosu MP>0.",
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Paul_Onuachu",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-09-19",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UEL 2026/27 Trabzonspor kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 5,
+   "newPlayerRecordProposal": {
+    "name": "Paul Onuachu",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-ernestmuci",
+   "playerId": "p1211-tc-ernestmuci",
+   "playerName": "Ernest Muçi",
+   "aliases": [
+    "Ernest Muçi"
+   ],
+   "stages": [
+    {
+     "club": "Tirana",
+     "startYear": 2018,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ernest_Mu%C3%A7i",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Tirana 2018–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Legia Warsaw",
+     "startYear": 2021,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ernest_Mu%C3%A7i",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Legia Warsaw 2021–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ernest_Mu%C3%A7i",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Beşiktaş 2024–2025; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://datencenter.dfb.de/en/data-center/europa-league/2024-2025/matchday/2388919",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": "2025–26 kiralık, 2026 bonservis; kesintisiz dönem birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Ernest_Mu%C3%A7i",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UEL 2026/27 Trabzonspor kadrosu MP>0.",
+   "excludedStages": [
+    "Tirana B (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ernest_Mu%C3%A7i",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": null,
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UEL 2026/27 Trabzonspor kadrosu MP>0."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": null
+  },
+  {
+   "id": "p1211-route-fabiosilva",
+   "playerId": null,
+   "playerName": "Fábio Silva",
+   "aliases": [
+    "Fábio Silva"
+   ],
+   "stages": [
+    {
+     "club": "Porto",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Porto 2019–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Wolverhampton Wanderers",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Wolverhampton Wanderers 2020–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Anderlecht",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Anderlecht 2022–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "PSV Eindhoven",
+     "startYear": 2023,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: PSV Eindhoven 2023–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Wolverhampton Wanderers",
+     "startYear": 2023,
+     "endYear": 2023,
+     "loan": false,
+     "note": "Gerçek dönüş: 2023–24 ilk yarı 10 maç.",
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Wolverhampton Wanderers 2023–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Rangers",
+     "startYear": 2024,
+     "endYear": 2024,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Rangers 2024–2024 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Las Palmas",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Las Palmas 2024–2025 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2025,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Borussia Dortmund 2025–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Dortmund kadrosu MP 5.",
+   "excludedStages": [
+    "Porto B (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/F%C3%A1bio_Silva_(footballer,_born_2002)",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-16",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Dortmund kadrosu MP 5."
+    }
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "distinctClubs": 7,
+   "newPlayerRecordProposal": {
+    "name": "Fábio Silva",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   }
+  },
+  {
+   "id": "p1211-route-marcelsabitzer",
+   "playerId": "uzat-1128-marcel-sabitzer",
+   "playerName": "Marcel Sabitzer",
+   "aliases": [
+    "Marcel Sabitzer"
+   ],
+   "stages": [
+    {
+     "club": "Admira Wacker",
+     "startYear": 2010,
+     "endYear": 2013,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Admira Wacker 2010–2013; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Rapid Wien",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Rapid Wien 2013–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Red Bull Salzburg",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Red Bull Salzburg 2014–2015 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "RB Leipzig",
+     "startYear": 2015,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: RB Leipzig 2015–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Bayern Munich",
+     "startYear": 2021,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Bayern Munich 2021–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2023,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Manchester United 2023–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Borussia Dortmund 2023–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": "UEFA UCL 2026/27 Dortmund kadrosu MP 3.",
+   "excludedStages": [
+    "Admira Wacker II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Marcel_Sabitzer",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-08-22",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": "UEFA UCL 2026/27 Dortmund kadrosu MP 3."
+    }
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "distinctClubs": 7,
+   "newPlayerRecordProposal": null
+  }
+ ],
+ "needsReview": [
+  {
+   "id": "p1211-route-ozantufan",
+   "playerId": null,
+   "playerName": "Ozan Tufan",
+   "aliases": [
+    "Ozan Tufan"
+   ],
+   "stages": [
+    {
+     "club": "Bursaspor",
+     "startYear": 2012,
+     "endYear": 2015,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Bursaspor 2012–2015; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2015,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2015–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Alanyaspor",
+     "startYear": 2019,
+     "endYear": 2019,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Alanyaspor 2019–2019 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2019,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2019–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Watford",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Watford 2021–2022 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Hull City",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Hull City 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Trabzonspor",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Trabzonspor 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ozan_Tufan",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2024-08-15",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/clubs/52731--fenerbahce/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": null
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 6,
+   "newPlayerRecordProposal": {
+    "name": "Ozan Tufan",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "Vikipedi 2021–22'de hem Watford (9) hem Fenerbahçe (9) maçı gösteriyor; Watford kiralığı sonrası Fenerbahçe'ye gerçek dönüş olup olmadığı (sıra) belirsiz. Vikipedi tablosu 15.08.2024 tarihli."
+  },
+  {
+   "id": "p1211-route-altaybayindir",
+   "playerId": null,
+   "playerName": "Altay Bayındır",
+   "aliases": [
+    "Altay Bayındır"
+   ],
+   "stages": [
+    {
+     "club": "Ankaragücü",
+     "startYear": 2016,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Altay_Bay%C4%B1nd%C4%B1r",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ankaragücü 2016–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2019,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Altay_Bay%C4%B1nd%C4%B1r",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2019–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Manchester United",
+     "startYear": 2023,
+     "endYear": null,
+     "loan": false,
+     "note": "2023–24: lig 0, kupa 1 maç — resmî maç var.",
+     "source": "https://en.wikipedia.org/wiki/Altay_Bay%C4%B1nd%C4%B1r",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Manchester United 2023–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2025-09-27",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Altay_Bay%C4%B1nd%C4%B1r",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2025-09-27",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 3,
+   "newPlayerRecordProposal": {
+    "name": "Altay Bayındır",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "Kaynak tablo tarihi 27.09.2025; 2026/27 kulübü resmî kaynakla doğrulanmadı."
+  },
+  {
+   "id": "p1211-route-abdulkerimbardakci",
+   "playerId": null,
+   "playerName": "Abdülkerim Bardakcı",
+   "aliases": [
+    "Abdülkerim Bardakcı"
+   ],
+   "stages": [
+    {
+     "club": "Konyaspor",
+     "startYear": 2011,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Konyaspor 2011–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Anadolu Selçukluspor",
+     "startYear": 2014,
+     "endYear": 2014,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Anadolu Selçukluspor 2014–2014 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Adana Demirspor",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Adana Demirspor 2014–2015 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Konyaspor",
+     "startYear": 2015,
+     "endYear": 2017,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Konyaspor 2015–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Giresunspor",
+     "startYear": 2018,
+     "endYear": 2018,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Giresunspor 2018–2018 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Denizlispor",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Denizlispor 2018–2019 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Altay",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Altay 2019–2020 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Konyaspor",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Konyaspor 2020–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2022,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2022–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Abd%C3%BClkerim_Bardakc%C4%B1",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-09",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": null
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 7,
+   "newPlayerRecordProposal": {
+    "name": "Abdülkerim Bardakcı",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "Vikipedi bilgi kutusunda Samsunspor (kiralık 2017–18, 32 maç) var, sezon tablosunda yok; Giresunspor yılı da kutuda 2018, tabloda 2017–18. Çelişki çözülmedi."
+  },
+  {
+   "id": "p1211-route-keremdemirbay",
+   "playerId": null,
+   "playerName": "Kerem Demirbay",
+   "aliases": [
+    "Kerem Demirbay"
+   ],
+   "stages": [
+    {
+     "club": "Hamburger SV",
+     "startYear": 2013,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Hamburger SV 2013–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "1. FC Kaiserslautern",
+     "startYear": 2014,
+     "endYear": 2015,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: 1. FC Kaiserslautern 2014–2015 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fortuna Düsseldorf",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fortuna Düsseldorf 2015–2016 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "TSG Hoffenheim",
+     "startYear": 2016,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: TSG Hoffenheim 2016–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Bayer Leverkusen",
+     "startYear": 2019,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Bayer Leverkusen 2019–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2023,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2023–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Eyüpspor",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Eyüpspor 2025–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Kasımpaşa",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Kasımpaşa 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-05-17",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Borussia Dortmund II (B takım)",
+    "Hamburger SV II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kerem_Demirbay",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-05-17",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 8,
+   "newPlayerRecordProposal": {
+    "name": "Kerem Demirbay",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "2026 Kasımpaşa ve 2025 Eyüpspor durakları yalnız Vikipedi'de; resmî maç kanıtı açılmadı."
+  },
+  {
+   "id": "p1211-route-dusantadic",
+   "playerId": "wd-Q713895",
+   "playerName": "Dušan Tadić",
+   "aliases": [
+    "Dušan Tadić"
+   ],
+   "stages": [
+    {
+     "club": "Vojvodina",
+     "startYear": 2006,
+     "endYear": 2010,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Vojvodina 2006–2010; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Groningen",
+     "startYear": 2010,
+     "endYear": 2012,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Groningen 2010–2012; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Twente",
+     "startYear": 2012,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Twente 2012–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Southampton",
+     "startYear": 2014,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Southampton 2014–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Ajax",
+     "startYear": 2018,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ajax 2018–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2023–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Al Wahda",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Al Wahda 2025–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "NEC",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: NEC 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-10-04",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Du%C5%A1an_Tadi%C4%87",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-04",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 8,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 NEC durağı yalnız Vikipedi'de; resmî maç kanıtı yok."
+  },
+  {
+   "id": "p1211-route-michybatshuayi",
+   "playerId": "wd-Q2301910",
+   "playerName": "Michy Batshuayi",
+   "aliases": [
+    "Michy Batshuayi"
+   ],
+   "stages": [
+    {
+     "club": "Standard Liège",
+     "startYear": 2011,
+     "endYear": 2014,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Standard Liège 2011–2014; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Marseille",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Marseille 2014–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Chelsea 2016–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2018,
+     "endYear": 2018,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Borussia Dortmund 2018–2018 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Valencia",
+     "startYear": 2018,
+     "endYear": 2019,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Valencia 2018–2019 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Crystal Palace",
+     "startYear": 2019,
+     "endYear": 2019,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Crystal Palace 2019–2019 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Chelsea",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "note": "Gerçek dönüş: 2019–20 24 maç.",
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Chelsea 2019–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Crystal Palace",
+     "startYear": 2020,
+     "endYear": 2021,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Crystal Palace 2020–2021 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Beşiktaş 2021–2022 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Galatasaray",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Galatasaray 2024–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Eintracht Frankfurt 2025–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Abha",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Abha 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-08-28",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Chelsea U23"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-08-28",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 11,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Abha durağı yalnız Vikipedi'de; Frankfurt başlangıcı (2024–25 tabloda, kutuda 2025) çelişkili."
+  },
+  {
+   "id": "p1211-route-caglarsoyuncu",
+   "playerId": "research-caglarsoyuncu-1996-05-23",
+   "playerName": "Çağlar Söyüncü",
+   "aliases": [
+    "Çağlar Söyüncü"
+   ],
+   "stages": [
+    {
+     "club": "Altınordu",
+     "startYear": 2014,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Altınordu 2014–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "SC Freiburg",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: SC Freiburg 2016–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Leicester City",
+     "startYear": 2018,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Leicester City 2018–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Atlético Madrid",
+     "startYear": 2023,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Atlético Madrid 2023–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2024,
+     "endYear": 2026,
+     "loan": false,
+     "note": "2024 kiralık, 2024 bonservis; birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2024–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Çorum",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Çorum 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-06-25",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-06-25",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 6,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Çorum durağı yalnız Vikipedi'de; resmî maç kanıtı yok."
+  },
+  {
+   "id": "p1211-route-rafasilva",
+   "playerId": "research-rafasilva-batch2",
+   "playerName": "Rafa Silva",
+   "aliases": [
+    "Rafa Silva"
+   ],
+   "stages": [
+    {
+     "club": "Feirense",
+     "startYear": 2012,
+     "endYear": 2013,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Feirense 2012–2013; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Braga",
+     "startYear": 2013,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Braga 2013–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2016,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Benfica 2016–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Beşiktaş",
+     "startYear": 2024,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Beşiktaş 2024–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Benfica 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": null,
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Rafa_Silva",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": null,
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Benfica dönüşü yalnız Vikipedi'de; UEFA Benfica 2026/27 kadro sayfası \"liste henüz yok\" diyor. Vikipedi tablosu tarihsiz."
+  },
+  {
+   "id": "p1211-route-sebastianszymanski",
+   "playerId": "research-sebastianszymanski-1999-05-10",
+   "playerName": "Sebastian Szymański",
+   "aliases": [
+    "Sebastian Szymański"
+   ],
+   "stages": [
+    {
+     "club": "Legia Warsaw",
+     "startYear": 2016,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Legia Warsaw 2016–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Dynamo Moscow",
+     "startYear": 2019,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Dynamo Moscow 2019–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Feyenoord",
+     "startYear": 2022,
+     "endYear": 2023,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Feyenoord 2022–2023 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2023–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Rennes",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Rennes 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-11-14",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Legia Warsaw II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-11-14",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 5,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Rennes durağı yalnız Vikipedi'de; kutuda 2026, tabloda 2025–26 sezonu — resmî maç kanıtı yok."
+  },
+  {
+   "id": "p1211-route-youssefennesyri",
+   "playerId": "research-youssefennesyri-1997-06-01",
+   "playerName": "Youssef En-Nesyri",
+   "aliases": [
+    "Youssef En-Nesyri"
+   ],
+   "stages": [
+    {
+     "club": "Málaga",
+     "startYear": 2016,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Málaga 2016–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Leganés",
+     "startYear": 2018,
+     "endYear": 2020,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Leganés 2018–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sevilla",
+     "startYear": 2020,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sevilla 2020–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2024,
+     "endYear": 2026,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2024–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Al-Ittihad",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Al-Ittihad 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-10-20",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Málaga B (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-20",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 5,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Al-Ittihad durağı yalnız Vikipedi'de; resmî maç kanıtı yok."
+  },
+  {
+   "id": "p1211-route-dominiklivakovic",
+   "playerId": null,
+   "playerName": "Dominik Livaković",
+   "aliases": [
+    "Dominik Livaković"
+   ],
+   "stages": [
+    {
+     "club": "NK Zagreb",
+     "startYear": 2012,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: NK Zagreb 2012–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Dinamo Zagreb",
+     "startYear": 2016,
+     "endYear": 2023,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Dinamo Zagreb 2016–2023; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fenerbahçe",
+     "startYear": 2023,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fenerbahçe 2023–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Dinamo Zagreb",
+     "startYear": 2026,
+     "endYear": 2026,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Dinamo Zagreb 2026–2026 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Barcelona",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Barcelona 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-09-19",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Girona (kiralık, 0 resmî maç)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dominik_Livakovi%C4%87",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-09-19",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": true,
+   "recentEra": true,
+   "distinctClubs": 4,
+   "newPlayerRecordProposal": {
+    "name": "Dominik Livaković",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "Şaşırtıcı 2026 Barcelona transferi yalnız Vikipedi'de (1 maç); resmî maç ve ikinci resmî kaynak yok. Girona kiralığı 0 maç olduğu için durak değil."
+  },
+  {
+   "id": "p1211-route-serhouguirassy",
+   "playerId": null,
+   "playerName": "Serhou Guirassy",
+   "aliases": [
+    "Serhou Guirassy"
+   ],
+   "stages": [
+    {
+     "club": "Laval",
+     "startYear": 2013,
+     "endYear": 2015,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Laval 2013–2015; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Lille",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Lille 2015–2016; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Auxerre",
+     "startYear": 2016,
+     "endYear": 2016,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Auxerre 2016–2016 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "1. FC Köln",
+     "startYear": 2016,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: 1. FC Köln 2016–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Amiens",
+     "startYear": 2019,
+     "endYear": 2020,
+     "loan": false,
+     "note": "Kiralık→bonservis birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Amiens 2019–2020; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Rennes",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Rennes 2020–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "VfB Stuttgart",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": "Kiralık→bonservis birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: VfB Stuttgart 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2024,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Borussia Dortmund 2024–devam; A takım resmî maç sayısı >0.",
+     "officialEvidence": {
+      "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11",
+      "evidenceNote": "Resmî kaynak bu kulüpte en az bir resmî maç gösteriyor."
+     }
+    }
+   ],
+   "asOf": "2026-12-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_official_2026_27",
+   "currentStopVerified": true,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Laval B",
+    "Lille B",
+    "1. FC Köln II"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-03-31",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/clubs/52758--b-dortmund/squad/",
+     "publisher": "UEFA",
+     "sourceType": "official",
+     "accessedAt": "2026-12-11",
+     "evidenceNote": null
+    }
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "distinctClubs": 8,
+   "newPlayerRecordProposal": {
+    "name": "Serhou Guirassy",
+    "note": "Havuzda oyuncu kaydı yok; yalnız rota için ayrı kayıt önerisi. İki Kulüp bağlantısına kariyer verisi aktarılmadı."
+   },
+   "reviewReason": "Amiens kiralığı: Vikipedi kutusu 2018, tablo 2018–19 sezonu ve aynı sezon Köln'de 17 maç — başlangıç yılı çelişkili."
+  },
+  {
+   "id": "p1211-route-sebastienhaller",
+   "playerId": "p1211-tc-sebastienhaller",
+   "playerName": "Sébastien Haller",
+   "aliases": [
+    "Sébastien Haller"
+   ],
+   "stages": [
+    {
+     "club": "Auxerre",
+     "startYear": 2012,
+     "endYear": 2015,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Auxerre 2012–2015; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Utrecht",
+     "startYear": 2015,
+     "endYear": 2017,
+     "loan": false,
+     "note": "Kiralık→bonservis birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Utrecht 2015–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "startYear": 2017,
+     "endYear": 2019,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Eintracht Frankfurt 2017–2019; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "West Ham United",
+     "startYear": 2019,
+     "endYear": 2021,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: West Ham United 2019–2021; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Ajax",
+     "startYear": 2021,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Ajax 2021–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Borussia Dortmund",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Borussia Dortmund 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Leganés",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Leganés 2024–2025 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Utrecht",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": false,
+     "note": "Gerçek dönüş; kiralık→bonservis birleştirildi.",
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Utrecht 2025–2026; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sanfrecce Hiroshima",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sanfrecce Hiroshima 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": "2026-10-11",
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Auxerre II (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": "2026-10-11",
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "distinctClubs": 8,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2026 Sanfrecce Hiroshima durağı yalnız Vikipedi'de; resmî maç kanıtı yok."
+  },
+  {
+   "id": "p1211-route-joaopalhinha",
+   "playerId": "p1211-tc-joaopalhinha",
+   "playerName": "João Palhinha",
+   "aliases": [
+    "João Palhinha"
+   ],
+   "stages": [
+    {
+     "club": "Moreirense",
+     "startYear": 2015,
+     "endYear": 2016,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Moreirense 2015–2016 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sporting CP",
+     "startYear": 2016,
+     "endYear": 2017,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sporting CP 2016–2017; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Belenenses",
+     "startYear": 2017,
+     "endYear": 2017,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Belenenses 2017–2017 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sporting CP",
+     "startYear": 2017,
+     "endYear": 2018,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sporting CP 2017–2018; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Braga",
+     "startYear": 2018,
+     "endYear": 2020,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Braga 2018–2020 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Sporting CP",
+     "startYear": 2020,
+     "endYear": 2022,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Sporting CP 2020–2022; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Fulham",
+     "startYear": 2022,
+     "endYear": 2024,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Fulham 2022–2024; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Bayern Munich",
+     "startYear": 2024,
+     "endYear": 2025,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Bayern Munich 2024–2025; A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Tottenham Hotspur",
+     "startYear": 2025,
+     "endYear": 2026,
+     "loan": true,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Tottenham Hotspur 2025–2026 (kiralık); A takım resmî maç sayısı >0."
+    },
+    {
+     "club": "Benfica",
+     "startYear": 2026,
+     "endYear": null,
+     "loan": false,
+     "note": null,
+     "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "sourceType": "secondary",
+     "evidenceNote": "Vikipedi kariyer tablosu/bilgi kutusu: Benfica 2026–devam; A takım resmî maç sayısı >0."
+    }
+   ],
+   "asOf": null,
+   "activeStatus": "active",
+   "completeness": "complete_as_of_source_date",
+   "currentStopVerified": false,
+   "currentStopNote": null,
+   "excludedStages": [
+    "Sporting CP B (B takım)"
+   ],
+   "amateurFlag": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Palhinha",
+     "publisher": "Wikipedia",
+     "sourceType": "secondary",
+     "accessedAt": "2026-12-11",
+     "statsAsOf": null,
+     "evidenceNote": "Kulüp kariyer tablosu (sezon bazında tüm resmî maçlar) ve bilgi kutusu."
+    }
+   ],
+   "turkeyLinked": false,
+   "recentEra": true,
+   "distinctClubs": 8,
+   "newPlayerRecordProposal": null,
+   "reviewReason": "2016–17 Sporting/Belenenses sırası tablodan çıkarılamıyor; 2026 Benfica durağı yalnız Vikipedi'de; tablo tarih notu (14.10.2025) içerikle çelişiyor."
+  }
+ ],
+ "limitations": [
+  "Hedef 60 rota; gerçekleşen çok altında. Her rota için Vikipedi sezon tablosu açıldı (ikincil); güncel durak mümkünse UEFA 2026/27 kadro sayfası (resmî) ile doğrulandı.",
+  "2026'da başlayan ve yalnız Vikipedi'de görünen duraklar inceleme listesine alındı.",
+  "currentStopVerified=false olan kabul edilmiş rotalarda asOf, kaynağın son istatistik tarihidir."
+ ]
+}
