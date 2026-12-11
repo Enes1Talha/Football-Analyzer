@@ -2093,5 +2093,12 @@
     "mobileTypes": "passed",
     "careerAndSoloTests": "passed",
     "identityAndDuplicateAudit": "passed"
+  },
+  "productionDatabaseApplied": true,
+  "productionDatabaseVerified": {
+    "players": 673,
+    "anagrams": 623,
+    "careers": 109,
+    "moreLess": 565
   }
 }
