@@ -37,7 +37,7 @@ export const howToPlay: Record<HowMode, Record<HowKind, HowGuide>> = {
       example: "Sporting → Man United → Real Madrid → … → Cristiano Ronaldo",
     },
     more_less: {
-      steps: ["İkiniz hazır olunca aynı soru açılır; 20 saniyeniz var.", "Seçimini kilitle: A, B veya Eşit.", "Sayılar birlikte açılır; tek doğru seçen kazanır."],
+      steps: ["İkiniz hazır olunca aynı soru açılır; 20 saniyeniz var.", "Seçimini kilitle: A, B veya Eşit.", "İlk doğru cevap kazanır. İkiniz de bilemezseniz berabere."],
       example: "“Hangisi daha çok asist yaptı?” → ikiniz de seçin, sonuç birlikte",
     },
   },

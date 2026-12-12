@@ -629,4 +629,25 @@ assert.deepEqual((await db.query('select word,player_name,difficulty from public
 assert.equal(latestPlayers.length,673);assert.equal(latestWords.length,623);
 assert.equal((await db.query("select count(*)::int as n from public.game_careers where data->'stages' @> '[{\"endYear\":null}]'::jsonb")).rows[0].n,JSON.parse(readFileSync(new URL('../src/lib/career-trails.json',import.meta.url),'utf8')).filter(r=>r.stages.some(s=>s.endYear===null)).length);
 console.log('PASS: recent batch catalog parity, 673 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612130001_comparison_speed.sql',migrations),'utf8'));
+for(const [first,firstRight,secondRight] of [[1,true,true],[0,true,true],[0,false,true],[1,true,false],[1,false,false]]){
+ await as(0); const {code}=await rpc('create_more_less');
+ await as(1); await rpc('join',code); await rpc('ready',code);
+ await as(0); await rpc('ready',code); await start(code);
+ await db.exec('reset role');
+ const correct=(await db.query("select comparison_data->>'correctAnswer' as a from public.game_rooms where code=$1",[code])).rows[0].a;
+ const miss=correct==='A'?'B':'A';
+ await as(first);
+ const locked=await rpc('more_less_answer',code,firstRight?correct:miss);
+ assert.equal(locked.status,'playing');
+ assert.equal((await rpc('more_less_answer',code,firstRight?miss:correct)).myChoice,locked.myChoice);
+ await as(1-first);
+ assert.equal((await rpc('state',code)).opponentChoice,null);
+ const end=await rpc('more_less_answer',code,secondRight?correct:miss);
+ assert.equal(end.status,firstRight||secondRight?'finished':'void');
+ assert.equal(end.won,firstRight?false:secondRight?true:null);
+ await as(first);assert.equal((await rpc('state',code)).won,firstRight||secondRight?firstRight:null);
+}
+console.log('PASS: first correct wins for both seats, immutable answers, single correct and both wrong.');
 await db.close();

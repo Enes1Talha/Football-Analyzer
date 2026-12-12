@@ -16,7 +16,7 @@ import {
   careerPoints,
   type CareerTrail,
 } from "../../src/lib/career";
-import questions from "../../src/lib/more-less-questions.json";
+import {pickComparison} from "../../src/lib/comparison-pick";
 import { answersFor, players, normalizeName } from "./data";
 import {
   Button,
@@ -139,13 +139,7 @@ export default function Solo({
     let next: Round;
     if (kind === "career") next = { career: pickCareer(round?.career?.id) };
     else if (kind === "more_less") {
-      let pool = questions.filter((q) => !seen.current.includes(q.id));
-      if (!pool.length) {
-        seen.current = [];
-        pool = questions.filter((q) => q.id !== round?.comparison?.id);
-      }
-      const q = pool[Math.floor(Math.random() * pool.length)];
-      seen.current.push(q.id);
+      const q = pickComparison(seen.current, round?.comparison?.id);
       next = { comparison: q };
     } else next = { basic: makeRound(kind, difficulty, round?.basic?.key) };
     setRound(next);

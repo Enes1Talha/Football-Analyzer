@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Alert, AppState, Share, View } from "react-native";
+import { Alert, AppState, Modal, Share, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { rpc } from "../account/api";
 import { inviteMessage } from "./invite";
@@ -409,6 +409,7 @@ export default function Room({
           </Txt>
         </>
       )}
+      {!done && waiting && game === "more_less" && <Txt style={s.muted}>İlk doğru cevap kazanır. İkiniz de bilemezseniz berabere.</Txt>}
       {!done && waiting && (game !== "clubs" || state.roundDone) && (
         <>
           <Button
@@ -543,26 +544,25 @@ export default function Room({
           )}
         </>
       )}
-      {state.proposal ? (
+      {state.proposal ? state.proposal.mine ? (
         <View style={s.card}>
-          <Txt>
-            {state.proposal.mine ? "Önerin" : "Rakibin öneriyor"}:{" "}
-            {names[state.proposal.kind]}
-          </Txt>
-          {!state.proposal.mine && (
-            <Button
-              disabled={busy}
-              title="Kabul et"
-              onPress={() => void act("accept_game", state.proposal!.id)}
-            />
-          )}
-          <Button
-            secondary
-            disabled={busy}
-            title={state.proposal.mine ? "Öneriyi iptal et" : "Reddet"}
-            onPress={() => void act("cancel_game", state.proposal!.id)}
-          />
+          <Txt>Önerin gönderildi · {names[state.proposal.kind]}</Txt>
+          <Button secondary disabled={busy} title="Öneriyi iptal et"
+            onPress={() => void act("cancel_game", state.proposal!.id)} />
         </View>
+      ) : (
+        <Modal transparent animationType="fade" visible
+          onRequestClose={() => { if (!busy) void act("cancel_game", state.proposal!.id); }}>
+          <View style={{flex:1, justifyContent:"center", alignItems:"center", padding:20, backgroundColor:"rgba(0,0,0,0.8)"}}>
+            <View accessibilityViewIsModal style={[s.card,{width:"100%",maxWidth:400,borderColor:"#39ff14"}]}>
+              <Txt style={s.title}>{state.opponent ? "@"+state.opponent : "Rakibin"} {done && state.proposal.kind===game ? "rövanş istiyor" : "oyun öneriyor"}</Txt>
+              <Txt style={s.glow}>{names[state.proposal.kind]}{state.proposal.kind==="anagram" ? " · "+({easy:"Kolay",medium:"Orta",hard:"Zor"})[state.proposal.difficulty] : ""}</Txt>
+              {!!error && <Feedback text={error} />}
+              <Button disabled={busy} title="Kabul et" onPress={() => void act("accept_game", state.proposal!.id)} />
+              <Button secondary disabled={busy} title="Reddet" onPress={() => void act("cancel_game", state.proposal!.id)} />
+            </View>
+          </View>
+        </Modal>
       ) : (
         canSwitch && (
           <>

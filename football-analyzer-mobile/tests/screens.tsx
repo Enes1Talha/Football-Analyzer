@@ -11,7 +11,7 @@ import {Button,HowToPlay} from '../ui';
 import Home,{ModePicker,ProfileChip} from '../game/Home';
 import {howToPlay} from '../../src/lib/how-to-play';
 import PlayerPicker from '../game/PlayerPicker';
-import questions from '../../src/lib/more-less-questions.json';
+import {pickComparison} from '../../src/lib/comparison-pick';
 import {careerTrails} from '../../src/lib/career';
 import {saved} from './storage';
 import {RoomClock} from '../../src/lib/room-clock';
@@ -34,7 +34,11 @@ async function run(){
  await act(async()=>{r=create(<Solo kind="more_less" difficulty="easy"/>);});
  await press(r,'Oyunu başlat');
  assert.ok(!text(r).includes('Doğru bildin!'));
- await press(r,questions[0].correctAnswer==='A'?questions[0].playerA:questions[0].correctAnswer==='B'?questions[0].playerB:'Eşit');
+ // The deterministic zero draw picks the first equal question.
+ await press(r,'Eşit');
+ Math.random=()=>0.05;
+ assert.notEqual(pickComparison([]).correctAnswer,'equal');
+ Math.random=()=>0;
  assert.ok(text(r).includes('Doğru bildin!'));
  const record=JSON.parse(saved.get('uzat-practice-v2:more_less:untimed')!);assert.equal(record.correct,1);assert.equal(record.streak,1);
  await act(async()=>r.unmount());
@@ -71,6 +75,20 @@ async function run(){
  g.rpcMock=async()=>({...finalRoom,serverMs:++time});
  await act(async()=>{r=create(<Room initial={finalRoom} onExit={()=>{}} onState={()=>{}}/>);});
  assert.ok(text(r).includes('Maçı kazandın!'));assert.ok(text(r).includes('+100 lig puanı'));assert.ok(text(r).includes('Cartier · Bu haftanın sıralamasına'));assert.ok(button(r,'Rövanş'));assert.ok(button(r,'Oyun değiştir'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ for(const accept of [true,false]){
+  const invite={...finalRoom,proposal:{mine:false,id:'invite1',kind:accept?'clubs':'career',difficulty:'medium'}};
+  g.rpcMock=async(name:string,args:any)=>{
+   calls.push({name,args});
+   return {...(args.p_action==='state'?invite:finalRoom),serverMs:++time};
+  };
+  await act(async()=>{r=create(<Room initial={invite} onExit={()=>{}} onState={()=>{}}/>);});
+  assert.equal(r.root.findAllByType('Modal').length,1);
+  assert.ok(text(r).includes(accept?'rövanş istiyor':'oyun öneriyor'));
+  await press(r,accept?'Kabul et':'Reddet');
+  assert.ok(calls.some(c=>c.args.p_action===(accept?'accept_game':'cancel_game')&&c.args.p_value==='invite1'));
+  assert.equal(r.root.findAllByType('Modal').length,0);
+  await act(async()=>r.unmount());
+ }
  const clock=new RoomClock();clock.observe({...initial,serverMs:20000,timing:{sent:100,received:200}},200);const before=clock.now(300);clock.observe({...initial,serverMs:19000,timing:{sent:200,received:900}},900);assert.ok(clock.now(901)>=before);
  g.rpcMock=async(name:string,args:any)=>{if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'hırs',avatar:''};if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_group_room')return {rooms:[]};return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[]};};
  await act(async()=>{r=create(<Profile email="example@example.com"/>);});
