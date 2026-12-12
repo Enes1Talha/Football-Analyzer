@@ -5,6 +5,7 @@ import CareerPlayerPicker from './CareerPlayerPicker';
 import CareerRoute from './CareerRoute';
 import AnagramSuggestions from './AnagramSuggestions';
 import AnswerFeedback from './AnswerFeedback';
+import HowToPlay from './HowToPlay';
 import type {CareerStage} from '@/lib/career';
 const games={clubs:'İki Kulüp, Bir İsim',anagram:'Karışık Harfler',career:'Kariyer Rotası',more_less:'Hangisi Daha Fazla?'};
 type Kind=keyof typeof games;
@@ -54,8 +55,9 @@ export default function DailyChallenge({onLogin}:{onLogin:()=>void}) {
  const correct=daily?.correct??daily?.points===100;
  const locked=busy||(kind==='anagram'&&seconds===0);
  return <section className="card-glow p-5 sm:p-6 space-y-5">
-  <div><p className="text-xs uppercase tracking-widest text-neon-cyan">Tek kişilik rekabet</p><h2 className="mt-2 text-2xl font-bold">Günlük yarış ve sıralama</h2><p className="mt-2 text-sm text-zinc-400">Her oyun için günde bir sonuç. Herkese aynı soru; puanların haftalık sıralamaya yazılır. Serbest antrenman bu tabloyu etkilemez.</p></div>
+  <div><h2 className="text-2xl font-bold">Günün yarışı</h2><p className="mt-1 text-sm text-zinc-400">Herkese aynı soru · Her oyunda günde bir hak</p></div>
   <div aria-label="Günlük yarış oyunu" className="grid grid-cols-2 gap-2">{Object.entries(games).map(([id,label])=><button key={id} disabled={busy} aria-pressed={kind===id} onClick={()=>setKind(id as Kind)} className={`rounded-lg border p-3 text-sm ${kind===id?'border-neon-green text-neon-green':'border-pitch-border text-zinc-400'}`}>{label}</button>)}</div>
+  {!daily?.started&&<HowToPlay kind={kind} mode="daily"/>}
   {logged===null&&<p>Oturum kontrol ediliyor…</p>}
   {logged===false&&<><p className="text-sm text-zinc-400">Sonuçların hesabında saklanır ve diğer cihazında da görünür.</p><button className={button} onClick={onLogin}>Giriş yap / Hesap oluştur</button></>}
   {logged&& !daily&&!error&&<p role="status">Günlük yarış yükleniyor…</p>}
@@ -82,7 +84,7 @@ export default function DailyChallenge({onLogin}:{onLogin:()=>void}) {
   {logged&&<div className="border-t border-pitch-border pt-5 space-y-4"><h3 className="text-xl font-bold">{games[kind]} · Sıralama</h3><div className="flex flex-wrap gap-2">{[['day','Bugün'],['week','Bu hafta'],['previous','Geçen hafta']].map(([id,label])=><button key={id} aria-pressed={period===id} onClick={()=>setPeriod(id)} className={`rounded-lg border px-4 py-2 text-sm ${period===id?'border-neon-green text-neon-green':'border-pitch-border'}`}>{label}</button>)}</div>
    {board&&<><p className="text-xs text-zinc-400">{board.from} – {board.until} · {board.participants} yarışmacı · 30 saniyede yenilenir</p>{board.me?<p className="rounded-lg border border-neon-green/30 p-3 text-neon-green">Sen: #{board.me.rank} · {board.me.points} puan · {board.me.played} gün</p>:<p className="text-sm text-zinc-400">Bu dönem için henüz tamamlanmış sonucun yok.</p>}{board.rows.length?<div className="overflow-x-auto"><table className="w-full text-sm text-left"><thead className="text-zinc-400"><tr><th className="p-2">Sıra</th><th className="p-2">Oyuncu</th><th className="p-2">Gün</th><th className="p-2 text-right">Puan</th></tr></thead><tbody>{board.rows.map(row=><tr key={row.username} className={row.me?'bg-neon-green/10 text-neon-green':'border-t border-pitch-border'}><td className="p-2">#{row.rank}</td><td className="p-2 break-all">@{row.username}{row.me?' (Sen)':''}</td><td className="p-2">{row.played}</td><td className="p-2 text-right font-bold">{row.points}</td></tr>)}</tbody></table></div>:<p>Henüz sonuç yok. İlk yarışmacı sen ol!</p>}</>}
    {!board&&!boardError&&<p role="status">Sıralama yükleniyor…</p>}{boardError&&<p role="alert" className="text-neon-yellow">{boardError} <button onClick={()=>void loadBoard()}>Yenile</button></p>}
-   <p className="text-xs text-zinc-500">İlk 100 gösterilir; kendi sıran ayrıca görünür. Eşit puanlar aynı sıradadır. Hafta pazartesi 00.00’da, günlük haklar her gece 00.00’da Türkiye saatine göre yenilenir. Arkadaş maçları ve seviyeler bu puanlardan etkilenmez.</p>
+   <details className="text-xs text-zinc-500"><summary className="cursor-pointer">Sıralama kuralları</summary><p className="mt-2">İlk 100 gösterilir; kendi sıran ayrıca görünür. Eşit puanlar aynı sıradadır. Hafta pazartesi 00.00’da, günlük haklar her gece 00.00’da Türkiye saatine göre yenilenir. Arkadaş maçları ve seviyeler bu puanlardan etkilenmez.</p></details>
   </div>}
   {notice&&<p role="status" className="text-sm text-neon-cyan">{notice}</p>}{error&&<div role="alert" className="text-sm text-neon-yellow"><p>{error}</p><button onClick={()=>void load()}>Yenile</button><button className="ml-4" onClick={onLogin}>Hesabımı aç</button></div>}
  </section>;

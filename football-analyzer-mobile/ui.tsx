@@ -1,4 +1,4 @@
-import { useContext, useRef } from "react";
+import { useContext, useRef, useState } from "react";
 import { FocusScroll, type FocusedInput } from "./FocusScroll";
 import {
   Text,
@@ -12,6 +12,7 @@ import {
   type TextInputProps,
 } from "react-native";
 import Svg, { Path, Line, Circle, Rect } from "react-native-svg";
+import { howToPlay, type HowMode } from "../src/lib/how-to-play";
 export const colors = {
   black: "#050505",
   card: "#111111",
@@ -178,6 +179,24 @@ export function Choices({
           <Txt style={s.small}>{descriptions[kind]}</Txt>
         </Pressable>
       ))}
+    </View>
+  );
+}
+/** Collapsible "Nasıl oynanır?" with 2–3 short steps and one example. */
+export function HowToPlay({ kind, mode }: { kind: Kind; mode: HowMode }) {
+  const [open, setOpen] = useState(false);
+  const guide = howToPlay[mode][kind];
+  return (
+    <View style={[s.pill, { backgroundColor: colors.dark, gap: 8 }]}>
+      <Pressable accessibilityRole="button" accessibilityLabel="Nasıl oynanır?" accessibilityState={{ expanded: open }} onPress={() => setOpen((v) => !v)} style={{ minHeight: 44, justifyContent: "center" }}>
+        <Txt style={{ color: colors.cyan }}>ⓘ Nasıl oynanır? {open ? "▴" : "▾"}</Txt>
+      </Pressable>
+      {open && (
+        <View style={{ gap: 4, paddingBottom: 4 }}>
+          {guide.steps.map((step, i) => <Txt key={step}>{i + 1}. {step}</Txt>)}
+          <Txt style={s.small}><Txt style={[s.small, { color: colors.green }]}>Örnek:</Txt> {guide.example}</Txt>
+        </View>
+      )}
     </View>
   );
 }

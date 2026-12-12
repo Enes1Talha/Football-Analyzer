@@ -29,12 +29,14 @@ import { client } from "./account/client";
 import Solo from "./game/Solo";
 import Daily from "./game/Daily";
 import Room, { RoomLobby } from "./game/Rooms";
+import Home, { ModePicker, ProfileChip } from "./game/Home";
 import type { RoomState } from "./game/room-api";
 import {
   Button,
   Choices,
   Difficulties,
   Feedback,
+  HowToPlay,
   Txt,
   s,
   colors,
@@ -68,6 +70,7 @@ function MobileApp() {
   const { session, loading, error: authError } = useSession();
   const [tab, setTab] = useState("play"),
     [mode, setMode] = useState<"solo" | "friends">("solo"),
+    [screen, setScreen] = useState<"home" | "mode" | "select">("home"),
     [kind, setKind] = useState<Kind>("clubs"),
     [difficulty, setDifficulty] = useState<Difficulty>("easy"),
     [playing, setPlaying] = useState(false),
@@ -139,6 +142,7 @@ function MobileApp() {
           setRoomCode(r.toUpperCase());
           setTab("play");
           setMode("friends");
+          setScreen("select");
           setPlaying(false);
           setDaily(false);
         } else if (g) {
@@ -196,10 +200,14 @@ function MobileApp() {
         setTab("play");
         return true;
       }
+      if (screen !== "home") {
+        setScreen(screen === "select" ? "mode" : "home");
+        return true;
+      }
       return false;
     });
     return () => sub.remove();
-  }, [room, playing, daily, tab]);
+  }, [room, playing, daily, tab, screen]);
   const protectedView = (content: React.ReactNode) =>
     loading ? (
       <LoadingCard label="Oturum kontrol ediliyor…" />
@@ -219,7 +227,12 @@ function MobileApp() {
           borderColor: colors.border,
         }}
       >
-        <Brand />
+        <View style={[s.row, { justifyContent: "space-between", flexWrap: "nowrap" }]}>
+          <Brand />
+          {!room && !playing && !recovery && (
+            <ProfileChip key={refresh} signedIn={!!session} onPress={() => { setTab("profile"); scroll.current?.scrollTo({ y: 0 }); }} />
+          )}
+        </View>
         {(room || playing || daily) && <ContextLabel text={room ? (room.league ? `${room.league.name} · Lig maçı` : "Arkadaş maçı") : playing ? "Tek başına · Antrenman" : "Günlük yarış · Tek cevap hakkı"} />}
       </View>
       <KeyboardAvoidingView
@@ -297,42 +310,35 @@ function MobileApp() {
             <>
               <Button
                 secondary
-                title="‹ Oyunlara dön"
+                title="‹ Ana ekran"
                 onPress={() => setDaily(false)}
               />
               {protectedView(<Daily />)}
             </>
+          ) : screen === "home" ? (
+            <Home
+              onProfile={() => { setTab("profile"); scroll.current?.scrollTo({ y: 0 }); }}
+              userId={session?.user.id}
+              onPlay={() => setScreen("mode")}
+              onDaily={() => setDaily(true)}
+              onLeague={() => setTab("league")}
+            />
+          ) : screen === "mode" ? (
+            <>
+              <Button secondary title="‹ Geri" onPress={() => setScreen("home")} />
+              <ModePicker onPick={(m) => { setMode(m); setScreen("select"); }} />
+            </>
           ) : (
             <>
-              <Txt style={[s.title, {fontSize:22,lineHeight:28}]}>
-                Son düdük <Txt style={[s.title, s.glow]}>senden.</Txt>
-              </Txt>
-              <View style={s.row}>
-                <View style={{ flex: 1 }}>
-                  <Button
-                    secondary={mode !== "solo"}
-                    title="Tek başına"
-                    onPress={() => setMode("solo")}
-                  />
-                </View>
-                <View style={{ flex: 1 }}>
-                  <Button
-                    secondary={mode !== "friends"}
-                    title="Arkadaşınla"
-                    onPress={() => setMode("friends")}
-                  />
-                </View>
-              </View>
+              <Button secondary title="‹ Geri" onPress={() => setScreen("mode")} />
               {mode === "solo" ? (
                 <View style={s.card}>
-                  <Txt style={s.heading}>Oyununu seç</Txt>
+                  <Txt style={s.heading}>Oyun seç</Txt>
                   <Choices value={kind} onChange={setKind} />
                   {kind === "anagram" && (
                     <Difficulties value={difficulty} onChange={setDifficulty} />
                   )}
-                  <Txt style={s.small}>
-                    Antrenman · Rekorların bu cihazda saklanır. Lig puanı vermez.
-                  </Txt>
+                  <HowToPlay kind={kind} mode="solo" />
                   <Button
                     title="Oyuna gir"
                     onPress={() => {
@@ -341,6 +347,7 @@ function MobileApp() {
                       scroll.current?.scrollTo({ y: 0 });
                     }}
                   />
+                  <Txt style={s.small}>Antrenman · Rekorların bu cihazda saklanır.</Txt>
                 </View>
               ) : (
                 protectedView(
@@ -355,7 +362,6 @@ function MobileApp() {
                   </>,
                 )
               )}
-              <Button secondary title="Günlük yarış ve sıralama →" onPress={() => setDaily(true)} />
             </>
           )}
         </ScrollView>
@@ -373,7 +379,7 @@ function MobileApp() {
           }}
         >
           {[
-            ["play", "Oyna"],
+            ["play", "Ana sayfa"],
             ["league", "Ligim"],
             ["profile", "Profilim"],
           ].map(([id, label]) => (
@@ -382,6 +388,7 @@ function MobileApp() {
               accessibilityRole="tab"
               accessibilityState={{ selected: tab === id }}
               onPress={() => {
+                if (id === "play") { setScreen("home"); setDaily(false); }
                 setTab(id);
                 scroll.current?.scrollTo({ y: 0 });
               }}

@@ -17,6 +17,7 @@ import {
   Difficulties,
   Field,
   Feedback,
+  HowToPlay,
   LoadingCard,
   Txt,
   s,
@@ -136,13 +137,11 @@ export function RoomLobby({
   }
   return (
     <View style={s.gap}>
-      <Txt style={s.heading}>
-        {league ? "Lig maçı oyna" : "Arkadaşınla oyna"}
-      </Txt>
-      <Txt style={s.muted}>
+      <Txt style={s.heading}>{league ? "Lig maçı oyna" : "Oyun seç"}</Txt>
+      <Txt style={s.small}>
         {league
-          ? "Bu odadaki maçlar bu lige yazılır: galibiyet 100, beraberlik 50 puan. Maç sınırı yok."
-          : "Normal arkadaş maçı · Arkadaş rekabetine ve geçmişe yazılır. Lig puanı vermez."}
+          ? "Lig maçı · Galibiyet 100, beraberlik 50 puan"
+          : "Arkadaş maçı · Lig puanı vermez"}
       </Txt>
       <Choices value={kind} onChange={setKind} disabled={busy} />
       {kind === "anagram" && (
@@ -152,6 +151,7 @@ export function RoomLobby({
           disabled={busy}
         />
       )}
+      <HowToPlay kind={kind} mode="friends" />
       <Button
         disabled={busy}
         title={league ? "Lig maçı için oda aç" : "Oda aç"}

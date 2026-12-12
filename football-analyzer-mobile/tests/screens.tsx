@@ -7,7 +7,9 @@ import Room from '../game/Rooms';
 import {roomResult} from '../game/RoomSummary';
 import Profile from '../account/Profile';
 import League from '../account/League';
-import {Button} from '../ui';
+import {Button,HowToPlay} from '../ui';
+import Home,{ModePicker,ProfileChip} from '../game/Home';
+import {howToPlay} from '../../src/lib/how-to-play';
 import PlayerPicker from '../game/PlayerPicker';
 import questions from '../../src/lib/more-less-questions.json';
 import {careerTrails} from '../../src/lib/career';
@@ -80,6 +82,20 @@ async function run(){
  assert.ok(text(r).includes('AKTİF LİGİNCartier'));assert.equal(r.root.findAllByType('TextInput').length,0);nativeText(r.toJSON());
  await press(r,'⚽ Maç odaları');assert.ok(text(r).includes('Cartier · Lig odaları'));nativeText(r.toJSON());
  await press(r,'Lig değiştir');await press(r,'Arkadaşlar');assert.ok(text(r).includes('AKTİF LİGİNArkadaşlar'));assert.ok(text(r).includes('Arkadaşlar · Sıralama'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ const tap=async(label:string)=>{const p=r.root.findAll((n:any)=>n.type==='Pressable'&&n.props.accessibilityLabel===label)[0];assert.ok(p,`Missing pressable ${label}`);await act(async()=>{p.props.onPress();});};
+ g.rpcMock=async(name:string)=>{if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_league')return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[{id:'vito',rank:2,points:350}]};if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'',avatar:''};return null;};
+ const opened:string[]=[];
+ await act(async()=>{r=create(<Home userId="vito" onPlay={()=>opened.push('play')} onDaily={()=>opened.push('daily')} onLeague={()=>opened.push('league')}/>);});
+ assert.ok(text(r).includes('Oyna'));assert.ok(text(r).includes('Günün yarışı'));assert.ok(text(r).includes('Cartier'));assert.ok(text(r).includes('+1'));assert.ok(text(r).includes('#2 · 350 puan'));nativeText(r.toJSON());
+ await tap('Oyna');await tap('Günün yarışı');await tap('Lig: Cartier');assert.deepEqual(opened,['play','daily','league']);await act(async()=>r.unmount());
+ await act(async()=>{r=create(<Home onPlay={()=>{}} onDaily={()=>{}} onLeague={()=>{}}/>);});assert.ok(!text(r).includes('🏆'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ let picked='';await act(async()=>{r=create(<ModePicker onPick={m=>{picked=m;}}/>);});assert.ok(text(r).includes('Tek başına'));await tap('Arkadaşınla');assert.equal(picked,'friends');nativeText(r.toJSON());await act(async()=>r.unmount());
+ await act(async()=>{r=create(<ProfileChip signedIn onPress={()=>{}}/>);});assert.equal(text(r),'V');await act(async()=>r.unmount());
+ await act(async()=>{r=create(<ProfileChip signedIn={false} onPress={()=>{}}/>);});assert.equal(text(r),'Giriş yap');await act(async()=>r.unmount());
+ await act(async()=>{r=create(<HowToPlay kind="clubs" mode="friends"/>);});assert.ok(text(r).includes('Nasıl oynanır?'));assert.ok(!text(r).includes('Örnek'));
+ await tap('Nasıl oynanır?');assert.ok(text(r).includes('1. İkiniz de gizlice bir kulüp seçer.'));assert.ok(text(r).includes('3. '));assert.ok(text(r).includes('Örnek: Sen Ajax, rakibin Inter → Wesley Sneijder'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ for(const [mode,guides] of Object.entries(howToPlay))for(const kind of ['clubs','anagram','career','more_less'] as const){const guide=(guides as any)[kind];assert.ok(guide,`${mode}/${kind} guide`);assert.ok(guide.steps.length>=2&&guide.steps.length<=3,`${mode}/${kind} steps`);assert.ok(guide.example.length>0);}
+ console.log('PASS: home screen (play, daily, league status), mode picker, profile chip, how-to-play guide.');
  console.log('PASS: mobile game flows, profile summary/edit/cancel, active league switching, room context and native text nesting.');
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});

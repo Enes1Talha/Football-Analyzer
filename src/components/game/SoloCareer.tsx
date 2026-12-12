@@ -4,6 +4,7 @@ import {useEffect,useRef,useState} from 'react';
 import {careerPoints,pickCareer,type CareerTrail} from '@/lib/career';
 import CareerRoute from './CareerRoute';
 import CareerPlayerPicker from './CareerPlayerPicker';
+import HowToPlay from './HowToPlay';
 const primary='rounded-lg bg-neon-green px-5 py-3 font-bold text-black disabled:opacity-40';
 const secondary='rounded-lg border border-pitch-border px-4 py-3 text-sm text-zinc-300';
 const initial={played:0,correct:0,streak:0,bestStreak:0,bestClues:0,points:0};
@@ -26,9 +27,9 @@ export default function SoloCareer({onBack,onActive}:{onBack:()=>void;onActive:(
  }
  function back(){if(!finished.current)finish(false);onActive(false);onBack();}
  return <SoloStage active={phase!=="setup"} kind="career"><section className="card-glow p-5 sm:p-6 space-y-5">
-  <div className="solo-game-intro"><h2 className="text-2xl font-bold">Kariyer Rotası</h2><p className="mt-2 text-sm text-zinc-400">Kulüpleri takip et. Futbolcuyu bul.</p></div>
+  <div className="solo-game-intro"><h2 className="text-xl font-bold">Kariyer Rotası</h2></div>
   <div className="grid grid-cols-3 gap-2 text-center text-xs text-zinc-400">{[['Seri',stats.streak],['En iyi seri',stats.bestStreak],['En az ipucu',stats.bestClues||'—']].map(([label,value])=><div key={label} className="bg-pitch-dark rounded-lg p-3"><strong className="block text-xl text-neon-green">{value}</strong>{label}</div>)}</div>
-  {phase==='setup'&&<><p className="text-sm text-zinc-400">İlk iki kulüp açılır. Bulamazsan sıradaki kulübü açabilirsin. Süre sınırı yok; az ipucuyla bilmek daha iyi. Son kulüp de açılır ama oyuncunun adı gizli kalır.</p><button onClick={begin} className={`${primary} w-full`}>Rotayı başlat</button></>}
+  {phase==='setup'&&<><HowToPlay kind="career" mode="solo"/><button onClick={begin} className={`${primary} w-full`}>Rotayı başlat</button></>}
   {phase==='countdown'&&<div role="status" className="py-8 text-center text-6xl font-black text-neon-green">{countdown||'…'}</div>}
   {trail&&(phase==='playing'||phase==='result')&&<>
    <p className="text-xs text-zinc-400">{phase==='result'?`${revealed} ipucuyla ${won?'bildin':'pas geçtin'}`:`${revealed} / ${trail.stages.length} kulüp açık`}</p>
@@ -41,7 +42,7 @@ export default function SoloCareer({onBack,onActive}:{onBack:()=>void;onActive:(
   </>}
 
   {confirm?<div className="space-y-3"><p className="text-sm text-zinc-400">Turu bırakmak serini sıfırlar.</p><button onClick={back} className={secondary}>Turu bırak</button><button onClick={()=>setConfirm(false)} className="ml-4 text-sm">Devam et</button></div>:<button onClick={()=>finished.current?back():setConfirm(true)} className="text-sm text-zinc-400">Oyun seçimine dön</button>}
-  <p className="text-xs text-zinc-500">{stats.points} antrenman puanı · {stats.correct} doğru / {stats.played} tur · Rekorlar bu tarayıcıda saklanır. Arkadaş maçlarının puanını etkilemez.</p>
+  <p className="text-xs text-zinc-500">{stats.points} antrenman puanı · {stats.correct} doğru / {stats.played} tur · Rekorlar bu tarayıcıda saklanır.</p>
   {warning&&<p role="alert" className="text-xs text-neon-yellow">{warning}</p>}
  </section></SoloStage>;
 }

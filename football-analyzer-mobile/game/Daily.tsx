@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AppState, Share, View } from "react-native";
 import { rpc } from "../account/api";
-import { Button, Choices, Feedback, Txt, s, names, type Kind, LoadingCard } from "../ui";
+import { Button, Choices, Feedback, HowToPlay, Txt, s, names, type Kind, LoadingCard } from "../ui";
 import PlayerPicker from "./PlayerPicker";
 import {
   Comparison,
@@ -160,11 +160,10 @@ export default function Daily() {
     locked = busy || (kind === "anagram" && seconds === 0);
   return (
     <View style={s.gap}>
-      <Txt style={s.title}>Günlük yarış</Txt>
-      <Txt style={s.muted}>
-        Herkese aynı soru · Her oyunda günde bir sonuç · Türkiye saati
-      </Txt>
+      <Txt style={s.title}>Günün yarışı</Txt>
+      <Txt style={s.small}>Herkese aynı soru · Her oyunda günde bir hak</Txt>
       <Choices value={kind} disabled={busy} onChange={setKind} />
+      {!state?.started && <HowToPlay kind={kind} mode="daily" />}
       {!state && !error && <LoadingCard label="Bugünün sorusu hazırlanıyor…" />}
       {state && (
         <View style={s.card}>

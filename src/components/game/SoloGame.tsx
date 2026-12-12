@@ -6,6 +6,7 @@ import {useEffect,useRef,useState} from 'react';
 import AnagramSuggestions from './AnagramSuggestions';
 import DifficultyPicker from './DifficultyPicker';
 import SoloCareer from './SoloCareer';
+import HowToPlay from './HowToPlay';
 import {SoloMoreLess} from './MoreLess';
 import {answersFor,searchPlayers} from '../../../football-analyzer-mobile/game/data';
 import {durations,emptyRecord,isCorrect,makeRound,recordResult,validRecord,type Difficulty,type SoloKind,type SoloRecord,type SoloRound} from '@/lib/solo-game';
@@ -78,11 +79,11 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
  if(kind==='more_less')return <SoloMoreLess onActive={onActive} onBack={()=>setKind('anagram')}/>;
  if(kind==='career')return <SoloCareer onActive={onActive} onBack={()=>setKind('anagram')}/>;
  return <SoloStage active={phase!=="setup"} kind={kind}><section className="card-glow p-5 sm:p-6 space-y-5">
-  <div className="solo-game-intro"><h2 className="text-xl font-bold">{phase==='setup'?'Kendi rekorunu geç':kind==='anagram'?'Karışık Harfler':'İki Kulüp, Bir İsim'}</h2><p className="mt-2 text-xs text-zinc-400">Tek kişilik · Rekabet puanını etkilemez</p></div>
+  <div className="solo-game-intro"><h2 className="text-xl font-bold">{phase==='setup'?'Oyun seç':kind==='anagram'?'Karışık Harfler':'İki Kulüp, Bir İsim'}</h2></div>
   {phase==='setup'&&<>
-   <div className="grid grid-cols-2 gap-2 sm:gap-3">{([['anagram','Karışık Harfler','Süre dolmadan futbolcunun adını çöz.'],['clubs','İki Kulüp, Bir İsim','İki kulübün ortak futbolcusunu bul. Süre sınırı yok.'],['career','Kariyer Rotası','Kulüpler sırayla açılır. Bu futbolcu kim?'],['more_less','Hangisi Daha Fazla?','İki futbolcu, tek seçim. Sayıları karşılaştır.']] as const).map(([id,title,description])=><button key={id} aria-pressed={kind===id} onClick={()=>{setKind(id);setRound(null);}} className={`game-choice rounded-xl border p-3 sm:p-5 text-left ${kind===id?'border-neon-green bg-neon-green/5':'border-pitch-border'}`}><span className="flex items-center gap-2 sm:gap-3"><GameIcon kind={id} selected={kind===id}/><strong className="min-w-0 text-sm sm:text-base">{title}</strong></span><span className="block mt-2 text-xs text-zinc-400">{description}</span></button>)}</div>
+   <div className="grid grid-cols-2 gap-2 sm:gap-3">{([['anagram','Karışık Harfler','Harfleri süre bitmeden çöz.'],['clubs','İki Kulüp, Bir İsim','Ortak futbolcuyu bul.'],['career','Kariyer Rotası','Rotadan futbolcuyu tanı.'],['more_less','Hangisi Daha Fazla?','Sayıları karşılaştır.']] as const).map(([id,title,description])=><button key={id} aria-pressed={kind===id} onClick={()=>{setKind(id);setRound(null);}} className={`game-choice rounded-xl border p-3 sm:p-5 text-left ${kind===id?'border-neon-green bg-neon-green/5':'border-pitch-border'}`}><span className="flex items-center gap-2 sm:gap-3"><GameIcon kind={id} selected={kind===id}/><strong className="min-w-0 text-sm sm:text-base">{title}</strong></span><span className="block mt-2 text-xs text-zinc-400">{description}</span></button>)}</div>
    {kind==='anagram'&&<DifficultyPicker value={difficulty} onChange={setDifficulty}/>}
-   <p className="text-sm text-zinc-400">Her turdan sonra devam etmek sana kalmış. Yanlış denemede tekrar cevaplayabilirsin; pas geçmek veya sürenin bitmesi serini sıfırlar.</p>
+   <HowToPlay kind={kind} mode="solo"/>
   </>}
   <div className="grid grid-cols-3 gap-2 text-center text-xs text-zinc-400"><div className="bg-pitch-dark rounded-lg p-3"><strong className="block text-xl text-white">{record.streak}</strong>Doğru serisi</div><div className="bg-pitch-dark rounded-lg p-3"><strong className="block text-xl text-neon-green">{record.bestStreak}</strong>En iyi seri</div><div className="bg-pitch-dark rounded-lg p-3"><strong className="block text-xl text-white">{record.bestMs===null?'—':`${(record.bestMs/1000).toFixed(1)} sn`}</strong>En hızlı doğru</div></div>
   {phase==='setup'?<button onClick={begin} className={`${button} w-full`}>{kind==='anagram'?`${labels[difficulty]} · Başlat`:'Oyunu başlat'}</button>:<>
@@ -95,7 +96,7 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
    {phase==='result'&&feedback&&(won?<p role="status" className="text-neon-green">{feedback}</p>:<AnswerFeedback title="Tur tamamlandı." message={feedback}/>)}
    {confirmExit?<div className="rounded-lg border border-pitch-border p-4 space-y-3"><p className="text-sm">Bu turu bitirmek doğru serini sıfırlar. Çıkmak istiyor musun?</p><div className="flex gap-3"><button onClick={leave} className={secondary}>Turu bitir</button><button onClick={()=>setConfirmExit(false)} className={secondary}>Devam et</button></div></div>:<button onClick={()=>finished.current?leave():setConfirmExit(true)} className="text-sm text-zinc-400">Oyun seçimine dön</button>}
   </>}
-  <p className="text-xs text-zinc-500">{record.correct} doğru / {record.played} tur · Rekorlar bu tarayıcıda saklanır; başka cihaza taşınmaz. {kind==='anagram'?'Her zorluğun rekoru ayrıdır.':''}</p>
+  <p className="text-xs text-zinc-500">{record.correct} doğru / {record.played} tur · Rekorlar bu tarayıcıda saklanır.{kind==='anagram'?' Her zorluğun rekoru ayrı.':''}</p>
   {storageWarning&&<p role="alert" className="text-xs text-neon-yellow">{storageWarning}</p>}
  </section></SoloStage>;
 }

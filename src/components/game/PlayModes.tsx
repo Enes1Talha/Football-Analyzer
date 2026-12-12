@@ -1,25 +1,66 @@
 "use client";
 import {useEffect,useState} from 'react';
-import GameLobby from './GameLobby';
+import GameLobby,{type AccountInfo,type LobbyTab} from './GameLobby';
 import SoloGame from './SoloGame';
 import DailyChallenge from './DailyChallenge';
+import BrandLogo from './BrandLogo';
+import ProfileAvatar from './ProfileAvatar';
+import LeagueStatus from './LeagueStatus';
 import {supabase} from '@/lib/supabase';
 
+type Screen='home'|'mode'|'solo'|'friends'|'daily';
+const back:Record<Screen,Screen>={home:'home',mode:'home',solo:'mode',friends:'mode',daily:'home'};
+
 export default function PlayModes() {
- const [mode,setMode]=useState<'solo'|'friends'|'daily'>('solo');
+ const [screen,setScreen]=useState<Screen>('home');
  const [active,setActive]=useState(false);
+ const [lobbyTab,setLobbyTab]=useState<LobbyTab>('play');
+ const [account,setAccount]=useState<AccountInfo|null>(null);
+ const [tabRequest,setTabRequest]=useState<{tab:LobbyTab;n:number}|null>(null);
+ const [friendsBack,setFriendsBack]=useState<Screen>('mode');
  useEffect(()=>{
   const params=new URLSearchParams(location.search);
-  if(params.has('daily'))setMode('daily');
-  if(params.has('room') || params.has('group') || location.hash.includes('access_token') || params.has('code')) setMode('friends');
-  const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){setMode('friends');setActive(false);}});
+  if(params.has('daily'))setScreen('daily');
+  if(params.has('room') || params.has('group') || location.hash.includes('access_token') || params.has('code')){setFriendsBack('home');setScreen('friends');}
+  const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){setFriendsBack('home');setScreen('friends');setActive(false);}});
   return ()=>data.subscription.unsubscribe();
  },[]);
- return <div className="space-y-5">
-  {!active && <div aria-label="Oynama biçimi" className="grid grid-cols-2 gap-3">{([['solo','Tek başına'],['friends','Arkadaşınla']] as const).map(([id,label])=><button key={id} aria-pressed={mode===id} onClick={()=>setMode(id)} className={`rounded-xl border px-4 py-4 font-bold ${mode===id?'border-neon-green bg-neon-green text-black':'border-pitch-border bg-pitch-dark text-zinc-400'}`}>{label}</button>)}</div>}
-  {mode==='solo'&&<SoloGame onActive={setActive}/>}
-  {!active&&mode!=='daily'&&<button onClick={()=>setMode('daily')} className="w-full rounded-xl border border-neon-cyan/40 p-4 text-left"><span className="block font-bold text-neon-cyan">Günlük yarış ve sıralama →</span><span className="text-sm text-zinc-400">Dört oyun · Günlük puan · Haftalık rekabet</span></button>}
-  {mode==='daily'&&<DailyChallenge onLogin={()=>setMode('friends')}/>}
-  <div hidden={mode!=='friends'}><GameLobby onActive={setActive}/></div>
- </div>;
+ function go(next:Screen){setScreen(next);window.scrollTo?.({top:0});}
+ function openFriends(tab:LobbyTab,from:Screen){setLobbyTab(tab);setTabRequest(r=>({tab,n:(r?.n||0)+1}));setFriendsBack(from==='friends'?'home':from);go('friends');}
+ const backTarget=screen==='friends'?friendsBack:back[screen];
+ return <>
+  <header className="sticky top-0 z-30 border-b border-pitch-border bg-pitch-dark/95 backdrop-blur">
+   <nav aria-label="Ana menü" className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
+    {active?<span className="inline-flex items-center"><BrandLogo small/></span>:<button onClick={()=>go('home')} aria-label="UZAT ana ekran" className="inline-flex items-center rounded-lg"><BrandLogo small/></button>}
+    {!active&&(account?<button onClick={()=>openFriends('profile',screen)} aria-label="Profilim" className="inline-flex items-center gap-2 rounded-full text-sm text-zinc-300"><span className="hidden sm:inline max-w-[10rem] truncate">{account.displayName||`@${account.username}`}</span><ProfileAvatar photo={account.avatar} small/></button>
+     :<button onClick={()=>openFriends('play',screen)} className="rounded-lg border border-pitch-border px-3 text-sm text-zinc-300">Giriş yap</button>)}
+   </nav>
+  </header>
+  <div className="max-w-5xl mx-auto px-4 pt-4 pb-28 sm:px-6 sm:pt-8 space-y-4">
+   {!active&&screen!=='home'&&<button onClick={()=>go(backTarget)} className="text-sm text-zinc-400">‹ Geri</button>}
+   {screen==='home'&&<section aria-label="Ana ekran" className="mx-auto max-w-xl space-y-4 pt-6 sm:pt-12">
+    <button onClick={()=>openFriends(account?'profile':'play','home')} className="w-full flex items-center gap-4 rounded-2xl border border-pitch-border bg-pitch-dark p-5 text-left">
+     <ProfileAvatar photo={account?.avatar}/>
+     <span className="min-w-0 flex-1">{account?<><span className="block truncate text-xl font-bold">{account.displayName||account.username}</span><span className="block text-sm text-zinc-400">@{account.username}</span></>:<><span className="block text-xl font-bold">Giriş yap</span><span className="block mt-1 text-sm text-zinc-400">Kendi adınla sahaya çık.</span></>}</span>
+     <span aria-hidden="true" className="text-neon-cyan">→</span>
+    </button>
+    <button onClick={()=>go('mode')} className="w-full flex items-center justify-center gap-3 rounded-xl bg-neon-green px-5 py-4 text-xl font-bold text-black"><span aria-hidden="true" className="text-base">▶</span> Oyna</button>
+    <button onClick={()=>go('daily')} className="w-full rounded-2xl border border-neon-cyan/40 bg-pitch-dark p-5 text-left">
+     <span className="flex items-center justify-between gap-3"><span><span className="block text-lg font-bold text-neon-cyan">Günün yarışı</span><span className="block mt-1 text-sm text-zinc-400">Dört oyun · Her oyunda tek hak</span></span><span aria-hidden="true" className="text-2xl text-neon-cyan">→</span></span>
+    </button>
+    {account&&<LeagueStatus key={account.username} onOpen={()=>openFriends('groups','home')}/>}
+   </section>}
+   {screen==='mode'&&<section aria-label="Oynama biçimi" className="space-y-3">
+    <h1 className="text-xl font-bold">Nasıl oynayalım?</h1>
+    <div className="grid grid-cols-2 gap-3">
+     <button onClick={()=>go('solo')} className="rounded-2xl border border-neon-green/50 bg-neon-green/5 p-5 sm:p-8 text-left"><span className="block text-lg sm:text-2xl font-black text-neon-green">Tek başına</span><span className="block mt-1 text-xs sm:text-sm text-zinc-400">Rekorunu kır</span></button>
+     <button onClick={()=>openFriends('play','mode')} className="rounded-2xl border border-neon-cyan/50 bg-neon-cyan/5 p-5 sm:p-8 text-left"><span className="block text-lg sm:text-2xl font-black text-neon-cyan">Arkadaşınla</span><span className="block mt-1 text-xs sm:text-sm text-zinc-400">Oda aç, meydan oku</span></button>
+    </div>
+   </section>}
+   {screen==='solo'&&<SoloGame onActive={setActive}/>}
+   {screen==='daily'&&<DailyChallenge onLogin={()=>openFriends('play','daily')}/>}
+   <div hidden={screen!=='friends'}><GameLobby onActive={setActive} onAccount={setAccount} tabRequest={tabRequest} onTabChange={setLobbyTab}/></div>
+  </div>
+  {!active&&<nav aria-label="Alt menü" className="fixed bottom-0 inset-x-0 z-30 border-t border-pitch-border bg-pitch-dark/95 backdrop-blur pb-[env(safe-area-inset-bottom)]"><div className="mx-auto max-w-xl grid grid-cols-3 gap-2 p-3">{([['home','Ana sayfa'],['groups','Ligim'],['profile','Profilim']] as const).map(([id,label])=>{const selected=id==='home'?screen!=='friends'||lobbyTab==='play':screen==='friends'&&(id==='groups'?lobbyTab==='groups':['profile','rivals','leaderboard','history'].includes(lobbyTab));return <button key={id} aria-current={selected?'page':undefined} onClick={()=>id==='home'?go('home'):openFriends(id,'home')} className={`min-h-12 rounded-xl text-sm font-bold ${selected?'border border-neon-green/50 bg-neon-green/5 text-neon-green':'text-zinc-400'}`}>{label}</button>;})}</div></nav>}
+ </>;
 }
