@@ -1,7 +1,7 @@
 import {displayWord} from '../../src/lib/anagram-display';
 import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
-import { Alert, AppState, Modal, Share, View } from "react-native";
+import { Alert, AppState, Keyboard, Modal, ScrollView, Share, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { rpc } from "../account/api";
 import { inviteMessage } from "./invite";
@@ -12,7 +12,7 @@ import {
   countdownSeconds,
   clubStartsAt,
 } from "../../src/lib/room-clock";
-import { players, resolveClub, normalizeName } from "./data";
+import { resolveClub, matchingClubs, duelClubs } from "./data";
 import {
   Button,
   Choices,
@@ -30,7 +30,7 @@ import {
 import PlayerPicker from "./PlayerPicker";
 import { Comparison, Route } from "./Questions";
 import RoomSummary, { roomResult } from "./RoomSummary";
-const clubs = Array.from(new Set(players.flatMap((p) => [...p.clubs]))).sort();
+
 export function RoomLobby({
   onEnter,
   league,
@@ -217,6 +217,7 @@ export default function Room({
     [error, setError] = useState(""),
     [feedback, setFeedback] = useState(""),
     [connection, setConnection] = useState(""),
+    [clubList, setClubList] = useState<'all'|'search'|null>(null),
     [team, setTeam] = useState(""),
     [now, setNow] = useState(0),
     [switching, setSwitching] = useState(false),
@@ -227,6 +228,7 @@ export default function Room({
     clock = useRef(new RoomClock()),
     mounted = useRef(true);
   const done = state.status === "finished" || state.status === "void";
+  const options = clubList === "search" ? matchingClubs(team) : duelClubs;
   const game = state.gameKind || "clubs";
   function accept(next: RoomState) {
     if (next.code !== current.current.code) return;
@@ -236,6 +238,7 @@ export default function Room({
       next.round !== current.current.round;
     if (changed) {
       setFeedback("");
+      setClubList(null);
       setTeam("");
       setSwitching(false);
     }
@@ -383,22 +386,20 @@ export default function Room({
           <Field
             value={state.team || team}
             editable={!state.team && !busy}
-            onChangeText={setTeam}
+            onChangeText={value => { setTeam(value); setClubList("search"); setError(""); }}
             placeholder="Takım adı"
           />
-          {!state.team &&
-            team.length >= 2 &&
-            clubs
-              .filter((c) => normalizeName(c).includes(normalizeName(team)))
-              .slice(0, 8)
-              .map((c) => (
-                <Button
-                  key={c}
-                  secondary
-                  title={c}
-                  onPress={() => setTeam(c)}
-                />
-              ))}
+          {!state.team && <>
+            <Button secondary disabled={busy}
+              title={clubList === "all" ? "Listeyi kapat ▴" : "Tüm takımları göster ▾"}
+              onPress={() => { Keyboard.dismiss(); setClubList(clubList === "all" ? null : "all"); }} />
+            {clubList && <ScrollView key={clubList+team} nestedScrollEnabled keyboardShouldPersistTaps="handled"
+              style={{maxHeight:220}} contentContainerStyle={{gap:6}}>
+              {options.map(c => <Button key={c} title={c} secondary disabled={busy}
+                onPress={() => { Keyboard.dismiss(); setTeam(c); setClubList(null); setError(""); }} />)}
+              {!options.length && <Txt style={s.muted}>Takım bulunamadı.</Txt>}
+            </ScrollView>}
+          </>}
           <Button
             disabled={busy || !!state.team || !resolveClub(team)}
             title={state.team ? "Seçimin kilitlendi" : "Hazırım"}

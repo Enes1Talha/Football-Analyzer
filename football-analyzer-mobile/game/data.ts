@@ -73,11 +73,19 @@ export function searchPlayers(query: string) {
     .slice(0, 12);
 }
 
+export const duelClubs = Array.from(new Set(players.flatMap(p => [...p.clubs]))).sort();
+
+export function matchingClubs(query: string) {
+  const term = normalizeName(query);
+  if (!term) return duelClubs;
+  const exact = resolveClub(query);
+  return duelClubs.filter(club => club === exact || normalizeName(club).includes(term));
+}
+
 export function resolveClub(query: string) {
   const aliases: Record<string, string> = { gs: "Galatasaray", fb: "Fenerbahçe", bjk: "Beşiktaş", ts: "Trabzonspor", "man utd": "Manchester United", "man united": "Manchester United", "man city": "Manchester City", psg: "Paris Saint-Germain", "real madrid": "Real Madrid", barca: "Barcelona", "bayern munih": "Bayern Munich", "atletico madrid": "Atlético Madrid" };
   const normalized = normalizeName(query);
-  const available = Array.from(new Set(players.flatMap(p => [...p.clubs])));
-  return available.find(club => normalizeName(club) === normalized || club === aliases[normalized]);
+  return duelClubs.find(club => normalizeName(club) === normalized || club === aliases[normalized]);
 }
 
 export function answersFor(pair: readonly string[]) {

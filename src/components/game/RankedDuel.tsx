@@ -1,12 +1,12 @@
 "use client";
 import AnswerFeedback from "./AnswerFeedback";
 import { useEffect, useRef, useState } from "react";
-import { players, searchPlayers, resolveClub } from "../../../football-analyzer-mobile/game/data";
+import { players, searchPlayers, resolveClub, duelClubs as clubs, matchingClubs } from "../../../football-analyzer-mobile/game/data";
 import { roomAction, RoomState } from "@/lib/game";
 import { mergeRoomState } from "@/lib/game-room-state";
 import { clubStartsAt, countdownSeconds } from "@/lib/room-clock";
 import useRoomClock from "./useRoomClock";
-const clubs = Array.from(new Set(players.flatMap((player) => [...player.clubs]))).sort();
+
 const button = "rounded-lg bg-neon-green px-5 py-3 font-mono text-sm font-bold text-black disabled:opacity-40";
 const input = "w-full rounded-lg border border-pitch-border bg-pitch-dark p-4 text-white focus:outline-none focus:ring-1 focus:ring-neon-green";
 
@@ -14,6 +14,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
   const [state, setState] = useState(initial);
  const [connectionError,setConnectionError]=useState('');
  const pending=useRef(false);
+  const [clubList, setClubList] = useState<'all'|'search'|null>(null);
   const [team, setTeam] = useState(initial.team || "");
   const [query, setQuery] = useState("");
   const [dismissed,setDismissed]=useState(false);
@@ -45,7 +46,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     void poll();
     return () => { active = false; clearTimeout(timer); };
   }, [initial.code, finished]);
-  useEffect(()=>{setTeam("");setQuery("");setDismissed(false);setFeedback("");setConfirmLeave(false);},[state.round]);
+  useEffect(()=>{setClubList(null);setTeam("");setQuery("");setDismissed(false);setFeedback("");setConfirmLeave(false);},[state.round]);
   async function act(action: string, value = "") {
     if(pending.current)return; pending.current=true;
     setBusy(true); setError("");
@@ -58,6 +59,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     finally { pending.current=false; setBusy(false); }
   }
   const suggestions = dismissed?[]:searchPlayers(query);
+  const options = clubList === "search" ? matchingClubs(team) : clubs;
   const open = Boolean(state.opponentTeam) && (remaining === 0 || state.remaining === 0);
   return <section className="card-glow p-5 sm:p-8 space-y-6">
     <div className="flex justify-between gap-4 font-mono text-xs text-zinc-400">
@@ -80,9 +82,24 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     {!finished && !state.roundDone && state.remaining === null && <>
       <h2 className="text-xl font-black">Takımını gizli seç</h2>
       <p className="font-mono text-sm text-zinc-400">İkiniz de hazır olduğunuzda 3 saniyelik geri sayım başlayacak.</p>
-      <label htmlFor="club" className="block text-sm">Senin takımın</label>
-      <input id="club" list="duel-clubs" autoComplete="off" disabled={!!state.team || busy} className={input} value={state.team || team} onChange={(e) => setTeam(e.target.value)} placeholder="Takım adı yaz" />
-      <datalist id="duel-clubs">{clubs.map((club) => <option key={club} value={club} />)}</datalist>
+      <div className="min-w-0 space-y-2" onKeyDown={e=>{if(e.key==='Escape')setClubList(null);}}>
+        <label htmlFor="club" className="block text-sm">Senin takımın</label>
+        <input id="club" autoComplete="off" disabled={!!state.team || busy} className={input} value={state.team || team}
+          onChange={e=>{setTeam(e.target.value);setClubList('search');setError('');}} placeholder="Takım adı yaz" />
+        {!state.team && <>
+          <button type="button" disabled={busy} aria-expanded={!!clubList} aria-controls="duel-clubs"
+            className="flex min-h-12 w-full items-center justify-between rounded-lg border border-neon-green/50 bg-neon-green/5 px-4 py-3 font-bold text-neon-green"
+            onClick={()=>setClubList(clubList==='all'?null:'all')}>
+            {clubList==='all'?'Listeyi kapat':'Tüm takımları göster'}<span aria-hidden="true">{clubList==='all'?'▴':'▾'}</span>
+          </button>
+          <div id="duel-clubs" hidden={!clubList} key={clubList+team} className="max-h-56 overflow-y-auto overscroll-contain rounded-lg border border-pitch-border bg-pitch-dark">
+            {clubList && options.map(club=><button type="button" key={club} disabled={busy}
+              className="block min-h-12 w-full border-b border-pitch-border px-4 py-3 text-left last:border-0 hover:bg-white/10 focus:bg-white/10"
+              onClick={()=>{setTeam(club);setClubList(null);setError('');}}>{club}</button>)}
+            {!options.length && <p className="p-3 text-sm text-zinc-400">Takım bulunamadı.</p>}
+          </div>
+        </>}
+      </div>
       <button disabled={!!state.team || busy} className={button} onClick={() => {
         const canonical = resolveClub(team);
         if (!canonical) { setError("Listeden bir takım seç."); return; }

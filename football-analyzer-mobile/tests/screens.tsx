@@ -67,7 +67,13 @@ async function run(){
  g.rpcMock=async(name:string,args:any)=>{calls.push({name,args});return {...initial,serverMs:++time,team:args?.p_action==='ready'?args.p_value:null};};
  await act(async()=>{r=create(<Room initial={initial} onExit={()=>{}} onState={()=>{}}/>);});
  assert.ok(text(r).includes('Takımı gizli'));
- const input=r.root.findByType('TextInput');await act(async()=>input.props.onChangeText('Ajax'));await press(r,'Hazırım');
+ const input=r.root.findByType('TextInput');
+ await press(r,'Tüm takımları göster');
+ assert.ok(button(r,'Trabzonspor'));await press(r,'Listeyi kapat');
+ await act(async()=>input.props.onChangeText('fb'));assert.ok(button(r,'Fenerbahçe'));
+ await press(r,'Tüm takımları göster');await press(r,'Ajax');
+ assert.equal(input.props.value,'Ajax');assert.ok(!text(r).includes('Trabzonspor'));
+ await press(r,'Hazırım');
  const request=calls.find(c=>c.name==='game_session'&&c.args.p_action==='ready');assert.equal(request.args.p_match,'m1');assert.equal(request.args.p_round,1);assert.equal(request.args.p_value,'Ajax');
  assert.ok(text(r).includes('Seçimin kilitlendi'));
  await act(async()=>r.unmount());
