@@ -617,6 +617,16 @@ const recentMigration=readFileSync(new URL('202612110001_recent_research.sql',mi
 await db.exec(recentMigration);await db.exec(recentMigration);
 const prelaunchMigration=readFileSync(new URL('202612120001_prelaunch_research.sql',migrations),'utf8');
 await db.exec(prelaunchMigration);await db.exec(prelaunchMigration);
+const expansion=readFileSync(new URL('202612140002_two_clubs_expansion.sql',migrations),'utf8');
+await db.exec(expansion);await db.exec(expansion);
+assert.equal(resolveClub('Spurs'),'Tottenham Hotspur');
+assert.equal(resolveClub('PSV'),'PSV Eindhoven');
+assert.equal(resolveClub('Leverkusen'),'Bayer Leverkusen');
+assert.ok(answersFor(['Tottenham Hotspur','Bayern Munich']).some(p=>p.name==='Harry Kane'));
+assert.ok(answersFor(['Napoli','Galatasaray']).some(p=>p.name==='Victor Osimhen'));
+assert.ok(answersFor(['Sevilla','Bayern Munich']).some(p=>p.name==='Tanguy Nianzou'));
+assert.equal(latestPlayers.reduce((total,p)=>total+p.clubs.length,0),2169);
+assert.equal((await db.query('select count(*)::int n from (select distinct a,b from public.game_players p cross join lateral unnest(p.clubs) a cross join lateral unnest(p.clubs) b where a<b) pairs')).rows[0].n,489);
 assert.deepEqual((await db.query('select * from public.game_rooms order by code')).rows,resultsBefore.rows);
 assert.deepEqual((await db.query('select id,name,clubs from public.game_players order by id')).rows,latestPlayers.map(({id,name,clubs})=>({id,name,clubs:[...clubs]})).sort((a,b)=>a.id.localeCompare(b.id)));
 for(const [table,file] of [['game_careers','career-trails'],['game_more_less_questions','more-less-questions']]){
@@ -626,9 +636,9 @@ for(const [table,file] of [['game_careers','career-trails'],['game_more_less_que
 }
 const latestWords=JSON.parse(readFileSync(new URL('../src/lib/solo-anagrams.json',import.meta.url),'utf8'));
 assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,latestWords.map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
-assert.equal(latestPlayers.length,673);assert.equal(latestWords.length,623);
+assert.equal(latestPlayers.length,753);assert.equal(latestWords.length,623);
 assert.equal((await db.query("select count(*)::int as n from public.game_careers where data->'stages' @> '[{\"endYear\":null}]'::jsonb")).rows[0].n,JSON.parse(readFileSync(new URL('../src/lib/career-trails.json',import.meta.url),'utf8')).filter(r=>r.stages.some(s=>s.endYear===null)).length);
-console.log('PASS: recent batch catalog parity, 673 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
+console.log('PASS: recent batch catalog parity, 753 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
 await db.exec('reset role');
 await db.exec(readFileSync(new URL('202612130001_comparison_speed.sql',migrations),'utf8'));
 for(const [first,firstRight,secondRight] of [[1,true,true],[0,true,true],[0,false,true],[1,true,false],[1,false,false]]){

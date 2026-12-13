@@ -1,0 +1,856 @@
+{
+  "newPlayers": [
+    {
+      "id": "k1214-axeldisasi",
+      "name": "Axel Disasi",
+      "clubs": [
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2394972"
+    },
+    {
+      "id": "k1214-benjaminsesko",
+      "name": "Benjamin Šeško",
+      "clubs": [
+        "Manchester United",
+        "RB Leipzig"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/"
+    },
+    {
+      "id": "k1214-benoitbadiashile",
+      "name": "Benoît Badiashile",
+      "clubs": [
+        "Chelsea",
+        "Napoli"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-boubacarkamara",
+      "name": "Boubacar Kamara",
+      "clubs": [
+        "Aston Villa",
+        "Marseille"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-carneychukwuemeka",
+      "name": "Carney Chukwuemeka",
+      "clubs": [
+        "Borussia Dortmund",
+        "Chelsea"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-castellolukeba",
+      "name": "Castello Lukeba",
+      "clubs": [
+        "Lyon",
+        "RB Leipzig"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388817"
+    },
+    {
+      "id": "k1214-codygakpo",
+      "name": "Cody Gakpo",
+      "clubs": [
+        "Liverpool",
+        "PSV Eindhoven"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/"
+    },
+    {
+      "id": "k1214-corentintolisso",
+      "name": "Corentin Tolisso",
+      "clubs": [
+        "Bayern Munich",
+        "Lyon"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2389109"
+    },
+    {
+      "id": "k1214-cristianromero",
+      "name": "Cristian Romero",
+      "clubs": [
+        "Atlético Madrid",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049560_FR.pdf"
+    },
+    {
+      "id": "k1214-daniolmo",
+      "name": "Dani Olmo",
+      "clubs": [
+        "Barcelona",
+        "RB Leipzig"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-danielerugani",
+      "name": "Daniele Rugani",
+      "clubs": [
+        "Ajax",
+        "Juventus"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388973"
+    },
+    {
+      "id": "k1214-dayotupamecano",
+      "name": "Dayot Upamecano",
+      "clubs": [
+        "Bayern Munich",
+        "RB Leipzig"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-diegocarlos",
+      "name": "Diego Carlos",
+      "clubs": [
+        "Aston Villa",
+        "Sevilla"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388829"
+    },
+    {
+      "id": "k1214-dominikszoboszlai",
+      "name": "Dominik Szoboszlai",
+      "clubs": [
+        "Liverpool",
+        "RB Leipzig"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/"
+    },
+    {
+      "id": "k1214-donnyvandebeek",
+      "name": "Donny van de Beek",
+      "clubs": [
+        "Ajax",
+        "Manchester United"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2320155"
+    },
+    {
+      "id": "k1214-douglasluiz",
+      "name": "Douglas Luiz",
+      "clubs": [
+        "Aston Villa",
+        "Juventus"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2417687"
+    },
+    {
+      "id": "k1214-eljifelmas",
+      "name": "Eljif Elmas",
+      "clubs": [
+        "Napoli",
+        "RB Leipzig"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388817"
+    },
+    {
+      "id": "k1214-emilianobuendia",
+      "name": "Emiliano Buendía",
+      "clubs": [
+        "Aston Villa",
+        "Bayer Leverkusen"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52683--aston-villa/squad/"
+    },
+    {
+      "id": "k1214-ericdier",
+      "name": "Eric Dier",
+      "clubs": [
+        "Bayern Munich",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/round-of-sixteen/2371450"
+    },
+    {
+      "id": "k1214-eriklamela",
+      "name": "Erik Lamela",
+      "clubs": [
+        "Sevilla",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://sevillafc.es/en/actual/news/match-report-fenerbahçe-sevilla-2223"
+    },
+    {
+      "id": "k1214-ezrikonsa",
+      "name": "Ezri Konsa",
+      "clubs": [
+        "Arsenal",
+        "Aston Villa"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-fabianruiz",
+      "name": "Fabián Ruiz",
+      "clubs": [
+        "Napoli",
+        "Paris Saint-Germain"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-saint-germain/squad/"
+    },
+    {
+      "id": "k1214-florianwirtz",
+      "name": "Florian Wirtz",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Liverpool"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-franciscoconceicao",
+      "name": "Francisco Conceição",
+      "clubs": [
+        "Juventus",
+        "Porto"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388809"
+    },
+    {
+      "id": "k1214-geoffreykondogbia",
+      "name": "Geoffrey Kondogbia",
+      "clubs": [
+        "Marseille",
+        "Valencia"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18857/quarter-final/2374203"
+    },
+    {
+      "id": "k1214-granitxhaka",
+      "name": "Granit Xhaka",
+      "clubs": [
+        "Arsenal",
+        "Bayer Leverkusen"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18857/semi-final/2374208"
+    },
+    {
+      "id": "k1214-guustil",
+      "name": "Guus Til",
+      "clubs": [
+        "Feyenoord",
+        "PSV Eindhoven"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-harrykane",
+      "name": "Harry Kane",
+      "clubs": [
+        "Bayern Munich",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-hirvinglozano",
+      "name": "Hirving Lozano",
+      "clubs": [
+        "Napoli",
+        "PSV Eindhoven"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/round-of-sixteen/2371441"
+    },
+    {
+      "id": "k1214-ianmaatsen",
+      "name": "Ian Maatsen",
+      "clubs": [
+        "Aston Villa",
+        "Borussia Dortmund"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-ibrahimmbaye",
+      "name": "Ibrahim Mbaye",
+      "clubs": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-ilimanndiaye",
+      "name": "Iliman Ndiaye",
+      "clubs": [
+        "Manchester City",
+        "Marseille"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-janisblaswich",
+      "name": "Janis Blaswich",
+      "clubs": [
+        "Bayer Leverkusen",
+        "RB Leipzig"
+      ],
+      "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/"
+    },
+    {
+      "id": "k1214-jeremiefrimpong",
+      "name": "Jeremie Frimpong",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Liverpool"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/"
+    },
+    {
+      "id": "k1214-jesuscorona",
+      "name": "Jesús Corona",
+      "clubs": [
+        "Porto",
+        "Sevilla"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18488/round-of-sixteen/2337285"
+    },
+    {
+      "id": "k1214-joeyveerman",
+      "name": "Joey Veerman",
+      "clubs": [
+        "Borussia Dortmund",
+        "PSV Eindhoven"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-jonathantah",
+      "name": "Jonathan Tah",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Bayern Munich"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-josipstanisic",
+      "name": "Josip Stanišić",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Bayern Munich"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-joskogvardiol",
+      "name": "Joško Gvardiol",
+      "clubs": [
+        "Manchester City",
+        "RB Leipzig"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-juanjesus",
+      "name": "Juan Jesus",
+      "clubs": [
+        "Napoli",
+        "Roma"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/round-of-sixteen/2371438"
+    },
+    {
+      "id": "k1214-kalidoukoulibaly",
+      "name": "Kalidou Koulibaly",
+      "clubs": [
+        "Chelsea",
+        "Napoli"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2023/2036585_FR.pdf"
+    },
+    {
+      "id": "k1214-khvichakvaratskhelia",
+      "name": "Khvicha Kvaratskhelia",
+      "clubs": [
+        "Napoli",
+        "Paris Saint-Germain"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-saint-germain/squad/"
+    },
+    {
+      "id": "k1214-kierantrippier",
+      "name": "Kieran Trippier",
+      "clubs": [
+        "Atlético Madrid",
+        "Newcastle United",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf"
+    },
+    {
+      "id": "k1214-kimminjae",
+      "name": "Kim Min-jae",
+      "clubs": [
+        "Bayern Munich",
+        "Fenerbahçe",
+        "Napoli"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-konradlaimer",
+      "name": "Konrad Laimer",
+      "clubs": [
+        "Bayern Munich",
+        "RB Leipzig"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049608_FR.pdf"
+    },
+    {
+      "id": "k1214-kostasmanolas",
+      "name": "Kostas Manolas",
+      "clubs": [
+        "Napoli",
+        "Roma"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18488/group-c/2335391"
+    },
+    {
+      "id": "k1214-leandroparedes",
+      "name": "Leandro Paredes",
+      "clubs": [
+        "Paris Saint-Germain",
+        "Roma"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18857/semi-final/2374208"
+    },
+    {
+      "id": "k1214-leongoretzka",
+      "name": "Leon Goretzka",
+      "clubs": [
+        "Aston Villa",
+        "Bayern Munich"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-leonardospinazzola",
+      "name": "Leonardo Spinazzola",
+      "clubs": [
+        "Napoli",
+        "Roma"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-loicbade",
+      "name": "Loïc Badé",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Sevilla"
+      ],
+      "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/"
+    },
+    {
+      "id": "k1214-luanperes",
+      "name": "Luan Peres",
+      "clubs": [
+        "Fenerbahçe",
+        "Marseille"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-b/2348852"
+    },
+    {
+      "id": "k1214-lucasvazquez",
+      "name": "Lucas Vázquez",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Real Madrid"
+      ],
+      "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/"
+    },
+    {
+      "id": "k1214-lutsharelgeertruida",
+      "name": "Lutsharel Geertruida",
+      "clubs": [
+        "Feyenoord",
+        "PSV Eindhoven",
+        "RB Leipzig"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-maliktillman",
+      "name": "Malik Tillman",
+      "clubs": [
+        "Bayer Leverkusen",
+        "PSV Eindhoven"
+      ],
+      "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/"
+    },
+    {
+      "id": "k1214-masongreenwood",
+      "name": "Mason Greenwood",
+      "clubs": [
+        "Fenerbahçe",
+        "Manchester United"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-matteopolitano",
+      "name": "Matteo Politano",
+      "clubs": [
+        "Inter",
+        "Napoli"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-matejkovar",
+      "name": "Matěj Kovář",
+      "clubs": [
+        "Bayer Leverkusen",
+        "PSV Eindhoven"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-maxigomez",
+      "name": "Maxi Gómez",
+      "clubs": [
+        "Trabzonspor",
+        "Valencia"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18686/group-h/2348902"
+    },
+    {
+      "id": "k1214-mitchelbakker",
+      "name": "Mitchel Bakker",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Paris Saint-Germain"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18488/round-of-sixteen/2337284"
+    },
+    {
+      "id": "k1214-nicolasjackson",
+      "name": "Nicolas Jackson",
+      "clubs": [
+        "Aston Villa",
+        "Bayern Munich"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-nicolastagliafico",
+      "name": "Nicolás Tagliafico",
+      "clubs": [
+        "Ajax",
+        "Lyon"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2389109"
+    },
+    {
+      "id": "k1214-noalang",
+      "name": "Noa Lang",
+      "clubs": [
+        "Galatasaray",
+        "Napoli",
+        "PSV Eindhoven"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-nonimadueke",
+      "name": "Noni Madueke",
+      "clubs": [
+        "Arsenal",
+        "PSV Eindhoven"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-patrickvanaanholt",
+      "name": "Patrick van Aanholt",
+      "clubs": [
+        "Galatasaray",
+        "PSV Eindhoven"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-b/2364944"
+    },
+    {
+      "id": "k1214-patrikschick",
+      "name": "Patrik Schick",
+      "clubs": [
+        "Bayer Leverkusen",
+        "RB Leipzig",
+        "Roma"
+      ],
+      "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/"
+    },
+    {
+      "id": "k1214-pierohincapie",
+      "name": "Piero Hincapié",
+      "clubs": [
+        "Arsenal",
+        "Bayer Leverkusen"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-pierrekalulu",
+      "name": "Pierre Kalulu",
+      "clubs": [
+        "AC Milan",
+        "Juventus"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388809"
+    },
+    {
+      "id": "k1214-pierreemilehojbjerg",
+      "name": "Pierre-Emile Højbjerg",
+      "clubs": [
+        "Marseille",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf"
+    },
+    {
+      "id": "k1214-piotrzielinski",
+      "name": "Piotr Zieliński",
+      "clubs": [
+        "Inter",
+        "Napoli"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2027/2049553_FR.pdf"
+    },
+    {
+      "id": "k1214-radjanainggolan",
+      "name": "Radja Nainggolan",
+      "clubs": [
+        "Inter",
+        "Roma"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2271590"
+    },
+    {
+      "id": "k1214-rasmushojlund",
+      "name": "Rasmus Højlund",
+      "clubs": [
+        "Manchester United",
+        "Napoli"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-sandrotonali",
+      "name": "Sandro Tonali",
+      "clubs": [
+        "AC Milan",
+        "Newcastle United"
+      ],
+      "source": "https://www.uefa.com/newsfiles/UCL/2024/2039110_FR.pdf"
+    },
+    {
+      "id": "k1214-sardarazmoun",
+      "name": "Sardar Azmoun",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Roma"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18857/semi-final/2374208"
+    },
+    {
+      "id": "k1214-scottmctominay",
+      "name": "Scott McTominay",
+      "clubs": [
+        "Manchester United",
+        "Napoli"
+      ],
+      "source": "https://uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-"
+    },
+    {
+      "id": "k1214-stevenbergwijn",
+      "name": "Steven Bergwijn",
+      "clubs": [
+        "Ajax",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18680/group-a/2348716"
+    },
+    {
+      "id": "k1214-tanguynianzou",
+      "name": "Tanguy Nianzou",
+      "clubs": [
+        "Bayern Munich",
+        "Sevilla"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18858/group-b/2364928"
+    },
+    {
+      "id": "k1214-timowerner",
+      "name": "Timo Werner",
+      "clubs": [
+        "Chelsea",
+        "RB Leipzig"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18680/round-of-sixteen/2350545"
+    },
+    {
+      "id": "k1214-timothyfosumensah",
+      "name": "Timothy Fosu-Mensah",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Manchester United"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/europa-league/18488/round-of-sixteen/2337284"
+    },
+    {
+      "id": "k1214-timothyweah",
+      "name": "Timothy Weah",
+      "clubs": [
+        "Juventus",
+        "Marseille"
+      ],
+      "source": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf"
+    },
+    {
+      "id": "k1214-youritielemans",
+      "name": "Youri Tielemans",
+      "clubs": [
+        "Aston Villa",
+        "Manchester United"
+      ],
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52682--manchester-united/squad/"
+    }
+  ],
+  "links": {
+    "p1211-tc-alejandrogrimaldo": [
+      "Bayer Leverkusen"
+    ],
+    "research-alexandersorloth-1995-12-05": [
+      "RB Leipzig"
+    ],
+    "wd-Q20688718": [
+      "RB Leipzig"
+    ],
+    "wd-Q137231": [
+      "Napoli"
+    ],
+    "p1211-route-barisalperyilmaz": [
+      "Galatasaray"
+    ],
+    "wd-Q1185419": [
+      "PSV Eindhoven"
+    ],
+    "wd-Q294951": [
+      "Tottenham Hotspur"
+    ],
+    "wd-Q21693199": [
+      "RB Leipzig"
+    ],
+    "wd-Q16236859": [
+      "Tottenham Hotspur"
+    ],
+    "p1211-tc-davidneres": [
+      "Napoli"
+    ],
+    "research-davinsonsanchez-batch2": [
+      "Tottenham Hotspur"
+    ],
+    "research-driesmertens-batch2": [
+      "Napoli"
+    ],
+    "p1211-tc-enzofernandez": [
+      "Manchester City"
+    ],
+    "p1211-route-fabiosilva": [
+      "Borussia Dortmund"
+    ],
+    "p1211-route-gabrielsara": [
+      "Galatasaray"
+    ],
+    "research-gedsonfernandes-1999-01-09": [
+      "Tottenham Hotspur"
+    ],
+    "uzat-1128-ibrahima-konate": [
+      "RB Leipzig"
+    ],
+    "p1211-route-ismailjakobs": [
+      "Galatasaray"
+    ],
+    "wd-Q161054": [
+      "PSV Eindhoven",
+      "Tottenham Hotspur"
+    ],
+    "wd-Q30148558": [
+      "Aston Villa"
+    ],
+    "uzat-1128-jan-vertonghen": [
+      "Tottenham Hotspur"
+    ],
+    "p1211-route-kaanayhan": [
+      "Galatasaray"
+    ],
+    "uzat-1128-kevin-de-bruyne": [
+      "Napoli"
+    ],
+    "wd-Q313911": [
+      "PSV Eindhoven"
+    ],
+    "uzat-1128-marcel-sabitzer": [
+      "RB Leipzig"
+    ],
+    "wd-Q16148978": [
+      "Aston Villa"
+    ],
+    "research-marcus-rashford-batch4": [
+      "Aston Villa"
+    ],
+    "research-mariogotze-batch3": [
+      "PSV Eindhoven"
+    ],
+    "p1211-route-mertmuldur": [
+      "Fenerbahçe"
+    ],
+    "p1211-route-paulonuachu": [
+      "Trabzonspor"
+    ],
+    "p1211-route-rolandsallai": [
+      "Galatasaray"
+    ],
+    "p1211-route-serdaraziz": [
+      "Fenerbahçe"
+    ],
+    "uzat-1128-sergino-dest": [
+      "PSV Eindhoven"
+    ],
+    "p1211-tc-tanguyndombele": [
+      "Napoli",
+      "Tottenham Hotspur"
+    ],
+    "uzat-1128-toby-alderweireld": [
+      "Tottenham Hotspur"
+    ],
+    "p1211-tc-victorlindelof": [
+      "Aston Villa"
+    ],
+    "research-victorosimhen-batch2": [
+      "Napoli"
+    ],
+    "p1211-route-wilfredndidi": [
+      "Beşiktaş"
+    ],
+    "p1211-route-wilfriedsingo": [
+      "Galatasaray"
+    ],
+    "p1211-route-yunusakgun": [
+      "Galatasaray"
+    ],
+    "p1211-route-yusufyazici": [
+      "Trabzonspor"
+    ]
+  }
+}

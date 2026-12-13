@@ -1,3 +1,4 @@
+import batchEight from "./batch-eight-players.json";
 import batchSevenPlayers from "./batch-seven-players.json";
 import batchSixPlayers from "./batch-six-players.json";
 import batchFivePlayers from "./batch-five-players.json";
@@ -45,7 +46,15 @@ const beforeBatchSix: GamePlayer[] = [...beforeBatchFive.map(p=>batchFivePlayers
 
 const beforeBatchSeven: GamePlayer[] = [...beforeBatchSix.map(p=>batchSixPlayers.find(n=>n.id===p.id)||p),...batchSixPlayers.filter(p=>!beforeBatchSix.some(n=>n.id===p.id))];
 
-export const players: GamePlayer[] = [...beforeBatchSeven.map(p=>batchSevenPlayers.find(n=>n.id===p.id)||p),...batchSevenPlayers.filter(p=>!beforeBatchSeven.some(n=>n.id===p.id))];
+const beforeBatchEight: GamePlayer[] = [...beforeBatchSeven.map(p=>batchSevenPlayers.find(n=>n.id===p.id)||p),...batchSevenPlayers.filter(p=>!beforeBatchSeven.some(n=>n.id===p.id))];
+
+const extraClubs: Record<string, string[]> = batchEight.links;
+export const players: GamePlayer[] = [
+  ...beforeBatchEight.map(player => extraClubs[player.id]
+    ? { ...player, clubs: [...player.clubs, ...extraClubs[player.id]] }
+    : player),
+  ...batchEight.newPlayers,
+];
 
 export const pairs = [
   ["Manchester United", "Real Madrid"],
@@ -83,7 +92,11 @@ export function matchingClubs(query: string) {
 }
 
 export function resolveClub(query: string) {
-  const aliases: Record<string, string> = { gs: "Galatasaray", fb: "Fenerbahçe", bjk: "Beşiktaş", ts: "Trabzonspor", "man utd": "Manchester United", "man united": "Manchester United", "man city": "Manchester City", psg: "Paris Saint-Germain", "real madrid": "Real Madrid", barca: "Barcelona", "bayern munih": "Bayern Munich", "atletico madrid": "Atlético Madrid" };
+  const aliases: Record<string, string> = {
+    "ssc napoli": "Napoli", "s s c napoli": "Napoli", leipzig: "RB Leipzig",
+    leverkusen: "Bayer Leverkusen", "bayer 04 leverkusen": "Bayer Leverkusen",
+    psv: "PSV Eindhoven", tottenham: "Tottenham Hotspur", spurs: "Tottenham Hotspur",
+    "aston villa fc": "Aston Villa", gs: "Galatasaray", fb: "Fenerbahçe", bjk: "Beşiktaş", ts: "Trabzonspor", "man utd": "Manchester United", "man united": "Manchester United", "man city": "Manchester City", psg: "Paris Saint-Germain", "real madrid": "Real Madrid", barca: "Barcelona", "bayern munih": "Bayern Munich", "atletico madrid": "Atlético Madrid" };
   const normalized = normalizeName(query);
   return duelClubs.find(club => normalizeName(club) === normalized || club === aliases[normalized]);
 }

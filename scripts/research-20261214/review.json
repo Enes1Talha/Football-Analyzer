@@ -1,0 +1,1382 @@
+{
+  "needsReview": [
+    {
+      "candidate": "Aaron Wan-Bissaka",
+      "playerId": null,
+      "clubs": [
+        "Aston Villa"
+      ],
+      "foundSources": [
+        "UEFA-SQ-astonvilla-2627"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Andrey Santos",
+      "playerId": null,
+      "clubs": [
+        "Manchester United"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-manchesterunited"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Antoine Semenyo",
+      "playerId": null,
+      "clubs": [
+        "Manchester City"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-manchestercity"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Caio Henrique",
+      "playerId": null,
+      "clubs": [
+        "Monaco"
+      ],
+      "foundSources": [
+        "DFB-2335360"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Sayfa yalnız \"Henrique\" — inceleme.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Carlos Baleba",
+      "playerId": null,
+      "clubs": [
+        "Manchester United"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-manchesterunited"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Deniz Gül",
+      "playerId": null,
+      "clubs": [
+        "Galatasaray"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-galatasaray"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Édgar González",
+      "playerId": null,
+      "clubs": [
+        "Real Betis"
+      ],
+      "foundSources": [
+        "DFB-2337288"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Sayfa \"Roberto González\" — kimlik belirsiz.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Lucas Digne",
+      "playerId": null,
+      "clubs": [
+        "Paris Saint-Germain"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-parissaintgermain"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Mert Günok",
+      "playerId": null,
+      "clubs": [
+        "Fenerbahçe"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-fenerbahce"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Michael Murillo",
+      "playerId": null,
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-besiktas"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Mika Godts",
+      "playerId": null,
+      "clubs": [
+        "Paris Saint-Germain"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-parissaintgermain"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Péter Gulácsi",
+      "playerId": null,
+      "clubs": [
+        "Villarreal"
+      ],
+      "foundSources": [
+        "UEFA-SQ-villarreal-2627"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Rafinha Alcântara",
+      "playerId": null,
+      "clubs": [
+        "Barcelona"
+      ],
+      "foundSources": [
+        "DFB-2271591"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Tek ad \"Rafinha\" — inceleme.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Rafinha Alcântara",
+      "playerId": null,
+      "clubs": [
+        "Paris Saint-Germain"
+      ],
+      "foundSources": [
+        "DFB-2320150"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Sayfa yalnız \"Rafinha\" — inceleme.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Ruslan Malinovskyi",
+      "playerId": null,
+      "clubs": [
+        "Trabzonspor"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-trabzonspor"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Sam Lammers",
+      "playerId": null,
+      "clubs": [
+        "PSV Eindhoven"
+      ],
+      "foundSources": [
+        "UEFA-SQ-psv-2627"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Umut Nayir",
+      "playerId": null,
+      "clubs": [
+        "Trabzonspor"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-trabzonspor"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Bruno Guimarães",
+      "playerId": "p1211-tc-brunoguimaraes",
+      "clubs": [
+        "Arsenal"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1210-arsenal"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Alejandro Garnacho",
+      "playerId": "r1210-tc-alejandro-garnacho",
+      "clubs": [
+        "Aston Villa"
+      ],
+      "foundSources": [
+        "UEFA-SQ-astonvilla-2627"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Leandro Trossard",
+      "playerId": "uzat-1128-leandro-trossard",
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-besiktas"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Marco Asensio",
+      "playerId": "wd-Q16148978",
+      "clubs": [
+        "Fenerbahçe"
+      ],
+      "foundSources": [
+        "UEFA-SQUAD-1211-fenerbahce"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Tammy Abraham",
+      "playerId": "wd-Q24050378",
+      "clubs": [
+        "Aston Villa"
+      ],
+      "foundSources": [
+        "UEFA-SQ-astonvilla-2627"
+      ],
+      "missingEvidence": "Tarihli resmî maç kaydı / ikinci resmî kaynak",
+      "reason": "2026 transferi: yalnız kadro sayfası (MP>0); tarihli resmî maç/diziliş kaynağı yok.",
+      "nextStep": "Kulübün 2026/27 UEFA maç kadrosu (lineups) sayfası veya DFB maç sayfası açılmalı."
+    },
+    {
+      "candidate": "Danilo Luiz da Silva",
+      "playerId": "wd-Q437329",
+      "clubs": [
+        "Juventus"
+      ],
+      "foundSources": [
+        "DFB-2388809"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Sayfa yalnız \"Danilo\"; Juventus 2024/25 Danilo (havuz wd-Q437329). Tek ad — inceleme.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Emerson Palmieri",
+      "playerId": "wd-Q5370912",
+      "clubs": [
+        "West Ham United"
+      ],
+      "foundSources": [
+        "DFB-2365053",
+        "DFB-2374201"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Yalnız notlu/belirsiz satır: kaynak notu: Sayfa yalnız \"Emerson\" basıyor; West Ham 2023/24 sol beki Emerson Palmieri (havuz wd-Q5370912). Tek ad — inceleme.; kaynak notu: Sayfa yalnız \"Emerson\" — inceleme.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Marquinhos",
+      "playerId": null,
+      "clubs": [
+        "Paris Saint-Germain"
+      ],
+      "foundSources": [
+        "DFB-2302462",
+        "DFB-2302470",
+        "DFB-2320150",
+        "DFB-2348801",
+        "DFB-2388753",
+        "UEFA-FR-2039110",
+        "UEFA-FR-2044466",
+        "UEFA-SQUAD-1210-parissaintgermain"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Richarlison",
+      "playerId": null,
+      "clubs": [
+        "Tottenham Hotspur"
+      ],
+      "foundSources": [
+        "DFB-2348749",
+        "DFB-2348754",
+        "DFB-2350551",
+        "UEFA-FR-2044465"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Pedri",
+      "playerId": null,
+      "clubs": [
+        "Barcelona"
+      ],
+      "foundSources": [
+        "DFB-2337286",
+        "DFB-2337295",
+        "DFB-2337751",
+        "DFB-2371438",
+        "UEFA-FR-2044823",
+        "UEFA-FR-2045938",
+        "UEFA-FR-2049561",
+        "UEFA-FR-2049576",
+        "UEFA-LU-UCL-MD5-2627",
+        "UEFA-SQUAD-1210-barcelona"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Raphinha",
+      "playerId": null,
+      "clubs": [
+        "Barcelona"
+      ],
+      "foundSources": [
+        "DFB-2371438",
+        "UEFA-FR-2044823",
+        "UEFA-FR-2045976",
+        "UEFA-FR-2049561",
+        "UEFA-LU-UCL-MD6-2627",
+        "UEFA-SQUAD-1210-barcelona"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Gavi",
+      "playerId": null,
+      "clubs": [
+        "Barcelona"
+      ],
+      "foundSources": [
+        "DFB-2337295",
+        "DFB-2337751",
+        "UEFA-FR-2049561",
+        "UEFA-FR-2049576",
+        "UEFA-LU-UCL-MD5-2627",
+        "UEFA-SQUAD-1210-barcelona"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Endrick",
+      "playerId": null,
+      "clubs": [
+        "Real Madrid"
+      ],
+      "foundSources": [
+        "UEFA-FR-2049622",
+        "UEFA-SQUAD-1210-realmadrid"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Olaitan",
+      "playerId": null,
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "UEFA-FR-2050071"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Murillo",
+      "playerId": null,
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "UEFA-FR-2050071"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Galeno",
+      "playerId": null,
+      "clubs": [
+        "Porto"
+      ],
+      "foundSources": [
+        "DFB-2388933",
+        "UEFA-FR-2039920"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Wendell",
+      "playerId": null,
+      "clubs": [
+        "Porto"
+      ],
+      "foundSources": [
+        "UEFA-FR-2039920"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Evanilson",
+      "playerId": null,
+      "clubs": [
+        "Porto"
+      ],
+      "foundSources": [
+        "UEFA-FR-2039920"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Otávio",
+      "playerId": null,
+      "clubs": [
+        "Porto"
+      ],
+      "foundSources": [
+        "UEFA-FR-2027156",
+        "UEFA-FR-2039920"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Koke",
+      "playerId": null,
+      "clubs": [
+        "Atlético Madrid"
+      ],
+      "foundSources": [
+        "DFB-2302468",
+        "UEFA-FR-2027125",
+        "UEFA-FR-2049560",
+        "UEFA-FR-2049608"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Suso",
+      "playerId": null,
+      "clubs": [
+        "Sevilla"
+      ],
+      "foundSources": [
+        "DFB-2321614",
+        "DFB-2364880",
+        "SFC-2023-03-16",
+        "UEFA-FR-2030143"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Marcelo",
+      "playerId": null,
+      "clubs": [
+        "Lyon"
+      ],
+      "foundSources": [
+        "DFB-2302465",
+        "UEFA-FR-2026851"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Gerson",
+      "playerId": null,
+      "clubs": [
+        "Marseille"
+      ],
+      "foundSources": [
+        "DFB-2335366",
+        "DFB-2348754",
+        "UEFA-FR-UEFA-article-FEY-OM-2022"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Danilo Pereira",
+      "playerId": null,
+      "clubs": [
+        "Porto",
+        "Paris Saint-Germain"
+      ],
+      "foundSources": [
+        "DFB-2320150",
+        "DFB-2348801",
+        "UEFA-FR-2027156"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Resmî kaynaklar PSG satırında yalnız \"Danilo\" basıyor; tam ad/doğum tarihiyle doğrulanmadı.",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Estêvão",
+      "playerId": null,
+      "clubs": [
+        "Chelsea"
+      ],
+      "foundSources": [
+        "UEFA-FR-2045976"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Florentino",
+      "playerId": null,
+      "clubs": [
+        "Benfica"
+      ],
+      "foundSources": [
+        "DFB-2348801",
+        "DFB-2374203"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Trincão",
+      "playerId": null,
+      "clubs": [
+        "Sporting CP"
+      ],
+      "foundSources": [
+        "DFB-2351486"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Paulinho",
+      "playerId": null,
+      "clubs": [
+        "Sporting CP",
+        "Bayer Leverkusen"
+      ],
+      "foundSources": [
+        "DFB-2337284",
+        "DFB-2351486"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Marçal",
+      "playerId": null,
+      "clubs": [
+        "Lyon"
+      ],
+      "foundSources": [
+        "DFB-2302465"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Trézéguet",
+      "playerId": null,
+      "clubs": [
+        "Trabzonspor"
+      ],
+      "foundSources": [
+        "DFB-2348902"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Djaniny",
+      "playerId": null,
+      "clubs": [
+        "Trabzonspor"
+      ],
+      "foundSources": [
+        "DFB-2348902"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Luisão",
+      "playerId": null,
+      "clubs": [
+        "Benfica"
+      ],
+      "foundSources": [
+        "DFB-2245896"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Eliseu",
+      "playerId": null,
+      "clubs": [
+        "Benfica"
+      ],
+      "foundSources": [
+        "DFB-2245896"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Pizzi",
+      "playerId": null,
+      "clubs": [
+        "Benfica"
+      ],
+      "foundSources": [
+        "DFB-2245896"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Sokratis",
+      "playerId": null,
+      "clubs": [
+        "Borussia Dortmund"
+      ],
+      "foundSources": [
+        "DFB-2245896"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Alysson",
+      "playerId": null,
+      "clubs": [
+        "Aston Villa"
+      ],
+      "foundSources": [
+        "UEFA-LU-UCL-MD5-2627",
+        "UEFA-SQ-astonvilla-2627"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Marcão",
+      "playerId": null,
+      "clubs": [
+        "Galatasaray"
+      ],
+      "foundSources": [
+        "DFB-2335334",
+        "DFB-2335351",
+        "DFB-2337286",
+        "DFB-2337295"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Welinton",
+      "playerId": null,
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "DFB-2335254"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Souza",
+      "playerId": null,
+      "clubs": [
+        "Beşiktaş"
+      ],
+      "foundSources": [
+        "DFB-2335254",
+        "DFB-2335256"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Arthur Melo",
+      "playerId": null,
+      "clubs": [
+        "Liverpool",
+        "Barcelona"
+      ],
+      "foundSources": [
+        "DFB-2271591",
+        "DFB-2302482",
+        "DFB-2348723"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Kaynaklar yalnız \"Arthur\" basıyor; tam ad/doğum tarihiyle doğrulanmadı.",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Tuta",
+      "playerId": null,
+      "clubs": [
+        "Eintracht Frankfurt"
+      ],
+      "foundSources": [
+        "DFB-2337288",
+        "DFB-2337751",
+        "DFB-2348749",
+        "DFB-2350550"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Patric",
+      "playerId": null,
+      "clubs": [
+        "Lazio"
+      ],
+      "foundSources": [
+        "DFB-2320137",
+        "DFB-2364871",
+        "DFB-2364935",
+        "DFB-2371442"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Natan",
+      "playerId": null,
+      "clubs": [
+        "Napoli"
+      ],
+      "foundSources": [
+        "DFB-2364882"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Rodrygo",
+      "playerId": null,
+      "clubs": [
+        "Real Madrid"
+      ],
+      "foundSources": [
+        "DFB-2364882",
+        "DFB-2371444"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Joselu",
+      "playerId": null,
+      "clubs": [
+        "Real Madrid"
+      ],
+      "foundSources": [
+        "DFB-2364882",
+        "DFB-2371444"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Lincoln",
+      "playerId": null,
+      "clubs": [
+        "Fenerbahçe"
+      ],
+      "foundSources": [
+        "DFB-2348852"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Éderson",
+      "playerId": null,
+      "clubs": [
+        "Atalanta"
+      ],
+      "foundSources": [
+        "DFB-2374199"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Juanmi",
+      "playerId": null,
+      "clubs": [
+        "Real Betis"
+      ],
+      "foundSources": [
+        "DFB-2337288"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Joaquín",
+      "playerId": null,
+      "clubs": [
+        "Real Betis"
+      ],
+      "foundSources": [
+        "DFB-2337288"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Bono",
+      "playerId": null,
+      "clubs": [
+        "Sevilla"
+      ],
+      "foundSources": [
+        "DFB-2321614",
+        "DFB-2337285"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Giuliano",
+      "playerId": null,
+      "clubs": [
+        "İstanbul Başakşehir"
+      ],
+      "foundSources": [
+        "DFB-2320150",
+        "DFB-2320155",
+        "DFB-2320156"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Ponck",
+      "playerId": null,
+      "clubs": [
+        "İstanbul Başakşehir"
+      ],
+      "foundSources": [
+        "DFB-2320152",
+        "DFB-2320155",
+        "DFB-2320156"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Allan",
+      "playerId": null,
+      "clubs": [
+        "Napoli"
+      ],
+      "foundSources": [
+        "DFB-2302482"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Vanderson",
+      "playerId": null,
+      "clubs": [
+        "Monaco"
+      ],
+      "foundSources": [
+        "DFB-2388812"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Miranda",
+      "playerId": null,
+      "clubs": [
+        "Inter"
+      ],
+      "foundSources": [
+        "DFB-2271590"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Reinier",
+      "playerId": null,
+      "clubs": [
+        "Borussia Dortmund"
+      ],
+      "foundSources": [
+        "DFB-2320137"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Davidson",
+      "playerId": null,
+      "clubs": [
+        "İstanbul Başakşehir"
+      ],
+      "foundSources": [
+        "DFB-2388997"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Tek adlı oyuncu (kimlik tek adla kurulamaz; doğum tarihi/federasyon kimliği gerekli)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Pedro",
+      "playerId": "wd-Q179773",
+      "clubs": [
+        "Lazio"
+      ],
+      "foundSources": [
+        "DFB-2335334",
+        "DFB-2335366",
+        "DFB-2364871",
+        "DFB-2364902",
+        "DFB-2364935",
+        "DFB-2371442",
+        "DFB-2371450"
+      ],
+      "missingEvidence": "Tam ad",
+      "reason": "Kaynak yalnız tek ad basıyor; havuzdaki Pedro Rodríguez Ledesma ile yalnız takma ad üzerinden eşleşiyor.",
+      "nextStep": "UEFA maç PDF'i veya kulüp kadro sayfasında tam adla doğrulanmalı."
+    }
+  ],
+  "reserveLinks": [
+    {
+      "playerId": "k1214-axeldisasi",
+      "playerName": "Axel Disasi",
+      "club": "Monaco",
+      "loan": null,
+      "evidenceIds": [
+        "ev-04022"
+      ],
+      "reason": "Yedek (önerilmeyen) kulüp bağlantısı; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "k1214-benoitbadiashile",
+      "playerName": "Benoît Badiashile",
+      "club": "Monaco",
+      "loan": null,
+      "evidenceIds": [
+        "ev-02666"
+      ],
+      "reason": "Yedek (önerilmeyen) kulüp bağlantısı; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "k1214-youritielemans",
+      "playerName": "Youri Tielemans",
+      "club": "Leicester City",
+      "loan": null,
+      "evidenceIds": [
+        "ev-02517",
+        "ev-02518"
+      ],
+      "reason": "Yedek (önerilmeyen) kulüp bağlantısı; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "p1211-tc-alexandernubel",
+      "playerName": "Alexander Nübel",
+      "club": "Monaco",
+      "loan": null,
+      "evidenceIds": [
+        "ev-00769"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "p1211-route-wilfredndidi",
+      "playerName": "Wilfred Ndidi",
+      "club": "Leicester City",
+      "loan": null,
+      "evidenceIds": [
+        "ev-00794",
+        "ev-00795"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "research-alexandersorloth-1995-12-05",
+      "playerName": "Alexander Sørloth",
+      "club": "Real Sociedad",
+      "loan": null,
+      "evidenceIds": [
+        "ev-01177"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q23759917",
+      "playerName": "Alexander Isak",
+      "club": "Real Sociedad",
+      "loan": null,
+      "evidenceIds": [
+        "ev-01411"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q27663808",
+      "playerName": "Matteo Guendouzi",
+      "club": "Lazio",
+      "loan": null,
+      "evidenceIds": [
+        "ev-01580",
+        "ev-01581",
+        "ev-01582",
+        "ev-01583",
+        "ev-01584"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q348199",
+      "playerName": "Mehmet Topal",
+      "club": "İstanbul Başakşehir",
+      "loan": null,
+      "evidenceIds": [
+        "ev-01788",
+        "ev-01789"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "research-caglarsoyuncu-1996-05-23",
+      "playerName": "Çağlar Söyüncü",
+      "club": "Leicester City",
+      "loan": null,
+      "evidenceIds": [
+        "ev-01981",
+        "ev-01982"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q458101",
+      "playerName": "Ciro Immobile",
+      "club": "Lazio",
+      "loan": null,
+      "evidenceIds": [
+        "ev-02370",
+        "ev-02371",
+        "ev-02372",
+        "ev-02373",
+        "ev-02374",
+        "ev-02375",
+        "ev-02376",
+        "ev-02377"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q17612631",
+      "playerName": "Mikel Merino",
+      "club": "Real Sociedad",
+      "loan": null,
+      "evidenceIds": [
+        "ev-02455"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "p1211-route-wilfriedsingo",
+      "playerName": "Wilfried Singo",
+      "club": "Monaco",
+      "loan": null,
+      "evidenceIds": [
+        "ev-02560"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q179773",
+      "playerName": "Pedro Rodríguez Ledesma",
+      "club": "Lazio",
+      "loan": null,
+      "evidenceIds": [
+        "ev-03149",
+        "ev-03150",
+        "ev-03151",
+        "ev-03152",
+        "ev-03153",
+        "ev-03154"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "research-mariogotze-batch3",
+      "playerName": "Mario Götze",
+      "club": "Eintracht Frankfurt",
+      "loan": null,
+      "evidenceIds": [
+        "ev-03431",
+        "ev-03432"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "research-martinskrtel-1984-12-15",
+      "playerName": "Martin Škrtel",
+      "club": "İstanbul Başakşehir",
+      "loan": null,
+      "evidenceIds": [
+        "ev-03671",
+        "ev-03672",
+        "ev-03673",
+        "ev-03674"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q296341",
+      "playerName": "Demba Ba",
+      "club": "İstanbul Başakşehir",
+      "loan": null,
+      "evidenceIds": [
+        "ev-03700",
+        "ev-03701",
+        "ev-03702",
+        "ev-03703"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "uzat-1128-felipe-caicedo",
+      "playerName": "Felipe Caicedo",
+      "club": "Lazio",
+      "loan": null,
+      "evidenceIds": [
+        "ev-04082"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    },
+    {
+      "playerId": "wd-Q14558450",
+      "playerName": "Adnan Januzaj",
+      "club": "Real Sociedad",
+      "loan": null,
+      "evidenceIds": [
+        "ev-04114"
+      ],
+      "reason": "Mevcut oyuncu → yedek kulüp; aktif toplama dahil değil."
+    }
+  ],
+  "olderCandidates": [],
+  "correctionSuggestions": [
+    {
+      "candidate": "Fabinho",
+      "playerId": "uzat-1128-fabinho",
+      "clubs": [
+        "Trabzonspor"
+      ],
+      "foundSources": [],
+      "missingEvidence": "Trabzonspor resmî maç kaydı",
+      "reason": "Havuz Fabinho'yu (Liverpool) Trabzonspor'a bağlıyor; bu partide açılan resmî kaynaklarda Liverpool orta sahası Fabinho'nun Trabzonspor maçı görülmedi. Aynı adlı başka oyuncu olabilir.",
+      "nextStep": "Trabzonspor maç raporunda tam ad (Fábio Henrique Tavares) ve doğum tarihi kontrol edilmeli; silme önerilmez."
+    },
+    {
+      "candidate": "Danilo Luiz da Silva",
+      "playerId": "wd-Q437329",
+      "clubs": [],
+      "foundSources": [
+        "DFB-2320150"
+      ],
+      "missingEvidence": "—",
+      "reason": "Havuz takma adı \"Danilo\" tek başına PSG'deki Danilo Pereira ile de eşleşir (DFB 2320150). Tek adlı takma adlar oyunda yanlış cevap kabulüne yol açabilir.",
+      "nextStep": "Takma ad listesinden tek \"Danilo\" kaldırılmalı veya ayrımlı tutulmalı."
+    },
+    {
+      "candidate": "Emerson Ferreira da Rosa",
+      "playerId": "wd-Q215952",
+      "clubs": [],
+      "foundSources": [
+        "DFB-2348754",
+        "DFB-2374201"
+      ],
+      "missingEvidence": "—",
+      "reason": "Havuz takma adı \"Emerson\" Tottenham'daki Emerson Royal ve West Ham'deki Emerson Palmieri ile de çakışıyor.",
+      "nextStep": "Tek \"Emerson\" takma adı kaldırılmalı."
+    },
+    {
+      "candidate": "Ousmane Dembélé",
+      "playerId": "wd-Q20851003",
+      "clubs": [],
+      "foundSources": [
+        "DFB-2271590",
+        "DFB-2337752"
+      ],
+      "missingEvidence": "—",
+      "reason": "Kaynaklarda Mousa Dembélé (Tottenham) ve Moussa Dembélé (Lyon) da \"Dembele\" olarak basılıyor; havuzda tek \"Dembélé\" takma adı yok ama eşleştirmede dikkat.",
+      "nextStep": "Değişiklik gerekmez; uyarı."
+    }
+  ],
+  "identityConflicts": [
+    {
+      "candidate": "João Mário",
+      "playerId": "wd-Q6298271",
+      "clubs": [
+        "Porto"
+      ],
+      "foundSources": [
+        "UEFA-FR-2039920"
+      ],
+      "missingEvidence": "Kimliği açık resmî satır",
+      "reason": "Porto'daki João Mário (sağ bek, d.2000) havuzdaki wd-Q6298271 (orta saha, d.1993) ile farklı kişi.",
+      "nextStep": "Aynı maçın UEFA Full Time Report PDF'i veya kulüp maç raporuyla tam ad doğrulanmalı."
+    },
+    {
+      "candidate": "Luis Suárez",
+      "playerId": null,
+      "clubs": [
+        "Marseille"
+      ],
+      "foundSources": [
+        "DFB-2348754"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Havuzdaki olası aynı kişi: wd-Q26517 (Luis Suárez)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "Rafael da Silva",
+      "playerId": null,
+      "clubs": [
+        "İstanbul Başakşehir"
+      ],
+      "foundSources": [
+        "DFB-2320150",
+        "DFB-2320152",
+        "DFB-2320155",
+        "DFB-2320156"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Havuzdaki olası aynı kişi: research-rafasilva-batch2 (Rafa Silva)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    },
+    {
+      "candidate": "André Silva",
+      "playerId": null,
+      "clubs": [
+        "RB Leipzig"
+      ],
+      "foundSources": [
+        "DFB-2337750",
+        "DFB-2350545",
+        "DFB-2388819",
+        "DFB-2388829"
+      ],
+      "missingEvidence": "Kimlik (doğum tarihi/federasyon ID)",
+      "reason": "Havuzdaki olası aynı kişi: wd-Q15113616 (André Silva)",
+      "nextStep": "DFB/UEFA oyuncu profili veya kulüp resmî oyuncu sayfasıyla doğum tarihi doğrulanmalı."
+    }
+  ]
+}
