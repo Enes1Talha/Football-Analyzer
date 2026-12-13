@@ -1,3 +1,4 @@
+import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
 import { AppState, Share, View } from "react-native";
 import { rpc } from "../account/api";
@@ -190,9 +191,7 @@ export default function Daily() {
                   <Txt>
                     {state.completed ? "Tur tamamlandı" : `${seconds} saniye`}
                   </Txt>
-                  <Txt style={[s.large, s.glow]}>
-                    {q?.puzzle?.split("").join(" ")}
-                  </Txt>
+                  <AnagramLetters puzzle={q?.puzzle} />
                 </>
               )}
               {kind === "career" && q?.stages && (

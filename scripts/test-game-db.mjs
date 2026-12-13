@@ -650,4 +650,31 @@ for(const [first,firstRight,secondRight] of [[1,true,true],[0,true,true],[0,fals
  await as(first);assert.equal((await rpc('state',code)).won,firstRight||secondRight?firstRight:null);
 }
 console.log('PASS: first correct wins for both seats, immutable answers, single correct and both wrong.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612140001_anagram_words.sql',migrations),'utf8'));
+const display=JSON.parse(readFileSync(new URL('../src/lib/anagram-display.json',import.meta.url),'utf8'));
+for (const {word,puzzle} of (await db.query('select word,public.game_mix_words(word) puzzle from public.game_anagrams')).rows) {
+ const groups=(str,sep)=>str.split(sep).map(part=>[...part].sort().join(''));
+ assert.deepEqual(groups(puzzle,'/'),groups(display[word]??word.replaceAll('-',''),' '),word);
+}
+await db.exec("update public.game_anagrams set difficulty='medium' where word='TUNCAY SANLI'; update public.game_anagrams set difficulty='hard' where word<>'TUNCAY SANLI';");
+await as(0);const turkishRound=await rpc('create_anagram','','medium');
+await as(1);await rpc('join',turkishRound.code);await rpc('ready',turkishRound.code);
+await as(0);await rpc('ready',turkishRound.code);await start(turkishRound.code);
+const trPuzzle=(await rpc('state',turkishRound.code)).puzzle;
+assert.match(trPuzzle,/^[TUNCAY]{6}\/[ŞANLI]{5}$/);
+await as(1);assert.equal((await rpc('state',turkishRound.code)).puzzle,trPuzzle);
+assert.equal((await rpc('answer',turkishRound.code,'Tuncay Şanlı')).won,true);
+// In-memory fixtures only. Force a fresh shared daily puzzle with the same player.
+await db.exec(`reset role;
+ delete from public.game_solo_daily_entries where kind='anagram';
+ delete from public.game_solo_daily_questions where kind='anagram';
+ delete from public.game_anagrams where word<>'TUNCAY SANLI';`);
+await as(0);const trDay=(await solo('anagram')).day;
+const trDaily=await solo('anagram','start',trDay);
+assert.match(trDaily.question.puzzle,/^[TUNCAY]{6}\/[ŞANLI]{5}$/);
+assert.equal(trDaily.question.word,undefined);
+await as(1);assert.deepEqual((await solo('anagram','start',trDay)).question,trDaily.question);
+assert.equal((await solo('anagram','answer',trDay,'tuncay sanli')).correct,true);
+console.log('PASS: Turkish anagram groups, shared duel and daily puzzles, ASCII answer.');
 await db.close();

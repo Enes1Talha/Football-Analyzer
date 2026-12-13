@@ -3,9 +3,13 @@ import {answerKey,emptyRecord,isCorrect,makeRound,recordResult,scramble,soloPair
 import words from '../src/lib/solo-anagrams.json';
 import {answersFor} from '../football-analyzer-mobile/game/data';
 
+for(const [key,label] of [['TUNCAY SANLI','TUNCAY/ŞANLI'],['MERTGUNOK','MERT/GÜNOK'],['BARIS ALPER YILMAZ','BARIŞ/ALPER/YILMAZ'],['SELCUK INAN','SELÇUK/İNAN']]){
+ const groups=(s:string)=>s.split('/').map(p=>p.split('').sort().join(''));
+ assert.deepEqual(groups(scramble(key)),groups(label));
+}
 for(const word of words) for(let i=0;i<15;i++) {
  const puzzle=scramble(word.word);
- assert.equal(puzzle.split('').sort().join(''),answerKey(word.word).toUpperCase().split('').sort().join(''));
+ assert.equal(answerKey(puzzle).toUpperCase().split('').sort().join(''),answerKey(word.word).toUpperCase().split('').sort().join(''));
  assert.notEqual(puzzle,answerKey(word.word).toUpperCase());
 }
 assert.equal(answerKey('ŞÜKÜR'),answerKey('sukur'));

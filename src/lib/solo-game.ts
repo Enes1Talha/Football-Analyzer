@@ -1,3 +1,4 @@
+import { displayWord } from './anagram-display';
 import { players, normalizeName } from '../../football-analyzer-mobile/game/data';
 import words from './solo-anagrams.json';
 
@@ -6,7 +7,9 @@ export type Difficulty = 'easy' | 'medium' | 'hard';
 export const durations = {easy:5, medium:10, hard:20};
 export const answerKey = (value:string) => normalizeName(value).replace(/[^a-z0-9]/g,'');
 export function scramble(value:string) {
- const original=answerKey(value).toUpperCase();
+ return displayWord(value).split(/\s+/).map(shufflePart).join('/');
+}
+function shufflePart(original:string) {
  const letters=original.split('');
  for(let i=letters.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [letters[i],letters[j]]=[letters[j],letters[i]]; }
  if(letters.join('')===original) {

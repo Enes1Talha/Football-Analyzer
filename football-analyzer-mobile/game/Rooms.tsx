@@ -1,3 +1,5 @@
+import {displayWord} from '../../src/lib/anagram-display';
+import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
 import { Alert, AppState, Modal, Share, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -452,9 +454,7 @@ export default function Room({
           )}
           {game !== "clubs" && <Txt>{seconds} saniye</Txt>}
           {game === "anagram" && (
-            <Txt style={[s.large, s.glow]}>
-              {state.puzzle?.split("").join(" ")}
-            </Txt>
+            <AnagramLetters puzzle={state.puzzle} />
           )}
           {game === "career" && (
             <>
@@ -525,7 +525,7 @@ export default function Room({
                   : "Tur tamamlandı"
             }
           />}
-          <Txt>{state.answer}</Txt>
+          <Txt>{game === "anagram" && state.answer ? displayWord(state.answer) : state.answer}</Txt>
           <Txt style={s.muted}>{state.reason}</Txt>
           {game === "career" && (
             <Route

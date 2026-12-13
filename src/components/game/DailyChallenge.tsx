@@ -1,4 +1,5 @@
 "use client";
+import AnagramLetters from './AnagramLetters';
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {supabase} from '@/lib/supabase';
 import CareerPlayerPicker from './CareerPlayerPicker';
@@ -67,7 +68,7 @@ export default function DailyChallenge({onLogin}:{onLogin:()=>void}) {
    {!daily.started&&<button className={`${button} w-full`} disabled={busy} onClick={()=>void act('start')}>{kind==='anagram'?'Hazırım · 20 saniyeyi başlat':'Bugünün sorusunu aç'}</button>}
    {daily.started&&<>
     {kind==='clubs'&&<div className="rounded-xl border border-neon-green/30 p-5 text-center text-xl font-bold">{daily.teams?.join(' × ')}</div>}
-    {kind==='anagram'&&<div className="text-center space-y-3"><p className="text-neon-cyan" role="timer">{daily.completed?'Tur tamamlandı':`${seconds} saniye`}</p><p className="text-2xl font-bold tracking-widest break-words">{q?.puzzle?.split('').join(' ')}</p></div>}
+    {kind==='anagram'&&<div className="text-center space-y-3"><p className="text-neon-cyan" role="timer">{daily.completed?'Tur tamamlandı':`${seconds} saniye`}</p><AnagramLetters puzzle={q?.puzzle}/></div>}
     {kind==='career'&&q?.stages&&<><CareerRoute stages={q.stages} total={q.total||q.stages.length}/>{!daily.completed&&<p className="text-neon-green font-bold">Şimdi bilirsen +{daily.availablePoints} puan</p>}</>}
     {kind==='more_less'&&q&&<><p className="text-xs text-neon-cyan">{q.period}</p><h3 className="text-xl font-bold">{q.prompt}</h3><div className="grid grid-cols-2 gap-3">{(['A','B','equal'] as const).map(value=><button key={value} disabled={busy||daily.completed} aria-pressed={selected===value} onClick={()=>setSelected(value)} className={`rounded-xl border p-4 ${value==='equal'?'col-span-2':''} ${daily.completed&&q.correctAnswer===value?'border-neon-green text-neon-green':selected===value?'border-neon-cyan':'border-pitch-border'}`}>{value==='A'?q.playerA:value==='B'?q.playerB:'Eşit'}{daily.completed&&value!=='equal'&&<strong className="block mt-2">{value==='A'?q.valueA:q.valueB} {q.unit}</strong>}</button>)}</div></>}
     {!daily.completed&&<>

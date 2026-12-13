@@ -1,3 +1,4 @@
+import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
 import { Alert, AppState, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -248,9 +249,7 @@ export default function Solo({
               <Txt style={s.muted}>
                 {result === null ? `${seconds} saniye` : "Tur tamamlandı"}
               </Txt>
-              <Txt style={[s.large, s.glow]}>
-                {round.basic.puzzle.split("").join(" ")}
-              </Txt>
+              <AnagramLetters puzzle={round.basic.puzzle} />
             </>
           )}
           {round.career && (
