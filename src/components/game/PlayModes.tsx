@@ -1,5 +1,7 @@
 "use client";
 import {useEffect,useState} from 'react';
+import Social from './Social';
+import type {RoomState} from '@/lib/game-room-state';
 import GameLobby,{type AccountInfo,type LobbyTab} from './GameLobby';
 import SoloGame from './SoloGame';
 import DailyChallenge from './DailyChallenge';
@@ -13,6 +15,7 @@ const back:Record<Screen,Screen>={home:'home',mode:'home',solo:'mode',friends:'m
 
 export default function PlayModes() {
  const [screen,setScreen]=useState<Screen>('home');
+ const [invited,setInvited]=useState<RoomState|null>(null);
  const [active,setActive]=useState(false);
  const [lobbyTab,setLobbyTab]=useState<LobbyTab>('play');
  const [account,setAccount]=useState<AccountInfo|null>(null);
@@ -32,6 +35,7 @@ export default function PlayModes() {
   <header className="sticky top-0 z-30 border-b border-pitch-border bg-pitch-dark/95 backdrop-blur">
    <nav aria-label="Ana menü" className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
     {active?<span className="inline-flex items-center"><BrandLogo small/></span>:<button onClick={()=>go('home')} aria-label="UZAT ana ekran" className="inline-flex items-center rounded-lg"><BrandLogo small/></button>}
+    {account&&!active&&screen!=='daily'&&<Social key={account.username} enter={room=>{setInvited(room);openFriends('play','home');}}/>}
     {!active&&(account?<button onClick={()=>openFriends('profile',screen)} aria-label="Profilim" className="inline-flex items-center gap-2 rounded-full text-sm text-zinc-300"><span className="hidden sm:inline max-w-[10rem] truncate">{account.displayName||`@${account.username}`}</span><ProfileAvatar photo={account.avatar} small/></button>
      :<button onClick={()=>openFriends('play',screen)} className="rounded-lg border border-pitch-border px-3 text-sm text-zinc-300">Giriş yap</button>)}
    </nav>
@@ -59,7 +63,7 @@ export default function PlayModes() {
    </section>}
    {screen==='solo'&&<SoloGame onActive={setActive}/>}
    {screen==='daily'&&<DailyChallenge onLogin={()=>openFriends('play','daily')}/>}
-   <div hidden={screen!=='friends'}><GameLobby onActive={setActive} onAccount={setAccount} tabRequest={tabRequest} onTabChange={setLobbyTab}/></div>
+   <div hidden={screen!=='friends'}><GameLobby invited={invited} onActive={setActive} onAccount={setAccount} tabRequest={tabRequest} onTabChange={setLobbyTab}/></div>
   </div>
   {!active&&<nav aria-label="Alt menü" className="fixed bottom-0 inset-x-0 z-30 border-t border-pitch-border bg-pitch-dark/95 backdrop-blur pb-[env(safe-area-inset-bottom)]"><div className="mx-auto max-w-xl grid grid-cols-3 gap-2 p-3">{([['home','Ana sayfa'],['groups','Ligim'],['profile','Profilim']] as const).map(([id,label])=>{const selected=id==='home'?screen!=='friends'||lobbyTab==='play':screen==='friends'&&(id==='groups'?lobbyTab==='groups':['profile','rivals','leaderboard','history'].includes(lobbyTab));return <button key={id} aria-current={selected?'page':undefined} onClick={()=>id==='home'?go('home'):openFriends(id,'home')} className={`min-h-12 rounded-xl text-sm font-bold ${selected?'border border-neon-green/50 bg-neon-green/5 text-neon-green':'text-zinc-400'}`}>{label}</button>;})}</div></nav>}
  </>;

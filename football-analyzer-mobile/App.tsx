@@ -1,3 +1,4 @@
+import Social from "./game/Social";
 import { useEffect, useRef, useState } from "react";
 import {
   Alert,
@@ -229,6 +230,7 @@ function MobileApp() {
       >
         <View style={[s.row, { justifyContent: "space-between", flexWrap: "nowrap" }]}>
           <Brand />
+          {session&&!room&&!playing&&!recovery&&!daily&&<Social key={session.user.id} enter={enter}/>}
           {!room && !playing && !recovery && (
             <ProfileChip key={refresh} signedIn={!!session} onPress={() => { setTab("profile"); scroll.current?.scrollTo({ y: 0 }); }} />
           )}

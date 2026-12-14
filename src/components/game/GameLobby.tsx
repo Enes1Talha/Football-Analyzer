@@ -1,4 +1,5 @@
 "use client";
+import {DiscoveryBadge} from "./Social";
 import {formSummary} from "@/lib/player-summary";
 import RoomAtmosphere from "./RoomAtmosphere";
 import RoomGames from "./RoomGames";
@@ -23,12 +24,13 @@ const button = "rounded-lg bg-neon-green p-3 font-bold text-black disabled:opaci
 export type LobbyTab = "play" | "rivals" | "leaderboard" | "history" | "profile" | "groups";
 export interface AccountInfo { username: string; displayName?: string; avatar?: string }
 
-export default function GameLobby({onActive,onAccount,tabRequest,onTabChange}:{onActive?:(active:boolean)=>void;onAccount?:(account:AccountInfo|null)=>void;tabRequest?:{tab:LobbyTab;n:number}|null;onTabChange?:(tab:LobbyTab)=>void}) {
+export default function GameLobby({invited,onActive,onAccount,tabRequest,onTabChange}:{invited?:RoomState|null;onActive?:(active:boolean)=>void;onAccount?:(account:AccountInfo|null)=>void;tabRequest?:{tab:LobbyTab;n:number}|null;onTabChange?:(tab:LobbyTab)=>void}) {
   const [user, setUser] = useState<User | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [dashboard, setDashboard] = useState<GameDashboard | null>(null);
   const [details, setDetails] = useState<PlayerDetails | null>(null);
   const [room, setRoom] = useState<RoomState | null>(null);
+  useEffect(()=>{if(invited)openRoom(invited);},[invited]);
   useEffect(()=>{onActive?.(!!room);},[!!room,onActive]);
   const [mode, setMode] = useState<"login" | "signup" | "reset" | "recovery">("login");
   const [tab, setTab] = useState<LobbyTab>("play");
@@ -159,6 +161,7 @@ export default function GameLobby({onActive,onAccount,tabRequest,onTabChange}:{o
         <div className="grid grid-cols-3 gap-3 text-center">
           {[['Galibiyet',profile.wins],['Mağlubiyet',profile.losses],['Puan',profile.wins*3]].map(([label,value]) => <div key={label} className="rounded-lg bg-pitch-dark p-3"><p className="text-2xl font-bold">{value}</p><p className="text-xs text-zinc-400">{label}</p></div>)}
         </div>
+        <DiscoveryBadge/>
         {recent&&<div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span>{recent.label}</span>
           <span className="flex gap-1" aria-label="Son maçlar, en yeni sağda">{recent.form.map((v,i)=>

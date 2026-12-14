@@ -1,6 +1,7 @@
 "use client";
 import {useState} from 'react';
 import type {RoomState} from '@/lib/game';
+import {DiscoveryBadge} from "./Social";
 import MatchShare from './MatchShare';
 import GameIcon from './GameIcon';
 const names={clubs:'İki Kulüp, Bir İsim',anagram:'Karışık Harfler',career:'Kariyer Rotası',more_less:'Hangisi Daha Fazla?'};
@@ -21,6 +22,7 @@ export default function RoomAtmosphere({room,username}:{room:RoomState;username:
   {(room.clubsMatch||room.careerMatch)&&<div className="text-center"><p className="text-xs text-zinc-400">Tur {room.round||1}{room.clubsMatch?'/3':' · Hedef 300 puan'}</p><p className="text-3xl font-black"><span className="text-neon-green">{room.myScore||0}</span> <span className="text-zinc-500">–</span> <span className="text-neon-cyan">{room.opponentScore||0}</span></p></div>}
   {!done&&<p className="text-center text-xs text-zinc-400">{room.status==='playing'?'İkiniz de sahadasınız':`${room.team||room.ready?'Sen hazırsın':'Seçimin bekleniyor'} · ${room.opponentReady?'Rakibin hazır':'Rakibin bekleniyor'}`}</p>}
   {done&&<div role="status" className="rounded-xl border border-white/10 bg-black/30 p-4 space-y-2"><h3 className={`text-2xl font-black ${won?'text-neon-green':draw?'text-neon-cyan':'text-neon-red'}`}>{won?'Maçı kazandın!':draw?'Berabere':room.status==='void'?'Maç kapandı':'Rakibin kazandı'}</h3>{room.league?<><p className="font-bold">+{won?100:draw?50:0} lig puanı</p><p className="text-sm text-zinc-400">{room.league.name} · Bu haftanın sıralamasına</p></>:<p className="text-sm text-zinc-400">Arkadaş maçı · Lig puanı verilmez.</p>}</div>}
+  {room.clubsMatch&&room.roundDone&&room.matchId&&<DiscoveryBadge event={'match/'+room.matchId+'/'+room.round}/>}
   {room.opponent&&(room.status==='finished'||draw)&&<MatchShare room={room} game={names[kind]} username={username} won={won} draw={draw}/>}
  </header>;
 }

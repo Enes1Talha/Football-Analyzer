@@ -1,6 +1,7 @@
 import React from 'react';
 import {create,act} from 'react-test-renderer';
 import assert from 'node:assert/strict';
+import Social,{DiscoveryBadge} from '../game/Social';
 import Solo from '../game/Solo';
 import Daily from '../game/Daily';
 import Room from '../game/Rooms';
@@ -123,6 +124,34 @@ async function run(){
  await act(async()=>{r=create(<ProfileChip signedIn={false} onPress={()=>{}}/>);});assert.equal(text(r),'Giriş yap');await act(async()=>r.unmount());
  await act(async()=>{r=create(<HowToPlay kind="clubs" mode="friends"/>);});assert.ok(text(r).includes('Nasıl oynanır?'));assert.ok(!text(r).includes('Örnek'));
  await tap('Nasıl oynanır?');assert.ok(text(r).includes('1. İkiniz de gizlice bir kulüp seçer.'));assert.ok(text(r).includes('3. '));assert.ok(text(r).includes('Örnek: Sen Ajax, rakibin Inter → Wesley Sneijder'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ let joined='';
+ const incoming={id:'invitation',name:'dost',kind:'career',mine:false,seconds:54};
+ g.rpcMock=async(name:string,args:any)=>{
+   if(name==='game_discovery')return {sample:10,picks:1,bonus:10};
+   if(args.p_action==='accept'){assert.equal(args.p_id,'invitation');return {room:{code:'ABC123'}};}
+   return {visible:true,online:[],invite:incoming};
+ };
+ await act(async()=>{r=create(<Social enter={room=>{joined=room.code;}}/>);});
+ assert.ok(text(r).includes('@dost'));assert.ok(text(r).includes('Kariyer Rotası'));
+ assert.ok(r.root.findByType('Modal').props.visible);nativeText(r.toJSON());
+ await press(r,'Kabul et');assert.equal(joined,'ABC123');
+ await act(async()=>r.unmount());
+ await act(async()=>{r=create(<DiscoveryBadge event="match/ABC123/1"/>);});
+ assert.ok(text(r).includes('+10 keşif puanı'));nativeText(r.toJSON());
+ await act(async()=>r.unmount());
+ let sent=false;
+ g.rpcMock=async(name:string,args:any)=>{
+   if(args.p_action==='send'){assert.equal(args.p_id,'peer');assert.equal(args.p_kind,'clubs');sent=true;}
+   if(args.p_action==='cancel')sent=false;
+   return {visible:true,online:[{id:'peer',name:'dost'}],contacts:[{id:'peer',name:'dost',status:'friends'},{id:'offline',name:'uzakta',status:'friends'}],invite:sent?{...incoming,mine:true,kind:'clubs'}:null};
+ };
+ await act(async()=>{r=create(<Social enter={()=>{}}/>);});
+ await act(async()=>r.root.findByProps({accessibilityLabel:'Çevrim içi arkadaşlar, 1'}).props.onPress());
+ assert.ok(text(r).includes('Arkadaşlarım · 2')&&text(r).includes('Çevrim dışı'));
+ assert.equal(r.root.findAllByType(Button).filter((b:any)=>b.props.title==='Davet et').length,1);
+ await press(r,'Davet et');assert.ok(sent);await press(r,'Daveti geri çek');assert.ok(!sent);
+ await act(async()=>r.unmount());
+ console.log('PASS: online friends, send/cancel, incoming invitation and rare response badge.');
  for(const [mode,guides] of Object.entries(howToPlay))for(const kind of ['clubs','anagram','career','more_less'] as const){const guide=(guides as any)[kind];assert.ok(guide,`${mode}/${kind} guide`);assert.ok(guide.steps.length>=2&&guide.steps.length<=3,`${mode}/${kind} steps`);assert.ok(guide.example.length>0);}
  console.log('PASS: home screen (play, daily, league status), mode picker, profile chip, how-to-play guide.');
  console.log('PASS: mobile game flows, profile summary/edit/cancel, active league switching, room context and native text nesting.');

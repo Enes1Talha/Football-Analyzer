@@ -1,3 +1,4 @@
+import {DiscoveryBadge} from "../game/Social";
 import {formSummary} from "../../src/lib/player-summary";
 import { useEffect, useState } from "react";
 import { AppState, View } from "react-native";
@@ -91,6 +92,7 @@ export default function DashboardView({
               </View>
             ))}
           </View>
+          <DiscoveryBadge/>
           {recent && <View style={s.row}>
             <Txt style={s.small}>{recent.label}</Txt>
             <View accessibilityLabel="Son maçlar, en yeni sağda" style={{flexDirection:"row",gap:4}}>

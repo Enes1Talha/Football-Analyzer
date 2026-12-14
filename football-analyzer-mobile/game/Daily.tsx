@@ -1,3 +1,4 @@
+import {DiscoveryBadge} from "../game/Social";
 import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
 import { AppState, Share, View } from "react-native";
@@ -277,6 +278,7 @@ export default function Daily() {
                 </>
               ) : (
                 <>
+                  {kind==="clubs"&&state.points>0&&<DiscoveryBadge event={"daily/"+state.day}/>}
                   <Feedback
                     good={state.correct ?? state.points > 0}
                     text={`Günlük yarış tamamlandı · ${state.points} puan`}

@@ -1,3 +1,4 @@
+import {DiscoveryBadge} from "../game/Social";
 import MatchShare from "./MatchShare";
 import {displayWord} from '../../src/lib/anagram-display';
 import AnagramLetters from './AnagramLetters';
@@ -360,6 +361,7 @@ export default function Room({
       {!!connection && <View accessibilityRole="alert" style={s.notice}><Txt style={{color:"#00ffff"}}>↻ Yeniden bağlanılıyor</Txt><Txt style={s.small}>{connection}</Txt></View>}
       {!!error && <Feedback text={error} />}
       <RoomSummary room={state} />
+      {state.clubsMatch&&state.roundDone&&state.matchId&&<DiscoveryBadge event={"match/"+state.matchId+"/"+state.round}/>}
       {done && <View style={[s.card, result.won && s.active]}>
         <Txt style={[s.title, result.won ? s.glow : result.draw ? {color:"#00ffff"} : s.error]}>{result.title}</Txt>
         {state.league ? <><Txt style={s.heading}>+{result.points} lig puanı</Txt><Txt style={s.muted}>{state.league.name} · Bu haftanın sıralamasına</Txt></> : <Txt style={s.muted}>Arkadaş maçı · Lig puanı verilmez.</Txt>}
