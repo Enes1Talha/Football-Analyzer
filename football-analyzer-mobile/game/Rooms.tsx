@@ -1,4 +1,6 @@
+import {playEffect,useTick} from "./Effects";
 import {DiscoveryBadge} from "../game/Social";
+import {roomEffect} from "../../src/lib/achievements";
 import MatchShare from "./MatchShare";
 import {displayWord} from '../../src/lib/anagram-display';
 import AnagramLetters from './AnagramLetters';
@@ -245,6 +247,8 @@ export default function Room({
       setSwitching(false);
     }
     clock.current.observe(next, performance.now());
+    const cue=roomEffect(current.current,next);
+    if(cue)playEffect(cue);
     current.current = next;
     setState(next);
     onState(next);
@@ -292,6 +296,7 @@ export default function Room({
         current.current,
       );
       if (mounted.current) {
+        if(next.incorrect)playEffect("bad");
         if (next.incorrect) setFeedback("Yanlış cevap. Başka bir oyuncu dene.");
         else {
           setFeedback("");
@@ -310,6 +315,7 @@ export default function Room({
     clubStartsAt(state) || state.startsAt || now,
     now,
   );
+  useTick(!waiting&&!done?remaining:0);
   const seconds = countdownSeconds(state.endsAt || now, now);
   const open =
     !done &&

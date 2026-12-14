@@ -1,3 +1,4 @@
+import {useEffects} from "./game/Effects";
 import Social from "./game/Social";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -48,6 +49,7 @@ import {
   LoadingCard,
 } from "./ui";
 export default function App() {
+  useEffects();
   const [fonts, fontError] = useFonts({
     Inter_400Regular,
     Inter_700Bold,

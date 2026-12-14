@@ -1,4 +1,5 @@
 "use client";
+import {playEffect,useTick} from './Effects';
 import SoloStage from './SoloStage';
 import {useEffect,useRef,useState} from 'react';
 import {careerPoints,pickCareer,type CareerTrail} from '@/lib/career';
@@ -18,11 +19,12 @@ export default function SoloCareer({onBack,onActive}:{onBack:()=>void;onActive:(
  useEffect(()=>{try{const saved=JSON.parse(localStorage.getItem('football-solo-career-v1')||'null');const value=saved?{...initial,...saved}:null;if(value&&Object.keys(initial).every(key=>Number.isSafeInteger(value[key])&&value[key]>=0))setStats(value);}catch{setWarning('Rekorlar bu tarayıcıda kaydedilemiyor.');}},[]);
  useEffect(()=>{if(phase!=='countdown')return;const tick=()=>{const left=Math.ceil((readyAt.current-performance.now())/1000);setCountdown(Math.max(0,left));if(left<=0)setPhase('playing');};const timer=setInterval(tick,50);tick();return()=>clearInterval(timer);},[phase]);
  function begin(){setTrail(pickCareer(trail?.id));setFeedback('');setRevealed(2);setConfirm(false);setWon(false);finished.current=false;readyAt.current=performance.now()+3000;setCountdown(3);setPhase('countdown');onActive(true);}
+ useTick(phase==='countdown'?countdown:0);
  function finish(success:boolean){
   if(finished.current)return;finished.current=true;
   const streak=success?stats.streak+1:0;
   const next={played:stats.played+1,correct:stats.correct+Number(success),streak,bestStreak:Math.max(stats.bestStreak,streak),bestClues:success?Math.min(stats.bestClues||Infinity,revealed):stats.bestClues,points:stats.points+(success&&trail?careerPoints(trail.stages.length,revealed):0)};
-  setStats(next);setWon(success);setFeedback('');setConfirm(false);setPhase('result');
+  setStats(next);if(success)playEffect('good');setWon(success);setFeedback('');setConfirm(false);setPhase('result');
   try{localStorage.setItem('football-solo-career-v1',JSON.stringify(next));}catch{setWarning('Rekor kaydedilemedi; bu oturumda tutuluyor.');}
  }
  function back(){if(!finished.current)finish(false);onActive(false);onBack();}
@@ -36,7 +38,7 @@ export default function SoloCareer({onBack,onActive}:{onBack:()=>void;onActive:(
    <CareerRoute stages={phase==='result'?trail.stages:trail.stages.slice(0,revealed)} total={trail.stages.length}/>
    {phase==='playing'?<>
     <p className="font-bold text-neon-green">{careerPoints(trail.stages.length,revealed)===0?'Puan kalmadı · Oyuncuyu bulmaya devam et':`Şimdi bilirsen +${careerPoints(trail.stages.length,revealed)} puan`}</p>
-    <CareerPlayerPicker key={trail.id} id="career-solo-answer" feedback={feedback} onEdit={()=>setFeedback('')} onSelect={playerId=>{if(finished.current)return;if(playerId===trail.id)finish(true);else setFeedback('Başka bir oyuncu dene veya bir ipucu aç.');}}/>
+    <CareerPlayerPicker key={trail.id} id="career-solo-answer" feedback={feedback} onEdit={()=>setFeedback('')} onSelect={playerId=>{if(finished.current)return;if(playerId===trail.id)finish(true);else {playEffect('bad');setFeedback('Başka bir oyuncu dene veya bir ipucu aç.');}}}/>
     <div className="flex flex-wrap gap-3"><button disabled={revealed>=trail.stages.length} className={`${secondary} disabled:opacity-40`} onClick={()=>setRevealed(n=>Math.min(n+1,trail.stages.length))}>{revealed>=trail.stages.length?'Tüm kulüpler açık':revealed===trail.stages.length-1?'Tüm rotayı aç · 0 puan':careerPoints(trail.stages.length,revealed)===0?'Sonraki kulübü aç · 0 puan':`Sonraki kulübü aç · ${careerPoints(trail.stages.length,revealed+1)} puana düşer`}</button><button className={secondary} onClick={()=>finish(false)}>Pas geç · Cevabı gör</button></div>
    </>:<div className="space-y-3"><p className="text-neon-cyan">{won?`Doğru cevap! +${careerPoints(trail.stages.length,revealed)} puan`:'Pas · 0 puan'}</p><h3 className="text-2xl font-bold">{trail.playerName}</h3><p className="text-xs text-zinc-500">{trail.note} <a href={trail.source} target="_blank" rel="noreferrer" className="underline">Kariyer kaynağı</a></p><button onClick={begin} className={`${primary} w-full`}>Sonraki oyuncu</button></div>}
   </>}

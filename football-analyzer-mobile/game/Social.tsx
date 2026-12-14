@@ -1,3 +1,4 @@
+import {playEffect} from "./Effects";
 import {useEffect,useRef,useState} from "react";
 import {Alert,TextInput,AppState,Modal,Pressable,ScrollView,View} from "react-native";
 import {rpc} from "../account/api";
@@ -38,6 +39,8 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
   return ()=>{sub.remove();c.stop();};
  },[]);
  const {online,invite,visible,busy}=view;
+ const incoming=invite&&!invite.mine?invite.id:null;
+ useEffect(()=>{if(incoming)playEffect('invite');},[incoming]);
  const {received,sent,friends,others}=friendLists(view);
  const [username,setUsername]=useState('');
  const add=()=>{if(username.trim())void controller.current?.run('add_friend',undefined,undefined,username.trim().toLowerCase());};

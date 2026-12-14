@@ -1,6 +1,10 @@
 import React from 'react';
 import {create,act} from 'react-test-renderer';
 import assert from 'node:assert/strict';
+import {useEffects,EffectsSettings,playEffect} from '../game/Effects';
+import Trophies from '../game/Trophies';
+import {calls as audioLog} from './sounds';
+import {roomEffect,settingsKey} from '../../src/lib/achievements';
 import Social,{DiscoveryBadge} from '../game/Social';
 import Solo from '../game/Solo';
 import Daily from '../game/Daily';
@@ -152,6 +156,27 @@ async function run(){
  await press(r,'Davet et');assert.ok(sent);await press(r,'Daveti geri çek');assert.ok(!sent);
  await act(async()=>r.unmount());
  console.log('PASS: online friends, send/cancel, incoming invitation and rare response badge.');
+ const stats={streak:7,best:9,wins:4,run:3,played:10,gems:10,titles:[{name:'Kupa ligi',week:'2026-12-07',points:500}]};
+ g.rpcMock=async()=>stats;
+ await act(async()=>{r=create(<Trophies/>);});
+ assert.ok(text(r).includes('4/6'));
+ await act(async()=>r.root.findByType('Pressable').props.onPress());
+ assert.ok(text(r).includes('Kupa ligi')&&text(r).includes('7 günlük seri'));nativeText(r.toJSON());
+ await act(async()=>r.unmount());
+ function SoundTest(){useEffects();return <EffectsSettings/>;}
+ await act(async()=>{r=create(<SoundTest/>);});
+ await act(async()=>r.root.findByType('Pressable').props.onPress());
+ audioLog.length=0;
+ await act(async()=>{playEffect('bad');});
+ assert.deepEqual(audioLog,['haptic','play']);
+ await act(async()=>r.root.findAllByType('Switch')[0].props.onValueChange(false));
+ await act(async()=>r.root.findAllByType('Switch')[1].props.onValueChange(false));
+ assert.equal(JSON.parse(saved.get(settingsKey)!).sound,false);
+ audioLog.length=0;await act(async()=>{playEffect('bad');});assert.deepEqual(audioLog,[]);
+ await act(async()=>r.unmount());
+ assert.equal(roomEffect({...finalRoom,status:'playing'},finalRoom),'win');
+ assert.equal(roomEffect(finalRoom,finalRoom),null);
+ console.log('PASS: streak, earned cups, no repeat celebration, independent audio and vibration switches.');
  for(const [mode,guides] of Object.entries(howToPlay))for(const kind of ['clubs','anagram','career','more_less'] as const){const guide=(guides as any)[kind];assert.ok(guide,`${mode}/${kind} guide`);assert.ok(guide.steps.length>=2&&guide.steps.length<=3,`${mode}/${kind} steps`);assert.ok(guide.example.length>0);}
  console.log('PASS: home screen (play, daily, league status), mode picker, profile chip, how-to-play guide.');
  console.log('PASS: mobile game flows, profile summary/edit/cancel, active league switching, room context and native text nesting.');

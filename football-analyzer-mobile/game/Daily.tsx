@@ -1,3 +1,4 @@
+import {playEffect} from "./Effects";
 import {DiscoveryBadge} from "../game/Social";
 import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
@@ -118,14 +119,14 @@ export default function Daily() {
     setBusy(true);
     setError("");
     try {
-      accept(
-        await rpc<State>("game_solo_daily", {
+      const next=await rpc<State>("game_solo_daily", {
           p_kind: kind,
           p_action: action,
           p_day: state.day,
           p_answer: answer,
-        }),
-      );
+        });
+      if(action==="answer"&&next.completed)playEffect((next.correct??next.points>0)?"good":"bad");
+      accept(next);
       setSelected(null);
       setBoard(
         await rpc<Board>("game_solo_board", { p_kind: kind, p_period: period }),

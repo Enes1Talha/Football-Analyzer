@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import {displayWord} from '@/lib/anagram-display';
 import AnagramLetters from './AnagramLetters';
 import AnswerFeedback from "./AnswerFeedback";
@@ -52,7 +53,7 @@ export default function AnagramDuel({initial,onExit,onNext}: {initial:RoomState;
   useEffect(()=>{if(open)field.current?.focus();},[open]);
   async function act(action:string,value=''){if(pending.current)return;pending.current=true;
     setBusy(true);setError('');if(action==='answer'){setAnswer(value);setDismissed(true);}
-    try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);setFeedback(next.incorrect?'Doğru değil, tekrar dene.':'');}
+    try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)playEffect('bad');setFeedback(next.incorrect?'Doğru değil, tekrar dene.':'');}
     catch(e){setError((e as Error).message);}
     finally{pending.current=false;setBusy(false);}
   }

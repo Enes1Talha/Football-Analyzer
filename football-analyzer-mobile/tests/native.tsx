@@ -6,3 +6,5 @@ export const Linking={openURL:async()=>{}};
 export const Share={share:async()=>{}};
 export const AppState={currentState:'active',addEventListener:()=>({remove(){}})};
 export const Alert={alert:(_title:string,_message:string,actions:unknown)=>{(globalThis as any).alertActions=actions;}};
+
+export const Switch='Switch';

@@ -1,4 +1,6 @@
 "use client";
+import {EffectsSettings} from './Effects';
+import Trophies from './Trophies';
 import {DiscoveryBadge} from "./Social";
 import {formSummary} from "@/lib/player-summary";
 import RoomAtmosphere from "./RoomAtmosphere";
@@ -162,6 +164,8 @@ export default function GameLobby({invited,onActive,onAccount,tabRequest,onTabCh
           {[['Galibiyet',profile.wins],['Mağlubiyet',profile.losses],['Puan',profile.wins*3]].map(([label,value]) => <div key={label} className="rounded-lg bg-pitch-dark p-3"><p className="text-2xl font-bold">{value}</p><p className="text-xs text-zinc-400">{label}</p></div>)}
         </div>
         <DiscoveryBadge/>
+        <Trophies/>
+        <EffectsSettings/>
         {recent&&<div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span>{recent.label}</span>
           <span className="flex gap-1" aria-label="Son maçlar, en yeni sağda">{recent.form.map((v,i)=>

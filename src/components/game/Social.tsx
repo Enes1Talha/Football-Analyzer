@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import {useEffect,useRef,useState} from 'react';
 import {supabase} from '@/lib/supabase';
 import {friendLists,challengeGames,discoveryText,discoveryHelp,initialView,socialController,type ChallengeKind} from '@/lib/game-social';
@@ -48,6 +49,8 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
   if(view.open)dialog.current?.showModal();else dialog.current?.close();
  },[view.open]);
  const {online,invite,visible,busy}=view;
+ const incoming=invite&&!invite.mine?invite.id:null;
+ useEffect(()=>{if(incoming)playEffect('invite');},[incoming]);
  const {received,sent,friends,others}=friendLists(view);
  const [username,setUsername]=useState('');
  const add=()=>{if(username.trim())void controller.current?.run('add_friend',undefined,undefined,username.trim().toLowerCase());};

@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import {useEffect,useRef,useState} from 'react';
 import {roomAction,type RoomState} from '@/lib/game';
 import CareerRoute from './CareerRoute';
@@ -28,7 +29,7 @@ export default function CareerDuel({initial,onExit,onNext}:{initial:RoomState;on
  },[initial.code,finished]);
  useEffect(()=>{setError('');setAnswerFeedback('');},[state.round]);
  async function act(action:string,value=''){if(pending.current)return;pending.current=true;
-  setBusy(true);setError('');setAnswerFeedback('');try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)setAnswerFeedback('Başka bir oyuncu seç. Tur devam ediyor.');}
+  setBusy(true);setError('');setAnswerFeedback('');try{const next=await roomAction(action,state.code,value,state);if(action==='rematch'){onNext(next);return;}accept(next);if(next.incorrect)playEffect('bad');if(next.incorrect)setAnswerFeedback('Başka bir oyuncu seç. Tur devam ediyor.');}
   catch(e){setError((e as Error).message);}finally{pending.current=false;setBusy(false);}
  }
  return <section className="card-glow p-5 sm:p-8 space-y-5">

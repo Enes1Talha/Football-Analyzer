@@ -1,3 +1,5 @@
+import Trophies from "../game/Trophies";
+import {EffectsSettings} from "../game/Effects";
 import {DiscoveryBadge} from "../game/Social";
 import {formSummary} from "../../src/lib/player-summary";
 import { useEffect, useState } from "react";
@@ -93,6 +95,7 @@ export default function DashboardView({
             ))}
           </View>
           <DiscoveryBadge/>
+          {!compact&&<><Trophies/><EffectsSettings/></>}
           {recent && <View style={s.row}>
             <Txt style={s.small}>{recent.label}</Txt>
             <View accessibilityLabel="Son maçlar, en yeni sağda" style={{flexDirection:"row",gap:4}}>

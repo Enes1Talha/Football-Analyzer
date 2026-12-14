@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import SoloStage from "./SoloStage";
 import AnswerFeedback from "./AnswerFeedback";
 import useRoomClock from "./useRoomClock";
@@ -16,7 +17,7 @@ export function SoloMoreLess({onBack,onActive}:{onBack:()=>void;onActive:(active
  const seen=useRef<string[]>([]),locked=useRef(false),recordRef=useRef(record);
  useEffect(()=>{try{const saved=JSON.parse(localStorage.getItem('football-solo-more-less-v1')||'null');if(saved&&['played','correct','streak','best'].every(k=>Number.isSafeInteger(saved[k])&&saved[k]>=0)){setRecord(saved);recordRef.current=saved;}}catch{setError('Rekorlar bu tarayıcıda saklanamıyor.');}},[]);
  function start(){const next=pickComparison(seen.current,q?.id);setQ(next);setChoice(null);locked.current=false;onActive(true);}
- function answer(value:string){if(!q||locked.current)return;locked.current=true;setChoice(value);const won=value===q.correctAnswer;const prev=recordRef.current;const streak=won?prev.streak+1:0;const next={played:prev.played+1,correct:prev.correct+Number(won),streak,best:Math.max(prev.best,streak)};recordRef.current=next;setRecord(next);try{localStorage.setItem('football-solo-more-less-v1',JSON.stringify(next));}catch{setError('Rekor kaydedilemedi.');}}
+ function answer(value:string){if(!q||locked.current)return;locked.current=true;setChoice(value);const won=value===q.correctAnswer;playEffect(won?'good':'bad');const prev=recordRef.current;const streak=won?prev.streak+1:0;const next={played:prev.played+1,correct:prev.correct+Number(won),streak,best:Math.max(prev.best,streak)};recordRef.current=next;setRecord(next);try{localStorage.setItem('football-solo-more-less-v1',JSON.stringify(next));}catch{setError('Rekor kaydedilemedi.');}}
  return <SoloStage active={!!q} kind="more_less"><section className="card-glow p-5 space-y-5"><h2 className="solo-game-intro text-xl font-bold">Hangisi Daha Fazla?</h2><p className="text-sm">{record.correct} doğru / {record.played} soru · Seri {record.streak} · En iyi {record.best}</p>{q?<><Question q={q} choice={choice} disabled={choice!==null} reveal={choice!==null} onAnswer={answer}/>{choice!==null?<><>{choice===q.correctAnswer&&<p role="status" className="text-neon-green font-bold">Doğru bildin!</p>}</><button className={`${button} w-full`} onClick={start}>Sonraki soru</button></>:<button className="text-sm text-zinc-400" onClick={()=>answer('pass')}>Pas geç · Cevabı gör</button>}</>:<><HowToPlay kind="more_less" mode="solo"/><button className={`${button} w-full`} onClick={start}>Oyunu başlat</button></>}<button className="block text-sm text-zinc-400" onClick={()=>{if(q&&!locked.current)answer('pass');onActive(false);onBack();}}>Oyun seçimine dön</button>{error&&<p role="alert">{error}</p>}</section></SoloStage>;
 }
 export default function MoreLessDuel({initial,onExit,onNext}:{initial:RoomState;onExit:()=>void;onNext:(room:RoomState)=>void}){

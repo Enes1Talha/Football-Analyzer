@@ -1,3 +1,5 @@
+import {EffectsSettings} from "./Effects";
+import Trophies from "./Trophies";
 import {leagueGap} from "../../src/lib/player-summary";
 import { useEffect, useState } from "react";
 import { Image, Pressable, View } from "react-native";
@@ -25,6 +27,7 @@ export default function Home({ userId, onPlay, onDaily, onLeague, onProfile }: {
         </View>
         <Txt style={{ color: colors.cyan, fontSize: 22, lineHeight: 28 }}>→</Txt>
       </Pressable>
+      {!userId&&<EffectsSettings/>}
       {!!userId && <LeagueStatus userId={userId} onPress={onLeague} />}
     </View>
   );
@@ -116,6 +119,7 @@ export function ProfileChip({ signedIn, onPress, expanded = false }: { signedIn:
         </View>
       )}
       {expanded && <View style={{flex: 1, gap: 3}}>{signedIn ? <><Txt style={s.heading}>{p?.display_name || p?.username || "Profilim"}</Txt>{!!p?.username && <Txt style={s.small}>@{p.username}</Txt>}</> : <Txt style={s.small}>Kendi adınla sahaya çık.</Txt>}</View>}
+      {expanded&&signedIn&&<Trophies small/>}
       {expanded && <Txt style={{color: colors.cyan}}>→</Txt>}
     </Pressable>
   );

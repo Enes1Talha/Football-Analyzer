@@ -790,4 +790,26 @@ await friendRpc('withdraw_friend',users[7]);await as(7);assert.deepEqual((await 
 await friendRpc('add_friend',null,'trial_6');await as(6);await friendRpc('reject_friend',users[7]);
 await as(7);await assert.rejects(friendRpc('add_friend',null,'trial_6'),/24 saat/);
 console.log('PASS: friend privacy, role checks, accept, direct match, removal, withdrawal and rejection.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612140006_achievements.sql',migrations),'utf8'));
+const badges=async(details=true)=>(await db.query('select public.game_achievements($1) x',[details])).rows[0].x;
+await as(0);assert.equal((await badges()).gems,1);
+await as(9);assert.equal((await badges()).streak,0);
+await db.exec("reset role");
+await db.query("insert into public.game_groups(code,name,owner_id) values('TROPHY01','Test kupa',$1)",[users[9]]);
+for(const user of [users[9],users[10]])await db.query("insert into public.game_group_members values('TROPHY01',$1,now()-interval '25 days')",[user]);
+for(let i=1;i<=7;i++){
+ await db.query("insert into public.game_daily_questions select day-$1::int,team_a,team_b,answer_ids,answers from public.game_daily_questions where day=$2 on conflict do nothing",[i,dailyClubs.day]);
+ await db.query("insert into public.game_daily_entries(user_id,day,points,completed_at) values($1,$2::date-$3::int,100,now()-$3::int*interval '1 day')",[users[9],dailyClubs.day,i]);
+}
+for(let i=0;i<5;i++)await db.query("insert into public.game_rooms(code,host_id,guest_id,status,winner_id,finished_at) values($1,$2,$3,'finished',$2,now())",['CUPTEST'+i,users[9],users[10]]);
+await as(9);
+assert.deepEqual(await badges(false),{streak:7});
+const trophy=await badges();
+assert.equal(trophy.titles.length,1);assert.equal(trophy.titles[0].name,'Test kupa');
+assert.equal(trophy.run,5);assert.equal(trophy.best,7);assert.equal(trophy.played,5);
+await as(10);assert.equal((await badges()).titles.length,0);
+await db.exec("reset role");await db.query("delete from public.game_daily_entries where user_id=$1 and day=$2::date-1",[users[9],dailyClubs.day]);
+await as(9);assert.equal((await badges()).streak,0);assert.equal((await badges()).best,6);
+console.log('PASS: streak continuity, gap, best run, completed league titles and match wins.');
 await db.close();

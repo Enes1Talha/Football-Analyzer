@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import {DiscoveryBadge} from "./Social";
 import AnagramLetters from './AnagramLetters';
 import {useCallback,useEffect,useRef,useState} from 'react';
@@ -50,7 +51,7 @@ export default function DailyChallenge({onLogin}:{onLogin:()=>void}) {
   const timer=setInterval(tick,100);return()=>clearInterval(timer);
  },[daily,load,loadBoard]);
  async function act(action:string,answer=selected){if(!daily||mutating.current)return;mutating.current=true;setBusy(true);setError('');++version.current;
-  try{const result=await supabase.rpc('game_solo_daily',{p_kind:kind,p_action:action,p_day:daily.day,p_answer:answer});if(result.error)throw result.error;accept(result.data);setSelected('');setQuery('');await loadBoard();}
+  try{const result=await supabase.rpc('game_solo_daily',{p_kind:kind,p_action:action,p_day:daily.day,p_answer:answer});if(result.error)throw result.error;if(action==='answer'&&result.data.completed)playEffect((result.data.correct??result.data.points>0)?'good':'bad');accept(result.data);setSelected('');setQuery('');await loadBoard();}
   catch(e){setError((e as Error).message);}finally{mutating.current=false;setBusy(false);}
  }
  const q=daily?.question;

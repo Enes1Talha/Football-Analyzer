@@ -1,3 +1,4 @@
+import {playEffect,useTick} from "./Effects";
 import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
 import { Alert, AppState, View } from "react-native";
@@ -113,6 +114,7 @@ export default function Solo({
   function finish(won: boolean) {
     if (finished.current) return;
     finished.current = true;
+    if(won)playEffect("good");
     setResult(won);
     const next: PracticeRecord = {
       ...recordResult(
@@ -190,6 +192,7 @@ export default function Solo({
         round.basic,
         kind === "clubs" ? players.find((p) => p.id === id)?.name || name : id,
       );
+    if(!won)playEffect("bad");
     if (won) {
       setFeedback("");
       finish(true);
@@ -199,6 +202,7 @@ export default function Solo({
     } else setFeedback(`${name} doğru cevap değil. Tekrar dene.`);
   }
   const countdown = Math.max(0, Math.ceil((start.current - now) / 1000));
+  useTick(round&&result===null?countdown:0);
   const seconds = Math.max(0, Math.ceil((end.current - now) / 1000));
   const points = round?.career
     ? careerPoints(round.career.stages.length, revealed)

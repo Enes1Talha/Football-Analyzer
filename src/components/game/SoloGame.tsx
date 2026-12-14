@@ -1,4 +1,5 @@
 "use client";
+import {playEffect,useTick} from './Effects';
 import AnagramLetters from './AnagramLetters';
 import SoloStage from "./SoloStage";
 import AnswerFeedback from "./AnswerFeedback";
@@ -36,11 +37,12 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
   try {const raw=localStorage.getItem(storageKey);const next=raw?validRecord(JSON.parse(raw)):{...emptyRecord};recordRef.current=next;setRecord(next);setStorageWarning('');}
   catch {recordRef.current={...emptyRecord};setRecord({...emptyRecord});setStorageWarning('Bu tarayıcıda rekorlar kalıcı saklanamıyor.');}
  },[storageKey]);
+ useTick(phase==='countdown'?Math.ceil((start.current-now)/1000):0);
  function finish(success:boolean,message:string) {
   if(finished.current)return;
   finished.current=true;
   const next=recordResult(recordRef.current,success,Math.max(0,performance.now()-start.current));
-  recordRef.current=next;setRecord(next);setWon(success);setFeedback(message);setPhase('result');
+  recordRef.current=next;setRecord(next);if(success)playEffect('good');setWon(success);setFeedback(message);setPhase('result');
   try{localStorage.setItem(storageKey,JSON.stringify(next));}catch{setStorageWarning('Rekor kaydedilemedi; bu tur yalnızca açık oturumda tutuluyor.');}
  }
  useEffect(()=>{
@@ -74,7 +76,7 @@ export default function SoloGame({onActive}:{onActive:(active:boolean)=>void}) {
   if(round.kind==='anagram'&&performance.now()>=deadline.current){finish(false,'Süre doldu.');return;}
   setAnswer(value);setDismissed(true);
   if(isCorrect(round,value))finish(true,'Doğru cevap!');
-  else setFeedback('Bu cevap olmadı. Tekrar dene.');
+  else {playEffect('bad');setFeedback('Bu cevap olmadı. Tekrar dene.');}
  }
  const suggestions=phase==='playing'&&!dismissed&&kind==='clubs'?searchPlayers(answer):[];
  if(kind==='more_less')return <SoloMoreLess onActive={onActive} onBack={()=>setKind('anagram')}/>;

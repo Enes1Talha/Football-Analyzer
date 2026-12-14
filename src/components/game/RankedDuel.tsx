@@ -1,4 +1,5 @@
 "use client";
+import {playEffect} from './Effects';
 import AnswerFeedback from "./AnswerFeedback";
 import { useEffect, useRef, useState } from "react";
 import { players, searchPlayers, resolveClub, duelClubs as clubs, matchingClubs } from "../../../football-analyzer-mobile/game/data";
@@ -53,7 +54,7 @@ export default function RankedDuel({ initial, onExit, onNext }: { initial: RoomS
     try {
       const next = await roomAction(action, state.code, value, state);
       if(action==='rematch'){onNext(next);return;}
-      if (next.incorrect) setFeedback("Bu eşleşme için başka bir futbolcu dene.");
+      if(next.incorrect)playEffect('bad');if (next.incorrect) setFeedback("Bu eşleşme için başka bir futbolcu dene.");
       else { accept(next); setFeedback(""); }
     } catch (e) { setError((e as Error).message); }
     finally { pending.current=false; setBusy(false); }
