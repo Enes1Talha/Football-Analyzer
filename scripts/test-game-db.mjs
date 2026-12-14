@@ -812,4 +812,31 @@ await as(10);assert.equal((await badges()).titles.length,0);
 await db.exec("reset role");await db.query("delete from public.game_daily_entries where user_id=$1 and day=$2::date-1",[users[9],dailyClubs.day]);
 await as(9);assert.equal((await badges()).streak,0);assert.equal((await badges()).best,6);
 console.log('PASS: streak continuity, gap, best run, completed league titles and match wins.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612140007_trophy_levels.sql',migrations),'utf8'));
+await as(9);
+assert.deepEqual(await badges(false),{streak:0});
+assert.deepEqual((await badges()).byGame,{clubs:5,career:0,anagram:0,more_less:0});
+assert.equal((await badges()).opponents,1);
+assert.equal((await badges()).titles.length,1);
+await db.exec("reset role");
+await db.query(`insert into public.game_rooms(code,host_id,guest_id,status,winner_id,finished_at,game_kind,clubs_match,host_score,guest_score)
+ values('SWEEP001',$1,$2,'finished',$2,now(),'clubs',true,0,3),
+ ('SWEEP002',$2,$1,'finished',$1,now(),'clubs',true,0,3),
+ ('SWEEP003',$2,$1,'finished',$2,now(),'clubs',true,2,1),
+ ('SWEEP004',$2,$1,'playing',null,null,'clubs',true,2,0),
+ ('SWEEP005',$2,$1,'finished',$2,now(),'anagram',false,0,0)`,[users[11],users[9]]);
+for(const kind of ['anagram','career','more_less']){
+ await db.query("insert into public.game_solo_daily_questions(day,kind,question) values($1::date-2,$2,'{}') on conflict do nothing",[dailyClubs.day,kind]);
+ await db.query("insert into public.game_solo_daily_entries(user_id,day,kind,points,correct,completed_at) values($1,$2::date-2,$3,$4,true,now())",[users[9],dailyClubs.day,kind,kind==='career'?80:100]);
+}
+await as(9);
+const extended=await badges();
+assert.equal(extended.sweeps,1);assert.equal(extended.opponents,2);
+assert.equal(extended.perfect,0);assert.equal(extended.byGame.anagram,1);
+await db.exec("reset role");
+await db.query("update public.game_solo_daily_entries set points=100 where user_id=$1 and kind='career'",[users[9]]);
+await as(9);assert.equal((await badges()).perfect,1);
+await as(10);assert.equal((await badges()).perfect,0);assert.equal((await badges()).sweeps,0);
+console.log('PASS: trophy tiers, 3-0 wins, distinct opponents, game totals and 400-point days.');
 await db.close();
