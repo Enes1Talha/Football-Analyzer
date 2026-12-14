@@ -147,7 +147,7 @@ async function run(){
  };
  await act(async()=>{r=create(<Social enter={()=>{}}/>);});
  await act(async()=>r.root.findByProps({accessibilityLabel:'Çevrim içi arkadaşlar, 1'}).props.onPress());
- assert.ok(text(r).includes('Arkadaşlarım · 2')&&text(r).includes('Çevrim dışı'));
+ assert.ok(text(r).includes('Arkadaş ekle'));assert.ok(text(r).includes('Arkadaşlarım · 2')&&text(r).includes('Çevrim dışı'));
  assert.equal(r.root.findAllByType(Button).filter((b:any)=>b.props.title==='Davet et').length,1);
  await press(r,'Davet et');assert.ok(sent);await press(r,'Daveti geri çek');assert.ok(!sent);
  await act(async()=>r.unmount());

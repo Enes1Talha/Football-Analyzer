@@ -4,7 +4,6 @@ import {rpc} from "../account/api";
 import {Button,Txt,s,colors} from "../ui";
 import {friendLists,challengeGames,discoveryText,discoveryHelp,initialView,socialController,type ChallengeKind,type Discovery,type SocialData} from "../../src/lib/game-social";
 import type {RoomState} from "./room-api";
-import Svg,{Path,Circle} from "react-native-svg";
 
 export function DiscoveryBadge({event=""}:{event?:string}){
  const [label,setLabel]=useState("");
@@ -45,10 +44,8 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
  useEffect(()=>{if(view.note==='Arkadaşlık isteği gönderildi.')setUsername('');},[view.note,busy]);
  return <>
   <Pressable accessibilityRole="button" accessibilityLabel={"Çevrim içi arkadaşlar, "+online.length} onPress={()=>controller.current?.open()}
-    style={{marginLeft:"auto",minHeight:44,flexDirection:"row",alignItems:"center",gap:6,paddingHorizontal:8}}>
-   <Svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth={2}>
-    <Circle cx={9} cy={8} r={4}/><Path d="M2 21v-2a7 6 0 0 1 14 0v2M16 4a4 4 0 0 1 0 8m2 2q4 1 4 7"/>
-   </Svg>
+    style={{marginLeft:"auto",flexShrink:1,minHeight:44,borderWidth:1,borderColor:"#39ff1466",borderRadius:22,flexDirection:"row",alignItems:"center",gap:6,paddingHorizontal:8}}>
+   <Txt numberOfLines={1} adjustsFontSizeToFit style={{fontSize:13,fontWeight:"700",flexShrink:1}}>Arkadaşlarım</Txt>
    <Txt style={visible?s.glow:s.muted}>● {visible?online.length:"Gizli"}</Txt>
    {!!received.length&&<Txt style={{color:colors.black,backgroundColor:colors.cyan,borderRadius:9,paddingHorizontal:5,fontSize:12,overflow:"hidden"}}>{received.length}</Txt>}
   </Pressable>
@@ -62,6 +59,7 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
       {!invite.mine&&<Button title="Kabul et" disabled={busy} onPress={()=>void controller.current?.run("accept",invite.id)}/>}
       <Button secondary title={invite.mine?"Daveti geri çek":"Reddet"} disabled={busy} onPress={()=>void controller.current?.run(invite.mine?"cancel":"decline",invite.id)}/>
      </>:<>
+      <Txt style={[s.bold,{color:colors.cyan}]}>Arkadaş ekle</Txt>
       <View style={{flexDirection:"row",gap:8,alignItems:"center"}}>
        <TextInput accessibilityLabel="Arkadaşının kullanıcı adı" placeholder="@kullanıcı_adı" placeholderTextColor={colors.muted} style={[s.input,{flex:1}]} value={username} maxLength={21} autoCorrect={false} autoCapitalize="none" onChangeText={setUsername} onSubmitEditing={add}/>
        <View><Button title="Ekle" disabled={busy||!username.trim()} onPress={add}/></View>
@@ -79,14 +77,15 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
        <Txt style={s.small}>@{p.name} · Bekliyor</Txt>
        <Pressable disabled={busy} onPress={()=>void controller.current?.run("withdraw_friend",p.id)} style={{paddingVertical:12}}><Txt style={{color:colors.cyan}}>Geri çek</Txt></Pressable>
       </View>)}
-      {visible&&<>
+      {visible&&online.length>0&&<>
        <Txt style={s.small}>Arkadaş maçı · Lig puanı vermez</Txt>
        <View style={s.row}>{(Object.keys(challengeGames) as ChallengeKind[]).map(k=>
         <Pressable key={k} accessibilityRole="button" accessibilityState={{selected:k===kind}} style={[s.pill,k===kind&&s.active]} onPress={()=>setKind(k)}>
          <Txt style={kind===k?s.glow:s.small}>{challengeGames[k]}</Txt>
         </Pressable>)}</View>
       </>}
-      {!!friends.length&&<Txt style={s.heading}>Arkadaşlarım · {friends.length}</Txt>}
+      <Txt style={s.heading}>Arkadaşlarım · {friends.length}</Txt>
+      {!friends.length&&<Txt style={s.small}>İsteğin kabul edilince arkadaşın burada görünecek.</Txt>}
       {friends.map(p=><View key={p.id} style={{flexDirection:"row",alignItems:"center",gap:8}}>
        <View style={{flex:1}}><Txt numberOfLines={1}>@{p.name}</Txt>
         <Txt style={[s.small,p.online&&{color:colors.green}]}>{p.online?"● Çevrim içi":visible?"Çevrim dışı":"Durum gizli"}</Txt></View>
@@ -97,7 +96,6 @@ export default function Social({enter}:{enter:(room:RoomState)=>void}){
       </View>)}
       {visible&&<>
        {!!others.length&&<Txt style={s.small}>Lig arkadaşları ve eski rakipler</Txt>}
-       {!online.length&&!friends.length&&<Txt style={s.muted}>Şu an çevrim içi arkadaşın yok.</Txt>}
        {others.map(p=><View key={p.id} style={{flexDirection:"row",alignItems:"center",gap:8}}>
         <Txt numberOfLines={1} style={{flex:1}}>● @{p.name}</Txt>
         <View><Button title="Davet et" disabled={busy} onPress={()=>void controller.current?.run("send",p.id,kind)}/></View>

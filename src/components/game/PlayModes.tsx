@@ -24,7 +24,7 @@ export default function PlayModes() {
  useEffect(()=>{
   const params=new URLSearchParams(location.search);
   if(params.has('daily'))setScreen('daily');
-  if(params.has('room') || params.has('group') || location.hash.includes('access_token') || params.has('code')){setFriendsBack('home');setScreen('friends');}
+  if(params.has('friends') || params.has('room') || params.has('group') || location.hash.includes('access_token') || params.has('code')){setFriendsBack('home');setScreen('friends');}
   const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){setFriendsBack('home');setScreen('friends');setActive(false);}});
   return ()=>data.subscription.unsubscribe();
  },[]);
