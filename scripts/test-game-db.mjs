@@ -619,14 +619,21 @@ const prelaunchMigration=readFileSync(new URL('202612120001_prelaunch_research.s
 await db.exec(prelaunchMigration);await db.exec(prelaunchMigration);
 const expansion=readFileSync(new URL('202612140002_two_clubs_expansion.sql',migrations),'utf8');
 await db.exec(expansion);await db.exec(expansion);
+const turkey=readFileSync(new URL('202612140004_turkey_clubs.sql',migrations),'utf8');
+await db.exec(turkey);await db.exec(turkey);
+assert.equal(resolveClub('Başakşehir'),'İstanbul Başakşehir');
+assert.equal(resolveClub('Rizespor'),'Çaykur Rizespor');
+assert.equal(new Set(latestPlayers.flatMap(p=>p.clubs)).size,43);
+assert.ok(answersFor(['Kayserispor','Konyaspor']).some(p=>p.name==='Deniz Türüç'));
+assert.ok(answersFor(['Fenerbahçe','İstanbul Başakşehir']).some(p=>p.id==='emre'));
 assert.equal(resolveClub('Spurs'),'Tottenham Hotspur');
 assert.equal(resolveClub('PSV'),'PSV Eindhoven');
 assert.equal(resolveClub('Leverkusen'),'Bayer Leverkusen');
 assert.ok(answersFor(['Tottenham Hotspur','Bayern Munich']).some(p=>p.name==='Harry Kane'));
 assert.ok(answersFor(['Napoli','Galatasaray']).some(p=>p.name==='Victor Osimhen'));
 assert.ok(answersFor(['Sevilla','Bayern Munich']).some(p=>p.name==='Tanguy Nianzou'));
-assert.equal(latestPlayers.reduce((total,p)=>total+p.clubs.length,0),2169);
-assert.equal((await db.query('select count(*)::int n from (select distinct a,b from public.game_players p cross join lateral unnest(p.clubs) a cross join lateral unnest(p.clubs) b where a<b) pairs')).rows[0].n,489);
+assert.equal(latestPlayers.reduce((total,p)=>total+p.clubs.length,0),2721);
+assert.equal((await db.query('select count(*)::int n from (select distinct a,b from public.game_players p cross join lateral unnest(p.clubs) a cross join lateral unnest(p.clubs) b where a<b) pairs')).rows[0].n,629);
 assert.deepEqual((await db.query('select * from public.game_rooms order by code')).rows,resultsBefore.rows);
 assert.deepEqual((await db.query('select id,name,clubs from public.game_players order by id')).rows,latestPlayers.map(({id,name,clubs})=>({id,name,clubs:[...clubs]})).sort((a,b)=>a.id.localeCompare(b.id)));
 for(const [table,file] of [['game_careers','career-trails'],['game_more_less_questions','more-less-questions']]){
@@ -636,9 +643,9 @@ for(const [table,file] of [['game_careers','career-trails'],['game_more_less_que
 }
 const latestWords=JSON.parse(readFileSync(new URL('../src/lib/solo-anagrams.json',import.meta.url),'utf8'));
 assert.deepEqual((await db.query('select word,player_name,difficulty from public.game_anagrams order by word')).rows,latestWords.map(({word,playerName,difficulty})=>({word,player_name:playerName,difficulty})).sort((a,b)=>a.word<b.word?-1:a.word>b.word?1:0));
-assert.equal(latestPlayers.length,753);assert.equal(latestWords.length,623);
+assert.equal(latestPlayers.length,975);assert.equal(latestWords.length,623);
 assert.equal((await db.query("select count(*)::int as n from public.game_careers where data->'stages' @> '[{\"endYear\":null}]'::jsonb")).rows[0].n,JSON.parse(readFileSync(new URL('../src/lib/career-trails.json',import.meta.url),'utf8')).filter(r=>r.stages.some(s=>s.endYear===null)).length);
-console.log('PASS: recent batch catalog parity, 753 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
+console.log('PASS: recent batch catalog parity, 975 players, 623 anagrams, 109 careers, 565 questions; repeat-safe migration and unchanged results.');
 await db.exec('reset role');
 await db.exec(readFileSync(new URL('202612130001_comparison_speed.sql',migrations),'utf8'));
 for(const [first,firstRight,secondRight] of [[1,true,true],[0,true,true],[0,false,true],[1,true,false],[1,false,false]]){
@@ -687,4 +694,14 @@ assert.equal(trDaily.question.word,undefined);
 await as(1);assert.deepEqual((await solo('anagram','start',trDay)).question,trDaily.question);
 assert.equal((await solo('anagram','answer',trDay,'tuncay sanli')).correct,true);
 console.log('PASS: Turkish anagram groups, shared duel and daily puzzles, ASCII answer.');
+await db.exec('reset role');
+await db.exec(readFileSync(new URL('202612140003_home_progress.sql',migrations),'utf8'));
+await as(0);
+const progress = async () => (await db.query('select public.game_daily_progress() n')).rows[0].n;
+const beforeExpiry = await progress();
+assert.ok(beforeExpiry >= 0 && beforeExpiry <= 3);
+await db.exec("reset role; update public.game_solo_daily_entries set started_at=now()-interval '30 seconds' where kind='anagram'");
+await as(0);
+assert.equal(await progress(), beforeExpiry + 1);
+console.log('PASS: daily progress counts expired anagrams.');
 await db.close();

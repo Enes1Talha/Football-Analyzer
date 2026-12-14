@@ -5,7 +5,7 @@ import SoloGame from './SoloGame';
 import DailyChallenge from './DailyChallenge';
 import BrandLogo from './BrandLogo';
 import ProfileAvatar from './ProfileAvatar';
-import LeagueStatus from './LeagueStatus';
+import LeagueStatus,{DailyProgress} from './LeagueStatus';
 import {supabase} from '@/lib/supabase';
 
 type Screen='home'|'mode'|'solo'|'friends'|'daily';
@@ -46,7 +46,7 @@ export default function PlayModes() {
     </button>
     <button onClick={()=>go('mode')} className="w-full flex items-center justify-center gap-3 rounded-xl bg-neon-green px-5 py-4 text-xl font-bold text-black"><span aria-hidden="true" className="text-base">▶</span> Oyna</button>
     <button onClick={()=>go('daily')} className="w-full rounded-2xl border border-neon-cyan/40 bg-pitch-dark p-5 text-left">
-     <span className="flex items-center justify-between gap-3"><span><span className="block text-lg font-bold text-neon-cyan">Günün yarışı</span><span className="block mt-1 text-sm text-zinc-400">Dört oyun · Her oyunda tek hak</span></span><span aria-hidden="true" className="text-2xl text-neon-cyan">→</span></span>
+     <span className="flex items-center justify-between gap-3"><span><span className="block text-lg font-bold text-neon-cyan">Günün yarışı</span><span className="block mt-1 text-sm text-zinc-400">{account?<DailyProgress key={account.username}/>:'Dört oyun · Her oyunda tek hak'}</span></span><span aria-hidden="true" className="text-2xl text-neon-cyan">→</span></span>
     </button>
     {account&&<LeagueStatus key={account.username} onOpen={()=>openFriends('groups','home')}/>}
    </section>}

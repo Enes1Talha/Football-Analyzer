@@ -1,0 +1,2536 @@
+{
+  "newPlayers": [
+    {
+      "id": "t1214-denizturuc",
+      "name": "Deniz Türüç",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kayserispor",
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=218996"
+    },
+    {
+      "id": "t1214-edinvisca",
+      "name": "Edin Višća",
+      "aliases": [
+        "Edin Visca"
+      ],
+      "clubs": [
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283666"
+    },
+    {
+      "id": "t1214-irfancankahveci",
+      "name": "İrfan Can Kahveci",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317916"
+    },
+    {
+      "id": "t1214-amirhadziahmetovic",
+      "name": "Amir Hadžiahmetović",
+      "aliases": [
+        "Amir Hadziahmetovic"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Konyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264321"
+    },
+    {
+      "id": "t1214-abdulkadiromur",
+      "name": "Abdülkadir Ömür",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Trabzonspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283859"
+    },
+    {
+      "id": "t1214-abdulkerimbardakci",
+      "name": "Abdülkerim Bardakcı",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317899"
+    },
+    {
+      "id": "t1214-hasanalikaldirim",
+      "name": "Hasan Ali Kaldırım",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kayserispor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207458"
+    },
+    {
+      "id": "t1214-mertgunok",
+      "name": "Mert Günok",
+      "aliases": [
+        "Fehmi Mert Günok"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283628"
+    },
+    {
+      "id": "t1214-aytackara",
+      "name": "Aytaç Kara",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe",
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223115"
+    },
+    {
+      "id": "t1214-yusuferdogan",
+      "name": "Yusuf Erdoğan",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Kasımpaşa",
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249510"
+    },
+    {
+      "id": "t1214-yusufsari",
+      "name": "Yusuf Sarı",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Trabzonspor",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264130"
+    },
+    {
+      "id": "t1214-ozantufan",
+      "name": "Ozan Tufan",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223209"
+    },
+    {
+      "id": "t1214-gurayvural",
+      "name": "Güray Vural",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283582"
+    },
+    {
+      "id": "t1214-younesbelhanda",
+      "name": "Younès Belhanda",
+      "aliases": [
+        "Younes Belhanda"
+      ],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249320"
+    },
+    {
+      "id": "t1214-lionelcarole",
+      "name": "Lionel Carole",
+      "aliases": [
+        "Lionel Jules Carole"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157171"
+    },
+    {
+      "id": "t1214-gokhangonul",
+      "name": "Gökhan Gönül",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207453"
+    },
+    {
+      "id": "t1214-josefdesouza",
+      "name": "Josef de Souza",
+      "aliases": [
+        "Josef de Souza Dias"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234875"
+    },
+    {
+      "id": "t1214-onurbulut",
+      "name": "Onur Bulut",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kayserispor",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264286"
+    },
+    {
+      "id": "t1214-ryandonk",
+      "name": "Ryan Donk",
+      "aliases": [
+        "Ryan Henk Donk"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219387"
+    },
+    {
+      "id": "t1214-bernardmensah",
+      "name": "Bernard Mensah",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219379"
+    },
+    {
+      "id": "t1214-dorukhantokoz",
+      "name": "Dorukhan Toköz",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Beşiktaş",
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249531"
+    },
+    {
+      "id": "t1214-gokhansazdagi",
+      "name": "Gökhan Sazdağı",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283726"
+    },
+    {
+      "id": "t1214-majidhosseini",
+      "name": "Majid Hosseini",
+      "aliases": [
+        "Seyedmajid Hosseini"
+      ],
+      "clubs": [
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283567"
+    },
+    {
+      "id": "t1214-beratozdemir",
+      "name": "Berat Özdemir",
+      "aliases": [
+        "Berat Ayberk Özdemir"
+      ],
+      "clubs": [
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249534"
+    },
+    {
+      "id": "t1214-nazimsangare",
+      "name": "Nazim Sangaré",
+      "aliases": [
+        "Nazım Sangare"
+      ],
+      "clubs": [
+        "Antalyaspor",
+        "Fenerbahçe",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=218981"
+    },
+    {
+      "id": "t1214-trezeguet",
+      "name": "Trézéguet",
+      "aliases": [
+        "Mahmoud Ahmed Ibrahim Hassan"
+      ],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194812"
+    },
+    {
+      "id": "t1214-ugurdemirok",
+      "name": "Uğur Demirok",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223288"
+    },
+    {
+      "id": "t1214-emreakbaba",
+      "name": "Emre Akbaba",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249480"
+    },
+    {
+      "id": "t1214-mamethiam",
+      "name": "Mame Thiam",
+      "aliases": [
+        "Thiam Mame Baba"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219341"
+    },
+    {
+      "id": "t1214-berkankutlu",
+      "name": "Berkan Kutlu",
+      "aliases": [
+        "Berkan İsmail Kutlu"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283630"
+    },
+    {
+      "id": "t1214-taylanantalyali",
+      "name": "Taylan Antalyalı",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234706"
+    },
+    {
+      "id": "t1214-jonassvensson",
+      "name": "Jonas Svensson",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Beşiktaş"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249320"
+    },
+    {
+      "id": "t1214-fodekoita",
+      "name": "Fodé Koita",
+      "aliases": [
+        "Bangaly Fode Koita"
+      ],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235027"
+    },
+    {
+      "id": "t1214-enisbardhi",
+      "name": "Enis Bardhi",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317914"
+    },
+    {
+      "id": "t1214-huseyinturkmen",
+      "name": "Hüseyin Türkmen",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283859"
+    },
+    {
+      "id": "t1214-jacksonmuleka",
+      "name": "Jackson Muleka",
+      "aliases": [
+        "Jackson Kyanvubu Muleka"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264002"
+    },
+    {
+      "id": "t1214-tolgacigerci",
+      "name": "Tolga Ciğerci",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Galatasaray",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=218989"
+    },
+    {
+      "id": "t1214-gokhaninler",
+      "name": "Gökhan İnler",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Beşiktaş",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235014"
+    },
+    {
+      "id": "t1214-stefanodenswil",
+      "name": "Stefano Denswil",
+      "aliases": [
+        "Stefano Wilfred Denswil"
+      ],
+      "clubs": [
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283831"
+    },
+    {
+      "id": "t1214-filipnovak",
+      "name": "Filip Novák",
+      "aliases": [
+        "Filip Novak"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223290"
+    },
+    {
+      "id": "t1214-mustafapektemek",
+      "name": "Mustafa Pektemek",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa",
+        "Kayserispor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194812"
+    },
+    {
+      "id": "t1214-ismailkoybasi",
+      "name": "İsmail Köybaşı",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Göztepe",
+        "Trabzonspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194814"
+    },
+    {
+      "id": "t1214-emirhantopcu",
+      "name": "Emirhan Topçu",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317899"
+    },
+    {
+      "id": "t1214-miguelcrespo",
+      "name": "Miguel Crespo",
+      "aliases": [
+        "Miguel Crespo da Silva"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249384"
+    },
+    {
+      "id": "t1214-sinangumus",
+      "name": "Sinan Gümüş",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Fenerbahçe",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=247184"
+    },
+    {
+      "id": "t1214-jeremainlens",
+      "name": "Jeremain Lens",
+      "aliases": [
+        "Jeremain Marciano Lens"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=218984"
+    },
+    {
+      "id": "t1214-guvenyalcin",
+      "name": "Güven Yalçın",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223289"
+    },
+    {
+      "id": "t1214-attilaszalai",
+      "name": "Attila Szalai",
+      "aliases": [
+        "Attila Arpad Szalai"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235021"
+    },
+    {
+      "id": "t1214-badoundiaye",
+      "name": "Badou Ndiaye",
+      "aliases": [
+        "Papa Alioune Ndiaye"
+      ],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249320"
+    },
+    {
+      "id": "t1214-omerbayram",
+      "name": "Ömer Bayram",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223245"
+    },
+    {
+      "id": "t1214-arthurmasuaku",
+      "name": "Arthur Masuaku",
+      "aliases": [
+        "Fuka Arthur Masuaku Kawela"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264321"
+    },
+    {
+      "id": "t1214-yasinozcan",
+      "name": "Yasin Özcan",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317910"
+    },
+    {
+      "id": "t1214-umutnayir",
+      "name": "Umut Nayir",
+      "aliases": [
+        "Mehmet Umut Nayir"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe",
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=218984"
+    },
+    {
+      "id": "t1214-irfancanegribayat",
+      "name": "İrfan Can Eğribayat",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283560"
+    },
+    {
+      "id": "t1214-umutbozok",
+      "name": "Umut Bozok",
+      "aliases": [
+        "Umut Dilan Bozok"
+      ],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223284"
+    },
+    {
+      "id": "t1214-ogulcancaglayan",
+      "name": "Oğulcan Çağlayan",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223124"
+    },
+    {
+      "id": "t1214-tolgayarslan",
+      "name": "Tolgay Arslan",
+      "aliases": [
+        "Tolgay Ali Arslan"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Fenerbahçe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194594"
+    },
+    {
+      "id": "t1214-alperpotuk",
+      "name": "Alper Potuk",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207259"
+    },
+    {
+      "id": "t1214-dimitrispelkas",
+      "name": "Dimitris Pelkas",
+      "aliases": [
+        "Dimitrios Pelkas"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223241"
+    },
+    {
+      "id": "t1214-kartalkayrayilmaz",
+      "name": "Kartal Kayra Yılmaz",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317847"
+    },
+    {
+      "id": "t1214-abdulkadirparmak",
+      "name": "Abdulkadir Parmak",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223288"
+    },
+    {
+      "id": "t1214-senerozbayrakli",
+      "name": "Şener Özbayraklı",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Galatasaray",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194661"
+    },
+    {
+      "id": "t1214-garryrodrigues",
+      "name": "Garry Rodrigues",
+      "aliases": [
+        "Garry Mendes Rodrigues"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207458"
+    },
+    {
+      "id": "t1214-tayfurbingol",
+      "name": "Tayfur Bingöl",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249370"
+    },
+    {
+      "id": "t1214-ahmetcalik",
+      "name": "Ahmet Çalık",
+      "aliases": [
+        "Ahmet Yılmaz Çalık"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207444"
+    },
+    {
+      "id": "t1214-henryonyekuru",
+      "name": "Henry Onyekuru",
+      "aliases": [
+        "Henry Chukwuemeka Onyekuru"
+      ],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235014"
+    },
+    {
+      "id": "t1214-yasinoztekin",
+      "name": "Yasin Öztekin",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180632"
+    },
+    {
+      "id": "t1214-alpaslanozturk",
+      "name": "Alpaslan Öztürk",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223245"
+    },
+    {
+      "id": "t1214-vedatmuriqi",
+      "name": "Vedat Muriqi",
+      "aliases": [
+        "Vedat Muriç"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317916"
+    },
+    {
+      "id": "t1214-nabildirar",
+      "name": "Nabil Dirar",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207458"
+    },
+    {
+      "id": "t1214-tayyiptalhasanuc",
+      "name": "Tayyip Talha Sanuç",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Beşiktaş",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234738"
+    },
+    {
+      "id": "t1214-keremdemirbay",
+      "name": "Kerem Demirbay",
+      "aliases": [],
+      "clubs": [
+        "Bayer Leverkusen",
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://datencenter.dfb.de/datencenter/personen/kerem-demirbay/spieler"
+    },
+    {
+      "id": "t1214-mbayediagne",
+      "name": "Mbaye Diagne",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223075"
+    },
+    {
+      "id": "t1214-umutgunes",
+      "name": "Umut Güneş",
+      "aliases": [],
+      "clubs": [
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264196"
+    },
+    {
+      "id": "t1214-aatifchahechouhe",
+      "name": "Aatif Chahechouhe",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207315"
+    },
+    {
+      "id": "t1214-ertugrultaskiran",
+      "name": "Ertuğrul Taşkıran",
+      "aliases": [
+        "Mahmut Ertuğrul Taşkıran"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157173"
+    },
+    {
+      "id": "t1214-halildervisoglu",
+      "name": "Halil Dervişoğlu",
+      "aliases": [
+        "Halil İbrahim Dervişoğlu"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249380"
+    },
+    {
+      "id": "t1214-olcaysahan",
+      "name": "Olcay Şahan",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157052"
+    },
+    {
+      "id": "t1214-ardaokankurtulan",
+      "name": "Arda Okan Kurtulan",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Fenerbahçe",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264315"
+    },
+    {
+      "id": "t1214-dogucanhaspolat",
+      "name": "Doğucan Haspolat",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223284"
+    },
+    {
+      "id": "t1214-sadikciftpinar",
+      "name": "Sadık Çiftpınar",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219164"
+    },
+    {
+      "id": "t1214-tahaaltikardes",
+      "name": "Taha Altıkardeş",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317914"
+    },
+    {
+      "id": "t1214-aliyavuzkol",
+      "name": "Ali Yavuz Kol",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264334"
+    },
+    {
+      "id": "t1214-erenderdiyok",
+      "name": "Eren Derdiyok",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194660"
+    },
+    {
+      "id": "t1214-alexandrucicaldau",
+      "name": "Alexandru Cicâldău",
+      "aliases": [
+        "Alexandru Cicaldau"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234725"
+    },
+    {
+      "id": "t1214-kamilahmetcorekci",
+      "name": "Kamil Ahmet Çörekçi",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283857"
+    },
+    {
+      "id": "t1214-mustafaeskihellac",
+      "name": "Mustafa Eskihellaç",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234990"
+    },
+    {
+      "id": "t1214-atincnukan",
+      "name": "Atınç Nukan",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157167"
+    },
+    {
+      "id": "t1214-duskotosic",
+      "name": "Duško Tošić",
+      "aliases": [
+        "Dusko Tosic"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180606"
+    },
+    {
+      "id": "t1214-edgarie",
+      "name": "Edgar Ié",
+      "aliases": [
+        "Edgar Miguel Ie"
+      ],
+      "clubs": [
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223091"
+    },
+    {
+      "id": "t1214-enisdestan",
+      "name": "Enis Destan",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317914"
+    },
+    {
+      "id": "t1214-christianluyindama",
+      "name": "Christian Luyindama",
+      "aliases": [
+        "Christian Nekadio Luyindama"
+      ],
+      "clubs": [
+        "Antalyaspor",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234808"
+    },
+    {
+      "id": "t1214-sabrisarioglu",
+      "name": "Sabri Sarıoğlu",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157216"
+    },
+    {
+      "id": "t1214-doganerdogan",
+      "name": "Doğan Erdoğan",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "Trabzonspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264291"
+    },
+    {
+      "id": "t1214-tylerboyd",
+      "name": "Tyler Boyd",
+      "aliases": [
+        "Tyler Dominic Boyd"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234715"
+    },
+    {
+      "id": "t1214-arifbosluk",
+      "name": "Arif Boşluk",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317914"
+    },
+    {
+      "id": "t1214-foussenidiabate",
+      "name": "Fousseni Diabaté",
+      "aliases": [
+        "Fousseni Diabate"
+      ],
+      "clubs": [
+        "Göztepe",
+        "Kasımpaşa",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219350"
+    },
+    {
+      "id": "t1214-giuliano",
+      "name": "Giuliano",
+      "aliases": [
+        "Giuliano Victor de Paula"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194521"
+    },
+    {
+      "id": "t1214-leodubois",
+      "name": "Léo Dubois",
+      "aliases": [
+        "Leo Michel Joseph Claude Dubois"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Lyon",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264009"
+    },
+    {
+      "id": "t1214-mostafamohamed",
+      "name": "Mostafa Mohamed",
+      "aliases": [
+        "Mostafa Mohamed Ahmed Abdalla"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223285"
+    },
+    {
+      "id": "t1214-adembuyuk",
+      "name": "Adem Büyük",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207459"
+    },
+    {
+      "id": "t1214-mehmetekici",
+      "name": "Mehmet Ekici",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207412"
+    },
+    {
+      "id": "t1214-mevluterdinc",
+      "name": "Mevlüt Erdinç",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194814"
+    },
+    {
+      "id": "t1214-tarikcetin",
+      "name": "Tarık Çetin",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317788"
+    },
+    {
+      "id": "t1214-kerimfrei",
+      "name": "Kerim Frei",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157069"
+    },
+    {
+      "id": "t1214-bilalbasacikoglu",
+      "name": "Bilal Başacıkoğlu",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207260"
+    },
+    {
+      "id": "t1214-juniorolaitan",
+      "name": "Junior Olaitan",
+      "aliases": [
+        "Ishola Junior Olaitan"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317910"
+    },
+    {
+      "id": "t1214-omertoprak",
+      "name": "Ömer Toprak",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Borussia Dortmund"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249512"
+    },
+    {
+      "id": "t1214-oguzkaganguctekin",
+      "name": "Oğuz Kağan Güçtekin",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Konyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194814"
+    },
+    {
+      "id": "t1214-rayyanbaniya",
+      "name": "Rayyan Baniya",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317894"
+    },
+    {
+      "id": "t1214-stevennzonzi",
+      "name": "Steven Nzonzi",
+      "aliases": [
+        "Steven Nkemboanza Mike Christopher Nzonzi"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207228"
+    },
+    {
+      "id": "t1214-yunusmalli",
+      "name": "Yunus Mallı",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234874"
+    },
+    {
+      "id": "t1214-emretasdemir",
+      "name": "Emre Taşdemir",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234877"
+    },
+    {
+      "id": "t1214-kazimcankaratas",
+      "name": "Kazımcan Karataş",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317889"
+    },
+    {
+      "id": "t1214-emirhanilkhan",
+      "name": "Emirhan İlkhan",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223289"
+    },
+    {
+      "id": "t1214-gokhantore",
+      "name": "Gökhan Töre",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Beşiktaş",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234885"
+    },
+    {
+      "id": "t1214-rodrigobecao",
+      "name": "Rodrigo Becão",
+      "aliases": [
+        "Rodrigo Nascimento Franca"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283669"
+    },
+    {
+      "id": "t1214-ahmedkutucu",
+      "name": "Ahmed Kutucu",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283857"
+    },
+    {
+      "id": "t1214-haruntekin",
+      "name": "Harun Tekin",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219374"
+    },
+    {
+      "id": "t1214-papisscisse",
+      "name": "Papiss Cissé",
+      "aliases": [
+        "Papiss Demba Cisse"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219384"
+    },
+    {
+      "id": "t1214-volkansen",
+      "name": "Volkan Şen",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157213"
+    },
+    {
+      "id": "t1214-abdurrahimdursun",
+      "name": "Abdurrahim Dursun",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Antalyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249376"
+    },
+    {
+      "id": "t1214-manueldacosta",
+      "name": "Manuel da Costa",
+      "aliases": [
+        "Manuel Mrouan da Costa Trindade"
+      ],
+      "clubs": [
+        "Trabzonspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207443"
+    },
+    {
+      "id": "t1214-joelpohjanpalo",
+      "name": "Joel Pohjanpalo",
+      "aliases": [
+        "Joel Julius Ilmari Pohjanpalo"
+      ],
+      "clubs": [
+        "Bayer Leverkusen",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://datencenter.dfb.de/datencenter/personen/joel-pohjanpalo/spieler"
+    },
+    {
+      "id": "t1214-jessesekidika",
+      "name": "Jesse Sekidika",
+      "aliases": [
+        "Jesse Tamunobaraboye Sekidika"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219177"
+    },
+    {
+      "id": "t1214-kazeemolaigbe",
+      "name": "Kazeem Olaigbe",
+      "aliases": [
+        "Kazeem Aderemi J. Olaigbe"
+      ],
+      "clubs": [
+        "Konyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283826"
+    },
+    {
+      "id": "t1214-fatihozturk",
+      "name": "Fatih Öztürk",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223136"
+    },
+    {
+      "id": "t1214-koraygunter",
+      "name": "Koray Günter",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180443"
+    },
+    {
+      "id": "t1214-gunayguvenc",
+      "name": "Günay Güvenç",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Göztepe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283857"
+    },
+    {
+      "id": "t1214-canbozdogan",
+      "name": "Can Bozdoğan",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223289"
+    },
+    {
+      "id": "t1214-guilherme",
+      "name": "Guilherme",
+      "aliases": [
+        "Guilherme Costa Marques"
+      ],
+      "clubs": [
+        "Göztepe",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219097"
+    },
+    {
+      "id": "t1214-papegueye",
+      "name": "Pape Gueye",
+      "aliases": [
+        "Pape Habib Gueye"
+      ],
+      "clubs": [
+        "Kasımpaşa",
+        "Marseille"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283857"
+    },
+    {
+      "id": "t1214-eminbayram",
+      "name": "Emin Bayram",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234888"
+    },
+    {
+      "id": "t1214-serdarsaatci",
+      "name": "Serdar Saatçı",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223289"
+    },
+    {
+      "id": "t1214-amineharit",
+      "name": "Amine Harit",
+      "aliases": [],
+      "clubs": [
+        "Marseille",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.uefa.com/newsfiles/uefacup/2027/2050071_FR.pdf"
+    },
+    {
+      "id": "t1214-emrecanuzunhan",
+      "name": "Emrecan Uzunhan",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Beşiktaş"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264252"
+    },
+    {
+      "id": "t1214-mugdatcelik",
+      "name": "Muğdat Çelik",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194813"
+    },
+    {
+      "id": "t1214-omerbeyaz",
+      "name": "Ömer Beyaz",
+      "aliases": [
+        "Ömer Faruk Beyaz"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219059"
+    },
+    {
+      "id": "t1214-jasondenayer",
+      "name": "Jason Denayer",
+      "aliases": [
+        "Jason Gregory Denayer"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Lyon"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180632"
+    },
+    {
+      "id": "t1214-rafaeldasilva",
+      "name": "Rafael da Silva",
+      "aliases": [
+        "Rafael Pereira da Silva"
+      ],
+      "clubs": [
+        "Lyon",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2245973"
+    },
+    {
+      "id": "t1214-burakkapacak",
+      "name": "Burak Kapacak",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264313"
+    },
+    {
+      "id": "t1214-cankeles",
+      "name": "Can Keleş",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264130"
+    },
+    {
+      "id": "t1214-poyrazefeyildirim",
+      "name": "Poyraz Efe Yıldırım",
+      "aliases": [
+        "Engin Poyraz Efe Yıldırım"
+      ],
+      "clubs": [
+        "Antalyaspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283706"
+    },
+    {
+      "id": "t1214-nicolaspepe",
+      "name": "Nicolas Pépé",
+      "aliases": [
+        "Nicolas Pepe"
+      ],
+      "clubs": [
+        "Arsenal",
+        "Trabzonspor"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2302323"
+    },
+    {
+      "id": "t1214-ismailcipe",
+      "name": "İsmail Çipe",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223124"
+    },
+    {
+      "id": "t1214-aurelienchedjou",
+      "name": "Aurélien Chedjou",
+      "aliases": [
+        "Aurelien Bayard Chedjou Fongang"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=157162"
+    },
+    {
+      "id": "t1214-admirmehmedi",
+      "name": "Admir Mehmedi",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Bayer Leverkusen"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=247184"
+    },
+    {
+      "id": "t1214-bartugelmaz",
+      "name": "Bartuğ Elmaz",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317820"
+    },
+    {
+      "id": "t1214-eyupaydin",
+      "name": "Eyüp Aydın",
+      "aliases": [],
+      "clubs": [
+        "Galatasaray",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264323"
+    },
+    {
+      "id": "t1214-vincentjanssen",
+      "name": "Vincent Janssen",
+      "aliases": [
+        "Vincent Petrus Anna Sebastiaan Janssen"
+      ],
+      "clubs": [
+        "Fenerbahçe",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180640"
+    },
+    {
+      "id": "t1214-barisalici",
+      "name": "Barış Alıcı",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194657"
+    },
+    {
+      "id": "t1214-ivanildofernandes",
+      "name": "Ivanildo Fernandes",
+      "aliases": [
+        "Ivanildo Jorge Mendes Fernandes"
+      ],
+      "clubs": [
+        "Trabzonspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207185"
+    },
+    {
+      "id": "t1214-kristjanasllani",
+      "name": "Kristjan Asllani",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Inter"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283853"
+    },
+    {
+      "id": "t1214-metehanmimaroglu",
+      "name": "Metehan Mimaroğlu",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Trabzonspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223118"
+    },
+    {
+      "id": "t1214-delealli",
+      "name": "Dele Alli",
+      "aliases": [
+        "Bamidele Jermaine Alli"
+      ],
+      "clubs": [
+        "Beşiktaş",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=247184"
+    },
+    {
+      "id": "t1214-edsonalvarez",
+      "name": "Edson Álvarez",
+      "aliases": [
+        "Edson Omar Alvarez Velazquez"
+      ],
+      "clubs": [
+        "Ajax",
+        "Fenerbahçe"
+      ],
+      "source": "https://datencenter.dfb.de/en/data-center/champions-league/18489/group-c/2335259"
+    },
+    {
+      "id": "t1214-orkancinar",
+      "name": "Orkan Çınar",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207220"
+    },
+    {
+      "id": "t1214-carlosvinicius",
+      "name": "Carlos Vinícius",
+      "aliases": [
+        "Carlos Vinicius Alves Morais"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "PSV Eindhoven"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249523"
+    },
+    {
+      "id": "t1214-cedricbakambu",
+      "name": "Cédric Bakambu",
+      "aliases": [
+        "Cedric Bakambu"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Marseille"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249333"
+    },
+    {
+      "id": "t1214-jhonduran",
+      "name": "Jhon Durán",
+      "aliases": [
+        "Jhon Jader Duran Palacios"
+      ],
+      "clubs": [
+        "Aston Villa",
+        "Fenerbahçe"
+      ],
+      "source": "https://datencenter.dfb.de/en/matches/2388810"
+    },
+    {
+      "id": "t1214-kerematakankesgin",
+      "name": "Kerem Atakan Kesgin",
+      "aliases": [],
+      "clubs": [
+        "Beşiktaş",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=247184"
+    },
+    {
+      "id": "t1214-mustafakapi",
+      "name": "Mustafa Kapı",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Galatasaray"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223291"
+    },
+    {
+      "id": "t1214-sergeaurier",
+      "name": "Serge Aurier",
+      "aliases": [
+        "Serge Alain Stephane Aurier"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "Tottenham Hotspur"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249528"
+    },
+    {
+      "id": "t1214-elchadaillebitshiabu",
+      "name": "El Chadaille Bitshiabu",
+      "aliases": [
+        "El Chadaille Bitshiabu Katshibuyi-Ndenga Ngana"
+      ],
+      "clubs": [
+        "Galatasaray",
+        "RB Leipzig"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317911"
+    },
+    {
+      "id": "t1214-muratsaglam",
+      "name": "Murat Sağlam",
+      "aliases": [],
+      "clubs": [
+        "Fenerbahçe",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207423"
+    },
+    {
+      "id": "t1214-veyselsari",
+      "name": "Veysel Sarı",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283816"
+    },
+    {
+      "id": "t1214-omeralisahiner",
+      "name": "Ömer Ali Şahiner",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219181"
+    },
+    {
+      "id": "t1214-josephlarwehattamah",
+      "name": "Joseph Larweh Attamah",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264327"
+    },
+    {
+      "id": "t1214-denimilosevic",
+      "name": "Deni Milosevic",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264289"
+    },
+    {
+      "id": "t1214-berkayozcan",
+      "name": "Berkay Özcan",
+      "aliases": [],
+      "clubs": [
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264331"
+    },
+    {
+      "id": "t1214-danijelaleksic",
+      "name": "Danijel Aleksic",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283586"
+    },
+    {
+      "id": "t1214-sonerdikmen",
+      "name": "Soner Dikmen",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283859"
+    },
+    {
+      "id": "t1214-serdargurler",
+      "name": "Serdar Gürler",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Göztepe",
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219338"
+    },
+    {
+      "id": "t1214-olivermichelkemen",
+      "name": "Oliver Michel Kemen",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249316"
+    },
+    {
+      "id": "t1214-hakanozmert",
+      "name": "Hakan Özmert",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234846"
+    },
+    {
+      "id": "t1214-adisjahovic",
+      "name": "Adis Jahovic",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Göztepe",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219181"
+    },
+    {
+      "id": "t1214-fernandohenriqueboldrin",
+      "name": "Fernando Henrique Boldrin",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180634"
+    },
+    {
+      "id": "t1214-soneraydogdu",
+      "name": "Soner Aydoğdu",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Göztepe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234877"
+    },
+    {
+      "id": "t1214-braianjosesamudiosegovia",
+      "name": "Braian Jose Samudio Segovia",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264329"
+    },
+    {
+      "id": "t1214-andredecastropereira",
+      "name": "Andre de Castro Pereira",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207451"
+    },
+    {
+      "id": "t1214-josemarciodacosta",
+      "name": "Jose Marcio da Costa",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219119"
+    },
+    {
+      "id": "t1214-ugurcanyazgili",
+      "name": "Uğurcan Yazğılı",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207276"
+    },
+    {
+      "id": "t1214-diegoangelodeoliveira",
+      "name": "Diego Angelo de Oliveira",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207315"
+    },
+    {
+      "id": "t1214-amiltonminervinodasilva",
+      "name": "Amilton Minervino da Silva",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223107"
+    },
+    {
+      "id": "t1214-christianchagastarouco",
+      "name": "Christian Chagas Tarouco",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219307"
+    },
+    {
+      "id": "t1214-sokolcikalleshi",
+      "name": "Sokol Cikalleshi",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194651"
+    },
+    {
+      "id": "t1214-babajidedavidakintola",
+      "name": "Babajide David Akintola",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249376"
+    },
+    {
+      "id": "t1214-semihguler",
+      "name": "Semih Güler",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264175"
+    },
+    {
+      "id": "t1214-ufukakyol",
+      "name": "Ufuk Akyol",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249532"
+    },
+    {
+      "id": "t1214-fedorkudriashov",
+      "name": "Fedor Kudriashov",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235003"
+    },
+    {
+      "id": "t1214-stefanonapoleoni",
+      "name": "Stefano Napoleoni",
+      "aliases": [],
+      "clubs": [
+        "Göztepe",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219329"
+    },
+    {
+      "id": "t1214-zymerbytyqi",
+      "name": "Zymer Bytyqi",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249476"
+    },
+    {
+      "id": "t1214-abdullahdurak",
+      "name": "Abdullah Durak",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180385"
+    },
+    {
+      "id": "t1214-fredrikaasmundrudguldbrandsen",
+      "name": "Fredrik Aasmundrud Guldbrandsen",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235026"
+    },
+    {
+      "id": "t1214-erenalbayrak",
+      "name": "Eren Albayrak",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223079"
+    },
+    {
+      "id": "t1214-alassanendao",
+      "name": "Alassane Ndao",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235021"
+    },
+    {
+      "id": "t1214-konradhubertmichalak",
+      "name": "Konrad Hubert Michalak",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249185"
+    },
+    {
+      "id": "t1214-jakubkaluzinski",
+      "name": "Jakub Kaluzinski",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=283582"
+    },
+    {
+      "id": "t1214-denizkadah",
+      "name": "Deniz Kadah",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180630"
+    },
+    {
+      "id": "t1214-riadbajic",
+      "name": "Riad Bajic",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207443"
+    },
+    {
+      "id": "t1214-selimay",
+      "name": "Selim Ay",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207455"
+    },
+    {
+      "id": "t1214-artemkravets",
+      "name": "Artem Kravets",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207456"
+    },
+    {
+      "id": "t1214-nunomigueldacostajoia",
+      "name": "Nuno Miguel da Costa Joia",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264322"
+    },
+    {
+      "id": "t1214-papecherifndiaye",
+      "name": "Pape Cherif Ndiaye",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Göztepe"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249160"
+    },
+    {
+      "id": "t1214-samuelememeduok",
+      "name": "Samuel Emem Eduok",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=194680"
+    },
+    {
+      "id": "t1214-enzovitogabrielcrivelli",
+      "name": "Enzo Vito Gabriel Crivelli",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223133"
+    },
+    {
+      "id": "t1214-karahanyasirsubasi",
+      "name": "Karahan Yasir Subaşı",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223288"
+    },
+    {
+      "id": "t1214-tunaytorun",
+      "name": "Tunay Torun",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234892"
+    },
+    {
+      "id": "t1214-mehdibourabia",
+      "name": "Mehdi Bourabia",
+      "aliases": [],
+      "clubs": [
+        "Kayserispor",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264312"
+    },
+    {
+      "id": "t1214-ahmetoguz",
+      "name": "Ahmet Oğuz",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Konyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=219121"
+    },
+    {
+      "id": "t1214-kevinmanuelrodrigues",
+      "name": "Kevin Manuel Rodrigues",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=249276"
+    },
+    {
+      "id": "t1214-brittcurtisassombalonga",
+      "name": "Britt Curtis Assombalonga",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Antalyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=234843"
+    },
+    {
+      "id": "t1214-cemalisertel",
+      "name": "Cemali Sertel",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235017"
+    },
+    {
+      "id": "t1214-stephanecedricbahoken",
+      "name": "Stephane Cedric Bahoken",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=235027"
+    },
+    {
+      "id": "t1214-sakibaytac",
+      "name": "Sakıb Aytaç",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=180613"
+    },
+    {
+      "id": "t1214-adolfojuliangaich",
+      "name": "Adolfo Julian Gaich",
+      "aliases": [],
+      "clubs": [
+        "Antalyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264329"
+    },
+    {
+      "id": "t1214-yusufbarasi",
+      "name": "Yusuf Barası",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Kasımpaşa"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=264319"
+    },
+    {
+      "id": "t1214-carlosdossantosrodrigues",
+      "name": "Carlos dos Santos Rodrigues",
+      "aliases": [],
+      "clubs": [
+        "Çaykur Rizespor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223292"
+    },
+    {
+      "id": "t1214-alicamdali",
+      "name": "Ali Çamdalı",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "Çaykur Rizespor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207178"
+    },
+    {
+      "id": "t1214-ilhandepe",
+      "name": "İlhan Depe",
+      "aliases": [],
+      "clubs": [
+        "Kasımpaşa",
+        "Kayserispor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207435"
+    },
+    {
+      "id": "t1214-ferhatkaplan",
+      "name": "Ferhat Kaplan",
+      "aliases": [],
+      "clubs": [
+        "Adana Demirspor",
+        "Antalyaspor"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=223149"
+    },
+    {
+      "id": "t1214-ferhatoztorun",
+      "name": "Ferhat Öztorun",
+      "aliases": [],
+      "clubs": [
+        "Konyaspor",
+        "İstanbul Başakşehir"
+      ],
+      "source": "https://www.tff.org/Default.aspx?pageId=29&macId=207455"
+    }
+  ],
+  "links": {
+    "emre": [
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q19613570": [
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q348199": [
+      "İstanbul Başakşehir"
+    ],
+    "research-martinskrtel-1984-12-15": [
+      "İstanbul Başakşehir"
+    ],
+    "research-salihucan-1994-01-06": [
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q188241": [
+      "Kasımpaşa"
+    ],
+    "research-cenktosun-1991-06-07": [
+      "Kasımpaşa"
+    ],
+    "wd-Q1255625": [
+      "Antalyaspor",
+      "Konyaspor"
+    ],
+    "research-canererkin-1988-10-04": [
+      "İstanbul Başakşehir"
+    ],
+    "podolski": [
+      "Antalyaspor"
+    ],
+    "p1211-route-serdaraziz": [
+      "Galatasaray"
+    ],
+    "research-emmanuel-adebayor-batch4": [
+      "Kayserispor",
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q296341": [
+      "Göztepe",
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q313955": [
+      "Göztepe"
+    ],
+    "wd-Q1920": [
+      "Antalyaspor"
+    ],
+    "wd-Q1923": [
+      "Antalyaspor"
+    ],
+    "wd-Q487459": [
+      "İstanbul Başakşehir"
+    ],
+    "k1214-eljifelmas": [
+      "Fenerbahçe"
+    ],
+    "p1211-route-yunusakgun": [
+      "Adana Demirspor"
+    ],
+    "wd-Q18881": [
+      "Antalyaspor"
+    ],
+    "wd-Q326452": [
+      "Kayserispor"
+    ],
+    "wd-Q114859": [
+      "Adana Demirspor",
+      "Çaykur Rizespor"
+    ],
+    "wd-Q75857": [
+      "Antalyaspor"
+    ],
+    "wd-Q297845": [
+      "Kayserispor"
+    ],
+    "research-rachidghezzal-1992-05-09": [
+      "Çaykur Rizespor"
+    ],
+    "p1211-tc-erenelmali": [
+      "Kasımpaşa"
+    ],
+    "wd-Q83488": [
+      "İstanbul Başakşehir"
+    ],
+    "research-gedsonfernandes-1999-01-09": [
+      "Çaykur Rizespor"
+    ],
+    "wd-Q129700": [
+      "Adana Demirspor"
+    ],
+    "p1211-tc-sametakaydin": [
+      "Adana Demirspor",
+      "Çaykur Rizespor"
+    ],
+    "wd-Q14558450": [
+      "İstanbul Başakşehir"
+    ],
+    "k1214-diegocarlos": [
+      "Fenerbahçe"
+    ],
+    "r1210-tc-bertrand-traore": [
+      "İstanbul Başakşehir"
+    ],
+    "wd-Q1185419": [
+      "RB Leipzig"
+    ],
+    "research-marekhamsik-batch2": [
+      "Napoli"
+    ]
+  }
+}

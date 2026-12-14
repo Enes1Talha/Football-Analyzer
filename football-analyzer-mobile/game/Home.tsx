@@ -1,3 +1,4 @@
+import {leagueGap} from "../../src/lib/player-summary";
 import { useEffect, useState } from "react";
 import { Image, Pressable, View } from "react-native";
 import { rpc } from "../account/api";
@@ -20,7 +21,7 @@ export default function Home({ userId, onPlay, onDaily, onLeague, onProfile }: {
         style={({ pressed }) => [s.card, { borderColor: "#00ffff40", flexDirection: "row", alignItems: "center" }, pressed && { opacity: 0.7 }]}>
         <View style={{ flex: 1, gap: 2 }}>
           <Txt style={[s.heading, { color: colors.cyan }]}>Günün yarışı</Txt>
-          <Txt style={s.small}>Dört oyun · Her oyunda tek hak</Txt>
+          {userId ? <DailyProgress key={userId}/> : <Txt style={s.small}>Dört oyun · Her oyunda tek hak</Txt>}
         </View>
         <Txt style={{ color: colors.cyan, fontSize: 22, lineHeight: 28 }}>→</Txt>
       </Pressable>
@@ -46,7 +47,23 @@ export function ModePicker({ onPick }: { onPick: (mode: "solo" | "friends") => v
   );
 }
 
-interface Status { name: string; count: number; rank?: number; points?: number }
+function DailyProgress() {
+  const [n,setN]=useState<number>();
+  useEffect(()=>{
+    let alive=true;
+    void rpc<number>("game_daily_progress").then(value=>{
+      if(alive && typeof value==="number") setN(value);
+    }).catch(()=>{});
+    return ()=>{alive=false;};
+  },[]);
+  if(n===undefined) return <Txt style={s.small}>Dört oyun · Her oyunda tek hak</Txt>;
+  return <View style={s.row}><Txt style={s.small}>{n}/4 tamamlandı</Txt>
+    <View style={{flexDirection:"row",gap:4,alignSelf:"center"}}>{[1,2,3,4].map(i=>
+      <View key={i} style={{height:5,width:14,borderRadius:3,backgroundColor:i<=n?colors.green:"#454545"}}/>
+    )}</View>
+  </View>;
+}
+interface Status { gap?: string; name: string; count: number; rank?: number; points?: number }
 export function LeagueStatus({ userId, onPress }: { userId: string; onPress: () => void }) {
   const [status, setStatus] = useState<Status | null>(null);
   useEffect(() => {
@@ -62,7 +79,7 @@ export function LeagueStatus({ userId, onPress }: { userId: string; onPress: () 
           p_action: "board", p_code: g.groups[0].code, p_kind: "all", p_previous: false,
         });
         const row = b?.board?.find((r) => r.id === userId);
-        if (alive && row) setStatus({ ...base, rank: row.rank, points: row.points });
+        if (alive && row) setStatus({ ...base, gap: leagueGap(b.board,row.points), rank: row.rank, points: row.points });
       } catch { /* Home stays usable without the league line. */ }
     })();
     return () => { alive = false; };
@@ -71,7 +88,8 @@ export function LeagueStatus({ userId, onPress }: { userId: string; onPress: () 
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={`Lig: ${status.name}`} onPress={onPress}
       style={[s.pill, { flexDirection: "row", alignItems: "center", gap: 8, backgroundColor: colors.dark }]}>
-      <Txt style={{ flex: 1 }} numberOfLines={1}>🏆 <Txt style={s.bold}>{status.name}</Txt>{status.count > 1 ? <Txt style={s.muted}> +{status.count - 1}</Txt> : null}</Txt>
+      <View style={{flex:1}}><Txt numberOfLines={1}>🏆 <Txt style={s.bold}>{status.name}</Txt>{status.count > 1 ? <Txt style={s.muted}> +{status.count - 1}</Txt> : null}</Txt>
+      {!!status.gap && <Txt style={s.small}>{status.gap}</Txt>}</View>
       <Txt style={s.glow}>{status.rank ? `#${status.rank} · ${status.points} puan` : "Lige git →"}</Txt>
     </Pressable>
   );

@@ -77,10 +77,15 @@ async function run(){
  const request=calls.find(c=>c.name==='game_session'&&c.args.p_action==='ready');assert.equal(request.args.p_match,'m1');assert.equal(request.args.p_round,1);assert.equal(request.args.p_value,'Ajax');
  assert.ok(text(r).includes('Seçimin kilitlendi'));
  await act(async()=>r.unmount());
- const finalRoom={...initial,status:'finished',won:true,myScore:2,opponentScore:1,league:{code:'CARTIER1',name:'Cartier'}};
+ const finalRoom={...initial,opponent:'rakip',clubsMatch:true,status:'finished',won:true,myScore:2,opponentScore:1,league:{code:'CARTIER1',name:'Cartier'}};
  g.rpcMock=async()=>({...finalRoom,serverMs:++time});
  await act(async()=>{r=create(<Room initial={finalRoom} onExit={()=>{}} onState={()=>{}}/>);});
- assert.ok(text(r).includes('Maçı kazandın!'));assert.ok(text(r).includes('+100 lig puanı'));assert.ok(text(r).includes('Cartier · Bu haftanın sıralamasına'));assert.ok(button(r,'Rövanş'));assert.ok(button(r,'Oyun değiştir'));nativeText(r.toJSON());await act(async()=>r.unmount());
+ assert.ok(text(r).includes('Maçı kazandın!'));assert.ok(text(r).includes('+100 lig puanı'));assert.ok(text(r).includes('Cartier · Bu haftanın sıralamasına'));assert.ok(button(r,'Rövanş'));assert.ok(button(r,'Oyun değiştir'));
+ await press(r,'Maç sonucunu paylaş');
+ const xml=r.root.findByType('SvgXml').props.xml;
+ assert.ok(xml.includes('2 – 1') && xml.includes('@rakip') && !xml.includes('CARTIER1') && !xml.includes(finalRoom.code));
+ await press(r,'Görseli paylaş');
+ nativeText(r.toJSON());await act(async()=>r.unmount());
  for(const accept of [true,false]){
   const invite={...finalRoom,proposal:{mine:false,id:'invite1',kind:accept?'clubs':'career',difficulty:'medium'}};
   g.rpcMock=async(name:string,args:any)=>{
@@ -96,7 +101,7 @@ async function run(){
   await act(async()=>r.unmount());
  }
  const clock=new RoomClock();clock.observe({...initial,serverMs:20000,timing:{sent:100,received:200}},200);const before=clock.now(300);clock.observe({...initial,serverMs:19000,timing:{sent:200,received:900}},900);assert.ok(clock.now(901)>=before);
- g.rpcMock=async(name:string,args:any)=>{if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'hırs',avatar:''};if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_group_room')return {rooms:[]};return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[]};};
+ g.rpcMock=async(name:string,args:any)=>{if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'hırs',avatar:''};if(name==='game_daily_progress')return 2;if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_group_room')return {rooms:[]};return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[]};};
  await act(async()=>{r=create(<Profile email="example@example.com"/>);});
  assert.ok(text(r).includes('Vitojr'));assert.equal(r.root.findAllByType('TextInput').length,0);nativeText(r.toJSON());
  assert.ok(!button(r,'Bu cihazdan çıkış yap'));await press(r,'⚙ Hesap ayarları');assert.ok(button(r,'Bu cihazdan çıkış yap'));nativeText(r.toJSON());
@@ -107,10 +112,10 @@ async function run(){
  await press(r,'⚽ Maç odaları');assert.ok(text(r).includes('Cartier · Lig odaları'));nativeText(r.toJSON());
  await press(r,'Lig değiştir');await press(r,'Arkadaşlar');assert.ok(text(r).includes('AKTİF LİGİNArkadaşlar'));assert.ok(text(r).includes('Arkadaşlar · Sıralama'));nativeText(r.toJSON());await act(async()=>r.unmount());
  const tap=async(label:string)=>{const p=r.root.findAll((n:any)=>n.type==='Pressable'&&n.props.accessibilityLabel===label)[0];assert.ok(p,`Missing pressable ${label}`);await act(async()=>{p.props.onPress();});};
- g.rpcMock=async(name:string)=>{if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_league')return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[{id:'vito',rank:2,points:350}]};if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'',avatar:''};return null;};
+ g.rpcMock=async(name:string)=>{if(name==='game_daily_progress')return 2;if(name==='game_group')return {groups:[{code:'CARTIER1',name:'Cartier'},{code:'FRIENDS2',name:'Arkadaşlar'}]};if(name==='game_league')return {weekStart:'2026-12-07',weekEnd:'2026-12-13',board:[{id:'top',rank:1,points:420},{id:'vito',rank:2,points:350}]};if(name==='game_profile')return {username:'vito',display_name:'Vitojr',bio:'',avatar:''};return null;};
  const opened:string[]=[];
  await act(async()=>{r=create(<Home userId="vito" onPlay={()=>opened.push('play')} onDaily={()=>opened.push('daily')} onLeague={()=>opened.push('league')}/>);});
- assert.ok(text(r).includes('Oyna'));assert.ok(text(r).includes('Günün yarışı'));assert.ok(text(r).includes('Cartier'));assert.ok(text(r).includes('+1'));assert.ok(text(r).includes('#2 · 350 puan'));nativeText(r.toJSON());
+ assert.ok(text(r).includes('Oyna'));assert.ok(text(r).includes('Günün yarışı'));assert.ok(text(r).includes('Cartier'));assert.ok(text(r).includes('+1'));assert.ok(text(r).includes('#2 · 350 puan'));assert.ok(text(r).includes('2/4 tamamlandı'));assert.ok(text(r).includes('70 puan var'));nativeText(r.toJSON());
  await tap('Oyna');await tap('Günün yarışı');await tap('Lig: Cartier');assert.deepEqual(opened,['play','daily','league']);await act(async()=>r.unmount());
  await act(async()=>{r=create(<Home onPlay={()=>{}} onDaily={()=>{}} onLeague={()=>{}}/>);});assert.ok(!text(r).includes('🏆'));nativeText(r.toJSON());await act(async()=>r.unmount());
  let picked='';await act(async()=>{r=create(<ModePicker onPick={m=>{picked=m;}}/>);});assert.ok(text(r).includes('Tek başına'));await tap('Arkadaşınla');assert.equal(picked,'friends');nativeText(r.toJSON());await act(async()=>r.unmount());

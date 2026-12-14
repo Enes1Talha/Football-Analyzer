@@ -1,3 +1,4 @@
+import MatchShare from "./MatchShare";
 import {displayWord} from '../../src/lib/anagram-display';
 import AnagramLetters from './AnagramLetters';
 import { useEffect, useRef, useState } from "react";
@@ -363,6 +364,7 @@ export default function Room({
         <Txt style={[s.title, result.won ? s.glow : result.draw ? {color:"#00ffff"} : s.error]}>{result.title}</Txt>
         {state.league ? <><Txt style={s.heading}>+{result.points} lig puanı</Txt><Txt style={s.muted}>{state.league.name} · Bu haftanın sıralamasına</Txt></> : <Txt style={s.muted}>Arkadaş maçı · Lig puanı verilmez.</Txt>}
         {!!state.opponent && <Button disabled={busy} title="Rövanş · Aynı rakiple" onPress={() => void act("rematch")} />}
+        {!!state.opponent && (state.status==="finished"||result.draw) && <MatchShare room={state} game={names[game]} won={result.won} draw={result.draw}/> }
         {canSwitch && <Button secondary title="Oyun değiştir" onPress={() => setSwitching(!switching)} />}
       </View>}
       {(state.clubsMatch || state.careerMatch) && (

@@ -1,3 +1,4 @@
+import batchNine from "./batch-nine-players.json";
 import batchEight from "./batch-eight-players.json";
 import batchSevenPlayers from "./batch-seven-players.json";
 import batchSixPlayers from "./batch-six-players.json";
@@ -49,11 +50,17 @@ const beforeBatchSeven: GamePlayer[] = [...beforeBatchSix.map(p=>batchSixPlayers
 const beforeBatchEight: GamePlayer[] = [...beforeBatchSeven.map(p=>batchSevenPlayers.find(n=>n.id===p.id)||p),...batchSevenPlayers.filter(p=>!beforeBatchSeven.some(n=>n.id===p.id))];
 
 const extraClubs: Record<string, string[]> = batchEight.links;
-export const players: GamePlayer[] = [
+const turkeyLinks: Record<string,string[]> = batchNine.links;
+const beforeBatchNine: GamePlayer[] = [
   ...beforeBatchEight.map(player => extraClubs[player.id]
     ? { ...player, clubs: [...player.clubs, ...extraClubs[player.id]] }
     : player),
   ...batchEight.newPlayers,
+];
+
+export const players: GamePlayer[] = [
+  ...beforeBatchNine.map(p => turkeyLinks[p.id] ? {...p, clubs: [...p.clubs, ...turkeyLinks[p.id]]} : p),
+  ...batchNine.newPlayers,
 ];
 
 export const pairs = [
@@ -93,6 +100,9 @@ export function matchingClubs(query: string) {
 
 export function resolveClub(query: string) {
   const aliases: Record<string, string> = {
+    basaksehir: "İstanbul Başakşehir", ibfk: "İstanbul Başakşehir", "rams basaksehir": "İstanbul Başakşehir",
+    konya: "Konyaspor", rize: "Çaykur Rizespor", rizespor: "Çaykur Rizespor",
+    antalya: "Antalyaspor", kayseri: "Kayserispor", ads: "Adana Demirspor",
     "ssc napoli": "Napoli", "s s c napoli": "Napoli", leipzig: "RB Leipzig",
     leverkusen: "Bayer Leverkusen", "bayer 04 leverkusen": "Bayer Leverkusen",
     psv: "PSV Eindhoven", tottenham: "Tottenham Hotspur", spurs: "Tottenham Hotspur",

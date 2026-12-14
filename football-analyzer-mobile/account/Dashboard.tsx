@@ -1,3 +1,4 @@
+import {formSummary} from "../../src/lib/player-summary";
 import { useEffect, useState } from "react";
 import { AppState, View } from "react-native";
 import { rpc } from "./api";
@@ -68,6 +69,7 @@ export default function DashboardView({
       sub.remove();
     };
   }, [retry]);
+  const recent = formSummary(data?.history ?? []);
   const p = data?.profile,
     level = p ? thresholds.filter((v) => p.wins >= v).length : 1;
   return (
@@ -89,6 +91,12 @@ export default function DashboardView({
               </View>
             ))}
           </View>
+          {recent && <View style={s.row}>
+            <Txt style={s.small}>{recent.label}</Txt>
+            <View accessibilityLabel="Son maçlar, en yeni sağda" style={{flexDirection:"row",gap:4}}>
+              {recent.form.map((v,i)=><Txt key={i} style={{fontWeight:"700",padding:5,backgroundColor:"#080808",color:v==="G"?"#39ff14":v==="B"?"#00ffff":"#ff5867"}}>{v}</Txt>)}
+            </View>
+          </View>}
           <Txt style={s.muted}>
             Genel sıralama #{p.rank} · {data?.streak} maçlık galibiyet serisi
           </Txt>

@@ -1,0 +1,4651 @@
+{
+  "review": {
+    "needsReview": [
+      {
+        "player": "Ömer Toprak",
+        "playerId": "t1214-omertoprak",
+        "club": "Bayer Leverkusen",
+        "sourceId": "DFBP-oemer-toprak",
+        "missing": "2016/17 sezon tablosu pencere başlangıcını (14.12.2016) kapsıyor ama maç tarihi yok; tarihli 2017 maç raporu gerekli.",
+        "note": "2016/17 BL 25, UCL 6 (Leverkusen) — sezon pencere başlangıcını kapsıyor, maç tarihi tabloda yok; inceleme"
+      },
+      {
+        "player": "Georges-Kévin Nkoudou",
+        "playerId": null,
+        "club": "Tottenham Hotspur",
+        "sourceId": null,
+        "missing": "Açılan Gent–Tottenham (16.02.2017) DFB sayfasında diziliş yok; rövanşta adı geçmiyor. Tottenham için tarihli resmî maç kaydı bulunamadı.",
+        "note": "Beşiktaş kaydı TFF’de var; tek kabul kulübü olduğu için yeni oyuncu yapılmadı."
+      },
+      {
+        "player": "Trézéguet",
+        "playerId": null,
+        "club": "Aston Villa",
+        "sourceId": null,
+        "missing": "Villa 2019–2022 maçları için resmî maç kaydı açılamadı (DFB yalnız UEFA/Bundesliga kapsıyor).",
+        "note": "Trabzonspor, Kasımpaşa, Başakşehir bağlantıları TFF ile kabul edildi."
+      },
+      {
+        "player": "Gaël Clichy",
+        "playerId": null,
+        "club": "Manchester City",
+        "sourceId": null,
+        "missing": "City 2016/17 (pencere içi) için açılmış resmî maç kaydı yok.",
+        "note": "TFF’de yalnız Başakşehir; tek kulüp kaldığı için alınmadı."
+      },
+      {
+        "player": "Edgar Ié",
+        "playerId": null,
+        "club": "Feyenoord",
+        "sourceId": null,
+        "missing": "Feyenoord 2018/19 Eredivisie maçları için resmî kaynak açılmadı.",
+        "note": "Trabzonspor + Başakşehir ile yeni oyuncu olarak alındı; Feyenoord eklenmedi."
+      }
+    ],
+    "reserveLinks": [
+      {
+        "playerId": "research-salihucan-1994-01-06",
+        "playerName": "Salih Uçan",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00008",
+          "ev-00009"
+        ],
+        "reason": "Alanyaspor ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "research-salihucan-1994-01-06",
+        "playerName": "Salih Uçan",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00010"
+        ],
+        "reason": "Gençlerbirliği ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "wd-Q1988686",
+        "playerName": "Douglas Pereira dos Santos",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00036"
+        ],
+        "reason": "Sivasspor ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "p1211-route-wilfredndidi",
+        "playerName": "Wilfred Ndidi",
+        "club": "Leicester City",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00064"
+        ],
+        "reason": "Leicester City ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "k1214-youritielemans",
+        "playerName": "Youri Tielemans",
+        "club": "Leicester City",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00065"
+        ],
+        "reason": "Leicester City ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "research-caglarsoyuncu-1996-05-23",
+        "playerName": "Çağlar Söyüncü",
+        "club": "Leicester City",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00066"
+        ],
+        "reason": "Leicester City ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "wd-Q458101",
+        "playerName": "Ciro Immobile",
+        "club": "Lazio",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00067"
+        ],
+        "reason": "Lazio ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "wd-Q179773",
+        "playerName": "Pedro Rodríguez Ledesma",
+        "club": "Lazio",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00068"
+        ],
+        "reason": "Lazio ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "wd-Q27663808",
+        "playerName": "Matteo Guendouzi",
+        "club": "Lazio",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00069"
+        ],
+        "reason": "Lazio ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "wd-Q5370912",
+        "playerName": "Emerson Palmieri",
+        "club": "West Ham United",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00070"
+        ],
+        "reason": "West Ham United ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "p1211-route-wilfriedsingo",
+        "playerName": "Wilfried Singo",
+        "club": "Monaco",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00071"
+        ],
+        "reason": "Monaco ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "uzat-1128-felipe-caicedo",
+        "playerName": "Felipe Caicedo",
+        "club": "Lazio",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00072"
+        ],
+        "reason": "Lazio ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "p1211-tc-alexandernubel",
+        "playerName": "Alexander Nübel",
+        "club": "Monaco",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00073"
+        ],
+        "reason": "Monaco ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "k1214-axeldisasi",
+        "playerName": "Axel Disasi",
+        "club": "Monaco",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00074"
+        ],
+        "reason": "Monaco ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "k1214-benoitbadiashile",
+        "playerName": "Benoît Badiashile",
+        "club": "Monaco",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00075"
+        ],
+        "reason": "Monaco ilk açılış için önerilmedi (eşik altı); bağlantı kanıtlı ama aktif toplamlara katılmadı"
+      },
+      {
+        "playerId": "t1214-irfancankahveci",
+        "playerName": "İrfan Can Kahveci",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00889"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-aytackara",
+        "playerName": "Aytaç Kara",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00890"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-yusuferdogan",
+        "playerName": "Yusuf Erdoğan",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00891",
+          "ev-00892"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-ozantufan",
+        "playerName": "Ozan Tufan",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00893"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-onurbulut",
+        "playerName": "Onur Bulut",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00894"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-beratozdemir",
+        "playerName": "Berat Özdemir",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00895",
+          "ev-00896"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-emreakbaba",
+        "playerName": "Emre Akbaba",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00897",
+          "ev-00898"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-berkankutlu",
+        "playerName": "Berkan Kutlu",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00899",
+          "ev-00900"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-taylanantalyali",
+        "playerName": "Taylan Antalyalı",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00901"
+        ],
+        "reason": "Samsunspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-fodekoita",
+        "playerName": "Fodé Koita",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00902",
+          "ev-00903"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-tolgacigerci",
+        "playerName": "Tolga Ciğerci",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00904"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-mustafapektemek",
+        "playerName": "Mustafa Pektemek",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00905",
+          "ev-00906"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-guvenyalcin",
+        "playerName": "Güven Yalçın",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00907"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-umutnayir",
+        "playerName": "Umut Nayir",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00908"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-irfancanegribayat",
+        "playerName": "İrfan Can Eğribayat",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00909"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-irfancanegribayat",
+        "playerName": "İrfan Can Eğribayat",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00910"
+        ],
+        "reason": "Samsunspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-abdulkadirparmak",
+        "playerName": "Abdulkadir Parmak",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00911"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-garryrodrigues",
+        "playerName": "Garry Rodrigues",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00912"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-tayfurbingol",
+        "playerName": "Tayfur Bingöl",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00913",
+          "ev-00914"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-ahmetcalik",
+        "playerName": "Ahmet Çalık",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00915"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-henryonyekuru",
+        "playerName": "Henry Onyekuru",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00916",
+          "ev-00917"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-yasinoztekin",
+        "playerName": "Yasin Öztekin",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00918",
+          "ev-00919"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-vedatmuriqi",
+        "playerName": "Vedat Muriqi",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00920",
+          "ev-00921"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-umutgunes",
+        "playerName": "Umut Güneş",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00922",
+          "ev-00923"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-ertugrultaskiran",
+        "playerName": "Ertuğrul Taşkıran",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00924",
+          "ev-00925"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-tylerboyd",
+        "playerName": "Tyler Boyd",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00926"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-foussenidiabate",
+        "playerName": "Fousseni Diabaté",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00927"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-emretasdemir",
+        "playerName": "Emre Taşdemir",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00928",
+          "ev-00929"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-haruntekin",
+        "playerName": "Harun Tekin",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00930",
+          "ev-00931"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-papisscisse",
+        "playerName": "Papiss Cissé",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00932",
+          "ev-00933"
+        ],
+        "reason": "Alanyaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-abdurrahimdursun",
+        "playerName": "Abdurrahim Dursun",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00934",
+          "ev-00935"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-burakkapacak",
+        "playerName": "Burak Kapacak",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00936",
+          "ev-00937"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-burakkapacak",
+        "playerName": "Burak Kapacak",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00938"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-aurelienchedjou",
+        "playerName": "Aurélien Chedjou",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00939"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-bartugelmaz",
+        "playerName": "Bartuğ Elmaz",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00940"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-eyupaydin",
+        "playerName": "Eyüp Aydın",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00941"
+        ],
+        "reason": "Samsunspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-metehanmimaroglu",
+        "playerName": "Metehan Mimaroğlu",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00942",
+          "ev-00943"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-edsonalvarez",
+        "playerName": "Edson Álvarez",
+        "club": "West Ham United",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00944"
+        ],
+        "reason": "West Ham United önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-kerematakankesgin",
+        "playerName": "Kerem Atakan Kesgin",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00945",
+          "ev-00946"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-sonerdikmen",
+        "playerName": "Soner Dikmen",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00947",
+          "ev-00948"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-serdargurler",
+        "playerName": "Serdar Gürler",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00949"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-soneraydogdu",
+        "playerName": "Soner Aydoğdu",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00950",
+          "ev-00951"
+        ],
+        "reason": "Samsunspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-diegoangelodeoliveira",
+        "playerName": "Diego Angelo de Oliveira",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00952"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-christianchagastarouco",
+        "playerName": "Christian Chagas Tarouco",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00953"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-papecherifndiaye",
+        "playerName": "Pape Cherif Ndiaye",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00954"
+        ],
+        "reason": "Samsunspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-tunaytorun",
+        "playerName": "Tunay Torun",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00955"
+        ],
+        "reason": "Bursaspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-ahmetoguz",
+        "playerName": "Ahmet Oğuz",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00956",
+          "ev-00957"
+        ],
+        "reason": "Gençlerbirliği önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "t1214-ahmetoguz",
+        "playerName": "Ahmet Oğuz",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00958",
+          "ev-00959"
+        ],
+        "reason": "Sivasspor önerilen kulüpler arasında değil"
+      },
+      {
+        "playerId": "tff-1625095",
+        "playerName": "Guy Lucıen Mıchel Landel",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00960"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1625095",
+        "playerName": "Guy Lucıen Mıchel Landel",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00961"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-33507",
+        "playerName": "Selçuk Şahin",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00962"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-33507",
+        "playerName": "Selçuk Şahin",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00963"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-984014",
+        "playerName": "Uğur Çiftçi",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00964",
+          "ev-00965"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-984014",
+        "playerName": "Uğur Çiftçi",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00966",
+          "ev-00967"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-953112",
+        "playerName": "Aydın Karabulut",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00968"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-953112",
+        "playerName": "Aydın Karabulut",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00969",
+          "ev-00970"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-953112",
+        "playerName": "Aydın Karabulut",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00971"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-918218",
+        "playerName": "Rıdvan Şimşek",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00972"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-918218",
+        "playerName": "Rıdvan Şimşek",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00973"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1168324",
+        "playerName": "Serges Flavıer Mbılla Etame",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00974",
+          "ev-00975"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1168324",
+        "playerName": "Serges Flavıer Mbılla Etame",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00976"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1428517",
+        "playerName": "Emre Güral",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00977"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1428517",
+        "playerName": "Emre Güral",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00978",
+          "ev-00979"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-859085",
+        "playerName": "Zeki Yavru",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00980"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-859085",
+        "playerName": "Zeki Yavru",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00981",
+          "ev-00982"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-859085",
+        "playerName": "Zeki Yavru",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00983",
+          "ev-00984"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-859874",
+        "playerName": "Mustafa Akbaş",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00985"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-859874",
+        "playerName": "Mustafa Akbaş",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00986",
+          "ev-00987"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-686501",
+        "playerName": "Eray Birniçan",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00988",
+          "ev-00989"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-686501",
+        "playerName": "Eray Birniçan",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00990"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1569179",
+        "playerName": "Aziz Eraltay",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00991",
+          "ev-00992"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1569179",
+        "playerName": "Aziz Eraltay",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00993"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1569179",
+        "playerName": "Aziz Eraltay",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00994"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-507928",
+        "playerName": "Erdem Özgenç",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00995"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-507928",
+        "playerName": "Erdem Özgenç",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00996"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-945473",
+        "playerName": "Gökhan Akkan",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00997"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-945473",
+        "playerName": "Gökhan Akkan",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-00998",
+          "ev-00999"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1822711",
+        "playerName": "Robın Yalçın",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01000",
+          "ev-01001"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1822711",
+        "playerName": "Robın Yalçın",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01002",
+          "ev-01003"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-327177",
+        "playerName": "Ahmet İlhan Özek",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01004"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-327177",
+        "playerName": "Ahmet İlhan Özek",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01005"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-56026",
+        "playerName": "Serkan Kırıntılı",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01006",
+          "ev-01007"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-56026",
+        "playerName": "Serkan Kırıntılı",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01008",
+          "ev-01009"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-772448",
+        "playerName": "Mehmet Uslu",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01010"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-772448",
+        "playerName": "Mehmet Uslu",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01011"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1722008",
+        "playerName": "Nguimbe Prejuce Nakoulma",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01012"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1722008",
+        "playerName": "Nguimbe Prejuce Nakoulma",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01013"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1630591",
+        "playerName": "Kubilay Sönmez",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01014"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1630591",
+        "playerName": "Kubilay Sönmez",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01015"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-690885",
+        "playerName": "Anıl Karaer",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01016"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-690885",
+        "playerName": "Anıl Karaer",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01017"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1926786",
+        "playerName": "Mayele Fabrice Nsakala",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01018",
+          "ev-01019"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1926786",
+        "playerName": "Mayele Fabrice Nsakala",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01020",
+          "ev-01021"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1924064",
+        "playerName": "Danıel Joao Santos Candeıas",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01022",
+          "ev-01023"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1924064",
+        "playerName": "Danıel Joao Santos Candeıas",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01024",
+          "ev-01025"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-775548",
+        "playerName": "Berkan Emir",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01026",
+          "ev-01027"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-775548",
+        "playerName": "Berkan Emir",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01028",
+          "ev-01029"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-653725",
+        "playerName": "Muammer Zülfikar Yıldırım",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01030",
+          "ev-01031"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-653725",
+        "playerName": "Muammer Zülfikar Yıldırım",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01032",
+          "ev-01033"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-678886",
+        "playerName": "Serdar Özkan",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01034",
+          "ev-01035"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-678886",
+        "playerName": "Serdar Özkan",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01036"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1821928",
+        "playerName": "Kenneth Josıah Omeruo",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01037"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1821928",
+        "playerName": "Kenneth Josıah Omeruo",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01038"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1928720",
+        "playerName": "Lamine Gassama",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01039",
+          "ev-01040"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1928720",
+        "playerName": "Lamine Gassama",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01041",
+          "ev-01042"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1928721",
+        "playerName": "Vagner Sılva De Souza",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01043",
+          "ev-01044"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1928721",
+        "playerName": "Vagner Sılva De Souza",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01045",
+          "ev-01046"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1927426",
+        "playerName": "Abdoulaye Dıallo",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01047"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1927426",
+        "playerName": "Abdoulaye Dıallo",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01048"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1471748",
+        "playerName": "Moussa Sow",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01049"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1471748",
+        "playerName": "Moussa Sow",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01050"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1509309",
+        "playerName": "Şamil Çinaz",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01051"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1509309",
+        "playerName": "Şamil Çinaz",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01052",
+          "ev-01053"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1056887",
+        "playerName": "Kubilay Kanatsızkuş",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01054",
+          "ev-01055"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1056887",
+        "playerName": "Kubilay Kanatsızkuş",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01056"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1056887",
+        "playerName": "Kubilay Kanatsızkuş",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01057"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1056887",
+        "playerName": "Kubilay Kanatsızkuş",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01058"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-638109",
+        "playerName": "Murat Duruer",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01059",
+          "ev-01060"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-638109",
+        "playerName": "Murat Duruer",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01061"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1722007",
+        "playerName": "Abdul Rahman Khalılı",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01062",
+          "ev-01063"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1722007",
+        "playerName": "Abdul Rahman Khalılı",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01064",
+          "ev-01065"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-718176",
+        "playerName": "Özgür Çek",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01066",
+          "ev-01067"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-718176",
+        "playerName": "Özgür Çek",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01068"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1626904",
+        "playerName": "Deniz Yılmaz",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01069",
+          "ev-01070"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1626904",
+        "playerName": "Deniz Yılmaz",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01071"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1928323",
+        "playerName": "Ahmed Ildız",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01072"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1928323",
+        "playerName": "Ahmed Ildız",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01073",
+          "ev-01074"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1928323",
+        "playerName": "Ahmed Ildız",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01075",
+          "ev-01076"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1969934",
+        "playerName": "Moryke Fofana",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01077",
+          "ev-01078"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1969934",
+        "playerName": "Moryke Fofana",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01079"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1722602",
+        "playerName": "Carl Medjanı",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01080",
+          "ev-01081"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1722602",
+        "playerName": "Carl Medjanı",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01082"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1389707",
+        "playerName": "Sorin Bogdan Stancu",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01083",
+          "ev-01084"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1389707",
+        "playerName": "Sorin Bogdan Stancu",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01085",
+          "ev-01086"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1726060",
+        "playerName": "Rajko Rotman",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01087"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1726060",
+        "playerName": "Rajko Rotman",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01088",
+          "ev-01089"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1777696",
+        "playerName": "Mostapha El Kabir",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01090",
+          "ev-01091"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1777696",
+        "playerName": "Mostapha El Kabir",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01092"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1974669",
+        "playerName": "Antenor Junıor Fernandes Da Sılva Vıtorıa",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01093",
+          "ev-01094"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1974669",
+        "playerName": "Antenor Junıor Fernandes Da Sılva Vıtorıa",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01095"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1053172",
+        "playerName": "Furkan Soyalp",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01096"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1053172",
+        "playerName": "Furkan Soyalp",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01097",
+          "ev-01098"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1053172",
+        "playerName": "Furkan Soyalp",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01099"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1053172",
+        "playerName": "Furkan Soyalp",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01100"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-308058",
+        "playerName": "Ufuk Ceylan",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01101"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-308058",
+        "playerName": "Ufuk Ceylan",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01102"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1777674",
+        "playerName": "Stephane Badjı",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01103"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1777674",
+        "playerName": "Stephane Badjı",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01104"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017872",
+        "playerName": "Nıls Erık Mattıas Bjarsmyr",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01105"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017872",
+        "playerName": "Nıls Erık Mattıas Bjarsmyr",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01106",
+          "ev-01107"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1071537",
+        "playerName": "Emre Kılınç",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01108",
+          "ev-01109"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1071537",
+        "playerName": "Emre Kılınç",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01110",
+          "ev-01111"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1071537",
+        "playerName": "Emre Kılınç",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01112",
+          "ev-01113"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-646854",
+        "playerName": "Muhammet Demir",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01114",
+          "ev-01115"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-646854",
+        "playerName": "Muhammet Demir",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01116",
+          "ev-01117"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-646854",
+        "playerName": "Muhammet Demir",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01118"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-735109",
+        "playerName": "Barış Yardımcı",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01119",
+          "ev-01120"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-735109",
+        "playerName": "Barış Yardımcı",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01121",
+          "ev-01122"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-735109",
+        "playerName": "Barış Yardımcı",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01123",
+          "ev-01124"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017777",
+        "playerName": "Petar Skuletıc",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01125"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017777",
+        "playerName": "Petar Skuletıc",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01126"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-976675",
+        "playerName": "Mert Hakan Yandaş",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01127",
+          "ev-01128"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-976675",
+        "playerName": "Mert Hakan Yandaş",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01129",
+          "ev-01130"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1569160",
+        "playerName": "Abdou Razack Traore",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01131",
+          "ev-01132"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1569160",
+        "playerName": "Abdou Razack Traore",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01133"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-654984",
+        "playerName": "Halil İbrahim Pehlivan",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01134",
+          "ev-01135"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-654984",
+        "playerName": "Halil İbrahim Pehlivan",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01136",
+          "ev-01137"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017825",
+        "playerName": "Welınton Souza Sılva",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01138",
+          "ev-01139"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2017825",
+        "playerName": "Welınton Souza Sılva",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01140",
+          "ev-01141"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2022675",
+        "playerName": "Delvin Chanel Ndınga",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01142"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2022675",
+        "playerName": "Delvin Chanel Ndınga",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01143",
+          "ev-01144"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1822815",
+        "playerName": "Iasmın Latovlevıcı",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01145"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1822815",
+        "playerName": "Iasmın Latovlevıcı",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01146"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1063448",
+        "playerName": "Alper Uludağ",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01147"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1063448",
+        "playerName": "Alper Uludağ",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01148"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1063448",
+        "playerName": "Alper Uludağ",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01149",
+          "ev-01150"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1125281",
+        "playerName": "Yıldırım Mert Çetin",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01151"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1125281",
+        "playerName": "Yıldırım Mert Çetin",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01152"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1125281",
+        "playerName": "Yıldırım Mert Çetin",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01153"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1156013",
+        "playerName": "Fatih Aksoy",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01154",
+          "ev-01155"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1156013",
+        "playerName": "Fatih Aksoy",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01156",
+          "ev-01157"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1156013",
+        "playerName": "Fatih Aksoy",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01158",
+          "ev-01159"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1021203",
+        "playerName": "Muhammed Şengezer",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01160",
+          "ev-01161"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1021203",
+        "playerName": "Muhammed Şengezer",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01162",
+          "ev-01163"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1727532",
+        "playerName": "Mustapha Yatabare",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01164",
+          "ev-01165"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1727532",
+        "playerName": "Mustapha Yatabare",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01166",
+          "ev-01167"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2070161",
+        "playerName": "Robson De Souza",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01168",
+          "ev-01169"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2070161",
+        "playerName": "Robson De Souza",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01170",
+          "ev-01171"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2071013",
+        "playerName": "Fılıpe Augusto Carvalho Souza",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01172",
+          "ev-01173"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2072418",
+        "playerName": "Henrı Gregoıre Saıvet",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01174"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2072418",
+        "playerName": "Henrı Gregoıre Saıvet",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01175"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1377938",
+        "playerName": "Vedat Karakuş",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01176",
+          "ev-01177"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1377938",
+        "playerName": "Vedat Karakuş",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01178"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1602456",
+        "playerName": "Muhammed Emin Sarıkaya",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01179"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1602456",
+        "playerName": "Muhammed Emin Sarıkaya",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01180"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2115674",
+        "playerName": "Zargo Toure",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01181",
+          "ev-01182"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2115674",
+        "playerName": "Zargo Toure",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01183"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-876145",
+        "playerName": "Musa Çağıran",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01184",
+          "ev-01185"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-876145",
+        "playerName": "Musa Çağıran",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01186",
+          "ev-01187"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-876145",
+        "playerName": "Musa Çağıran",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01188"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1722425",
+        "playerName": "Erdoğan Yeşilyurt",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01189",
+          "ev-01190"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1722425",
+        "playerName": "Erdoğan Yeşilyurt",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01191",
+          "ev-01192"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1051415",
+        "playerName": "Hasan Hüseyin Acar",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01193"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1051415",
+        "playerName": "Hasan Hüseyin Acar",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01194",
+          "ev-01195"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-112314",
+        "playerName": "Osman Çelik",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01196"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-112314",
+        "playerName": "Osman Çelik",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01197"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1625034",
+        "playerName": "Koray Altınay",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01198"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1625034",
+        "playerName": "Koray Altınay",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01199"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-977639",
+        "playerName": "Okan Kocuk",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01200"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-977639",
+        "playerName": "Okan Kocuk",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01201",
+          "ev-01202"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-977639",
+        "playerName": "Okan Kocuk",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01203",
+          "ev-01204"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1346885",
+        "playerName": "Yalçın Kayan",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01205",
+          "ev-01206"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1346885",
+        "playerName": "Yalçın Kayan",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01207",
+          "ev-01208"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1179524",
+        "playerName": "Cengiz Umut Meraş",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01209",
+          "ev-01210"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1179524",
+        "playerName": "Cengiz Umut Meraş",
+        "club": "Bursaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01211"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1040716",
+        "playerName": "Celil Yüksel",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01212"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1040716",
+        "playerName": "Celil Yüksel",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01213",
+          "ev-01214"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2166587",
+        "playerName": "Chidozie Collins Awaziem",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01215"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2166587",
+        "playerName": "Chidozie Collins Awaziem",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01216"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2166587",
+        "playerName": "Chidozie Collins Awaziem",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01217"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1823562",
+        "playerName": "Okechukwu Godson Azubuike",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01218"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1823562",
+        "playerName": "Okechukwu Godson Azubuike",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01219"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1823562",
+        "playerName": "Okechukwu Godson Azubuike",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01220",
+          "ev-01221"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1432130",
+        "playerName": "Osman Tarık Çamdal",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01222"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1432130",
+        "playerName": "Osman Tarık Çamdal",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01223",
+          "ev-01224"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2213476",
+        "playerName": "Fernando Andrade Dos Santos",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01225"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2213476",
+        "playerName": "Fernando Andrade Dos Santos",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01226"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1428818",
+        "playerName": "Yasin Pehlivan",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01227"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1428818",
+        "playerName": "Yasin Pehlivan",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01228",
+          "ev-01229"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1368994",
+        "playerName": "Nadir Çiftçi",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01230"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1368994",
+        "playerName": "Nadir Çiftçi",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01231"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2212936",
+        "playerName": "Tiemoko Ismael Diomande",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01232"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2212936",
+        "playerName": "Tiemoko Ismael Diomande",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01233"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2213687",
+        "playerName": "Pedro Henrıque Konzen Medına Da Sılva",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01234",
+          "ev-01235"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2213687",
+        "playerName": "Pedro Henrıque Konzen Medına Da Sılva",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01236"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1355251",
+        "playerName": "Alpay Çelebi",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01237"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1355251",
+        "playerName": "Alpay Çelebi",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01238"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2212792",
+        "playerName": "Anastasıos Bakasetas",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01239",
+          "ev-01240"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2212792",
+        "playerName": "Anastasıos Bakasetas",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01241",
+          "ev-01242"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2212793",
+        "playerName": "Emmanouıl Sıopıs",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01243",
+          "ev-01244"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2212793",
+        "playerName": "Emmanouıl Sıopıs",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01245",
+          "ev-01246"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2215074",
+        "playerName": "Fabrıcıo Santos De Jesus",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01247"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2215074",
+        "playerName": "Fabrıcıo Santos De Jesus",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01248",
+          "ev-01249"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1374667",
+        "playerName": "Fıratcan Üzüm",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01250",
+          "ev-01251"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1374667",
+        "playerName": "Fıratcan Üzüm",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01252"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-654533",
+        "playerName": "Ertaç Özbir",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01253",
+          "ev-01254"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-654533",
+        "playerName": "Ertaç Özbir",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01255"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2114902",
+        "playerName": "Aksel Aktaş",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01256"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2114902",
+        "playerName": "Aksel Aktaş",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01257",
+          "ev-01258"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1390135",
+        "playerName": "Sefa Yılmaz",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01259",
+          "ev-01260"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1390135",
+        "playerName": "Sefa Yılmaz",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01261"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-659148",
+        "playerName": "Kaan Kanak",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01262"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-659148",
+        "playerName": "Kaan Kanak",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01263"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1033646",
+        "playerName": "Murat Paluli",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01264",
+          "ev-01265"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1033646",
+        "playerName": "Murat Paluli",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01266",
+          "ev-01267"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2274330",
+        "playerName": "Mickael Sylvain Tırpan",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01268",
+          "ev-01269"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2274330",
+        "playerName": "Mickael Sylvain Tırpan",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01270"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2276688",
+        "playerName": "Yassine Meriah",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01271"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2276688",
+        "playerName": "Yassine Meriah",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01272"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2276643",
+        "playerName": "Florent Hadergjonaj",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01273",
+          "ev-01274"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2276643",
+        "playerName": "Florent Hadergjonaj",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01275",
+          "ev-01276"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-999755",
+        "playerName": "Alberk Koç",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01277"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-999755",
+        "playerName": "Alberk Koç",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01278",
+          "ev-01279"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1537274",
+        "playerName": "Muhammed Gümüşkaya",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01280",
+          "ev-01281"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1537274",
+        "playerName": "Muhammed Gümüşkaya",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01282"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-308415",
+        "playerName": "Cenk Gönen",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01283"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-308415",
+        "playerName": "Cenk Gönen",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01284",
+          "ev-01285"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292604",
+        "playerName": "Julian Marc Jeanvier",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01286"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2292604",
+        "playerName": "Julian Marc Jeanvier",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01287",
+          "ev-01288"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2292544",
+        "playerName": "Jacques François Moubandje",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01289",
+          "ev-01290"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292544",
+        "playerName": "Jacques François Moubandje",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01291"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292520",
+        "playerName": "Davıdson Da Luz Pereıra",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01292",
+          "ev-01293"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292520",
+        "playerName": "Davıdson Da Luz Pereıra",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01294",
+          "ev-01295"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292589",
+        "playerName": "Oghenekaro Peter Etebo",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01296"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292589",
+        "playerName": "Oghenekaro Peter Etebo",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01297",
+          "ev-01298"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292519",
+        "playerName": "Efkan Bekiroğlu",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01299",
+          "ev-01300"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292519",
+        "playerName": "Efkan Bekiroğlu",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01301",
+          "ev-01302"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2292519",
+        "playerName": "Efkan Bekiroğlu",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01303"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2293276",
+        "playerName": "Peter Antonio Zulj",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01304"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2293276",
+        "playerName": "Peter Antonio Zulj",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01305"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1155861",
+        "playerName": "Metehan Mert",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01306"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1155861",
+        "playerName": "Metehan Mert",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01307"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2293342",
+        "playerName": "Damjan Dokovic",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01308"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2293342",
+        "playerName": "Damjan Dokovic",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01309",
+          "ev-01310"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2292699",
+        "playerName": "Erdem Canpolat",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01311",
+          "ev-01312"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2292699",
+        "playerName": "Erdem Canpolat",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01313"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2164763",
+        "playerName": "Joher Khadım Rassoul",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01314"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2164763",
+        "playerName": "Joher Khadım Rassoul",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01315"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1432128",
+        "playerName": "Serdar Dursun",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01316"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1432128",
+        "playerName": "Serdar Dursun",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01317",
+          "ev-01318"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-742760",
+        "playerName": "Emrah Başsan",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01319",
+          "ev-01320"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-742760",
+        "playerName": "Emrah Başsan",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01321",
+          "ev-01322"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-719965",
+        "playerName": "İbrahim Akdağ",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01323"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-719965",
+        "playerName": "İbrahim Akdağ",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01324"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2114900",
+        "playerName": "Kahraman Demirtaş",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01325"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2114900",
+        "playerName": "Kahraman Demirtaş",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01326",
+          "ev-01327"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1087701",
+        "playerName": "Oğulcan Ülgün",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01328",
+          "ev-01329"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1087701",
+        "playerName": "Oğulcan Ülgün",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01330",
+          "ev-01331"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294001",
+        "playerName": "Dımıtrıos Goutas",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01332",
+          "ev-01333"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294001",
+        "playerName": "Dımıtrıos Goutas",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01334",
+          "ev-01335"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294779",
+        "playerName": "Ahmed Hassan Mohamed Abdel Monem Mohamed Mahgoub",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01336",
+          "ev-01337"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294779",
+        "playerName": "Ahmed Hassan Mohamed Abdel Monem Mohamed Mahgoub",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01338"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1661867",
+        "playerName": "İzzet Çelik",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01339",
+          "ev-01340"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1661867",
+        "playerName": "İzzet Çelik",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01341",
+          "ev-01342"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1884156",
+        "playerName": "Oğuz Aydın",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01343",
+          "ev-01344"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1884156",
+        "playerName": "Oğuz Aydın",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01345",
+          "ev-01346"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1449176",
+        "playerName": "Furkan Bayır",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01347",
+          "ev-01348"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1449176",
+        "playerName": "Furkan Bayır",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01349",
+          "ev-01350"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294104",
+        "playerName": "Bilal Bayazıt",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01351",
+          "ev-01352"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294104",
+        "playerName": "Bilal Bayazıt",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01353"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2341116",
+        "playerName": "Kenan Piric",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01354",
+          "ev-01355"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2341116",
+        "playerName": "Kenan Piric",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01356"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2294663",
+        "playerName": "Mounir Chouiar",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01357"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2294663",
+        "playerName": "Mounir Chouiar",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01358"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2420216",
+        "playerName": "Pedro Mıguel De Almeıda Lopes Pereıra",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01359"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2420216",
+        "playerName": "Pedro Mıguel De Almeıda Lopes Pereıra",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01360",
+          "ev-01361"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1725864",
+        "playerName": "Baran Ali Gezek",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01362"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1725864",
+        "playerName": "Baran Ali Gezek",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01363",
+          "ev-01364"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1134978",
+        "playerName": "Erhan Erentürk",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01365"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1134978",
+        "playerName": "Erhan Erentürk",
+        "club": "Konyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01366"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1611609",
+        "playerName": "Bertuğ Özgür Yıldırım",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01367"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1611609",
+        "playerName": "Bertuğ Özgür Yıldırım",
+        "club": "İstanbul Başakşehir",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01368",
+          "ev-01369"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2312869",
+        "playerName": "Ümit Akdağ",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01370",
+          "ev-01371"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2312869",
+        "playerName": "Ümit Akdağ",
+        "club": "Beşiktaş",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01372"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552009",
+        "playerName": "Loıde Antonıo Augusto",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01373",
+          "ev-01374"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552009",
+        "playerName": "Loıde Antonıo Augusto",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01375"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552450",
+        "playerName": "Mbaye Hamady Nıang",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01376"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552450",
+        "playerName": "Mbaye Hamady Nıang",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01377",
+          "ev-01378"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552503",
+        "playerName": "Dal Varesanovıc",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01379",
+          "ev-01380"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2552503",
+        "playerName": "Dal Varesanovıc",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01381",
+          "ev-01382"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294786",
+        "playerName": "Youssef Aıt Benasser",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01383"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2294786",
+        "playerName": "Youssef Aıt Benasser",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01384",
+          "ev-01385"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1938681",
+        "playerName": "Abdulsamet Burak",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01386",
+          "ev-01387"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1938681",
+        "playerName": "Abdulsamet Burak",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01388"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2167262",
+        "playerName": "Göktan Gürpüz",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01389",
+          "ev-01390"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2167262",
+        "playerName": "Göktan Gürpüz",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01391"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-718571",
+        "playerName": "Sinan Osmanoğlu",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01392"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-718571",
+        "playerName": "Sinan Osmanoğlu",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01393"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2629682",
+        "playerName": "Antonıo Sımao Muanza",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01394",
+          "ev-01395"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2629682",
+        "playerName": "Antonıo Sımao Muanza",
+        "club": "Alanyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01396",
+          "ev-01397"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2030399",
+        "playerName": "Deniz Eren Dönmezer",
+        "club": "Adana Demirspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01398",
+          "ev-01399"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2030399",
+        "playerName": "Deniz Eren Dönmezer",
+        "club": "Kayserispor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01400"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2685671",
+        "playerName": "Noah Kemeseng Sonko Sundberg",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01401"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2685671",
+        "playerName": "Noah Kemeseng Sonko Sundberg",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01402"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1414114",
+        "playerName": "Bekir Turaç Böke",
+        "club": "Göztepe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01403"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1414114",
+        "playerName": "Bekir Turaç Böke",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01404"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2564313",
+        "playerName": "Cihan Çanak",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01405",
+          "ev-01406"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2564313",
+        "playerName": "Cihan Çanak",
+        "club": "Trabzonspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01407",
+          "ev-01408"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2685630",
+        "playerName": "Thalısson Kelven Da Sılva",
+        "club": "Antalyaspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01409",
+          "ev-01410"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2685630",
+        "playerName": "Thalısson Kelven Da Sılva",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01411",
+          "ev-01412"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2685716",
+        "playerName": "Keıta Balde Dıao",
+        "club": "Sivasspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01413"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1541465",
+        "playerName": "Metehan Baltacı",
+        "club": "Galatasaray",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01414",
+          "ev-01415"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1541465",
+        "playerName": "Metehan Baltacı",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01416"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-1689339",
+        "playerName": "Ayberk Karapo",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01417"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-1689339",
+        "playerName": "Ayberk Karapo",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01418"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2174557",
+        "playerName": "Samed Onur",
+        "club": "Gençlerbirliği",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01419",
+          "ev-01420"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2174557",
+        "playerName": "Samed Onur",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01421"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2828311",
+        "playerName": "Jesurun Rak-Sakyi",
+        "club": "Kasımpaşa",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01422"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2828311",
+        "playerName": "Jesurun Rak-Sakyi",
+        "club": "Çaykur Rizespor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01423"
+        ],
+        "reason": "yalnız yeni Türk kulüpleri ve 60’tan az lig maçı; düşük öncelik"
+      },
+      {
+        "playerId": "tff-2820743",
+        "playerName": "Anthony Tite Emmanuel Musaba",
+        "club": "Fenerbahçe",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01424"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      },
+      {
+        "playerId": "tff-2820743",
+        "playerName": "Anthony Tite Emmanuel Musaba",
+        "club": "Samsunspor",
+        "loan": null,
+        "evidenceIds": [
+          "ev-01425"
+        ],
+        "reason": "kabul edilen kulüp sayısı 2’den az"
+      }
+    ],
+    "identityConflicts": [
+      {
+        "name": "Hugo Almeida",
+        "poolId": "research-hugoalmeida-1984-05-23",
+        "candidate": "HUGO MIGUEL DE ALMEIDA COSTA LOPES (TFF 2020563?)",
+        "resolution": "Farklı kişi: TFF kaydı Miguel Lopes’e ait (havuzda wd-Q326452, alias \"Hugo Miguel Almeida Costa Lopes\"). Kayserispor bağlantısı yalnız Miguel Lopes’e verildi."
+      },
+      {
+        "name": "Miguel Lopes",
+        "poolId": "wd-Q326452",
+        "candidate": "PEDRO MIGUEL DE ALMEIDA LOPES PEREIRA",
+        "resolution": "Farklı kişi (Pedro Pereira). Eşleştirilmedi."
+      },
+      {
+        "name": "André Silva",
+        "poolId": "(havuz)",
+        "candidate": "ANDRE HENRIQUE DA SILVA MARTINS (Göztepe)",
+        "resolution": "Farklı kişi; Göztepe bağlantısı havuzdaki André Silva’ya verilmedi."
+      },
+      {
+        "name": "Emre Can",
+        "poolId": "wd-Q27694",
+        "candidate": "EMRE CAN ATİLA (Konyaspor)",
+        "resolution": "Farklı kişi; Konyaspor bağlantısı verilmedi. Atila yeni oyuncu olarak da alınmadı (tek kabul kulübü)."
+      },
+      {
+        "name": "Adama Traoré",
+        "poolId": null,
+        "candidate": "TFF’de iki ayrı ADAMA TRAORE (Göztepe 2018420, Gençlerbirliği 2821140)",
+        "resolution": "Barcelona’daki Adama Traoré ile eşleştirilmedi."
+      },
+      {
+        "name": "Diogo Costa",
+        "poolId": null,
+        "candidate": "DIOGO FILIPE COSTA ROCHA (Kasımpaşa)",
+        "resolution": "Porto kalecisi Diogo Costa ile aynı kişi değil; eşleştirilmedi."
+      },
+      {
+        "name": "António Silva / Pedro Gonçalves",
+        "poolId": null,
+        "candidate": "DJALMA ANTONIO DA SILVA FILHO (Göztepe), PEDRO JORGE GONÇALVES MALHEIRO (Trabzonspor)",
+        "resolution": "Ad parçası çakışması; Benfica/Sporting bağlantısı verilmedi."
+      },
+      {
+        "name": "Rafael da Silva",
+        "poolId": null,
+        "candidate": "RAFAEL PEREIRA DA SILVA (Başakşehir) / Rafa Silva (Beşiktaş, havuzda)",
+        "resolution": "İki ayrı kişi. Rafael da Silva yeni oyuncu (Lyon + Başakşehir); havuzdaki Rafa Silva’ya dokunulmadı."
+      },
+      {
+        "name": "Bertrand Traoré",
+        "poolId": "r1210-tc-bertrand-traore",
+        "candidate": "TFF yazımı \"BETRAND ISIDORE TRAORE\" (2421247)",
+        "resolution": "Aynı kişi kabul edildi (Ajax/Lyon geçmişi, tam ad); Başakşehir bağlantısı eklendi."
+      }
+    ],
+    "correctionSuggestions": [
+      {
+        "playerId": "wd-Q1354960",
+        "playerName": "Muhammed Salah",
+        "issue": "Görünen ad",
+        "suggestion": "Yaygın yazım \"Mohamed Salah\"; havuzda alias olarak var. Ad alanı değişikliği önerilir (id değişmeden)."
+      },
+      {
+        "playerId": "wd-Q1347269",
+        "playerName": "İslam Süleymani",
+        "issue": "Görünen ad",
+        "suggestion": "Yaygın yazım \"Islam Slimani\"; alias olarak var."
+      },
+      {
+        "playerId": "wd-Q196219",
+        "playerName": "Henrih Mhitaryan",
+        "issue": "Görünen ad",
+        "suggestion": "Yaygın yazım \"Henrikh Mkhitaryan\"; alias olarak var."
+      },
+      {
+        "playerId": "wd-Q24050378",
+        "playerName": "Tammy Abraham",
+        "issue": "Bilgi",
+        "suggestion": "TFF’de Beşiktaş kaydı doğrulandı (KEVIN OGHENETEGA TAMARAEBI BAKUMO ABRAHAM). Aston Villa için bu partide kanıt açılmadı."
+      },
+      {
+        "playerId": "(havuz) Fabinho",
+        "playerName": "Fabinho",
+        "issue": "Önceki partide doğrulanamayan Trabzonspor bağlantısı",
+        "suggestion": "TFF 13.12.2026 Fenerbahçe–Trabzonspor maç detayında FABIO HENRIQUE TAVARES Trabzonspor ilk 11’de: bağlantı doğrulandı, düzeltme gerekmez."
+      },
+      {
+        "playerId": "research-fernandomuslera-batch2",
+        "playerName": "Fernando Muslera",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "research-nihat-kahveci-career4",
+        "playerName": "Nihat Kahveci",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "research-tuncay-sanli-career4",
+        "playerName": "Tuncay Şanlı",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "research-alex-de-souza-career4",
+        "playerName": "Alex de Souza",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "uzat-1128-route-gabriel-batistuta",
+        "playerName": "Gabriel Batistuta",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "uzat-1128-route-juan-roman-riquelme",
+        "playerName": "Juan Román Riquelme",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "r1210-route-ferdi-kadioglu",
+        "playerName": "Ferdi Kadıoğlu",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-kaanayhan",
+        "playerName": "Kaan Ayhan",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-yusufyazici",
+        "playerName": "Yusuf Yazıcı",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-mertmuldur",
+        "playerName": "Mert Müldür",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-barisalperyilmaz",
+        "playerName": "Barış Alper Yılmaz",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-ismailjakobs",
+        "playerName": "Ismail Jakobs",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-rolandsallai",
+        "playerName": "Roland Sallai",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-wilfriedsingo",
+        "playerName": "Wilfried Singo",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-gabrielsara",
+        "playerName": "Gabriel Sara",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-wilfredndidi",
+        "playerName": "Wilfred Ndidi",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-paulonuachu",
+        "playerName": "Paul Onuachu",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      },
+      {
+        "playerId": "p1211-route-fabiosilva",
+        "playerName": "Fábio Silva",
+        "issue": "Tek kulüplü oyuncu",
+        "suggestion": "Bu partide ikinci kabul kulübü bulunamadı; havuzdan çıkarma ya da ek araştırma önerilir."
+      }
+    ]
+  },
+  "summary": {
+    "researchDate": "2026-12-14",
+    "researchWindow": "2026-12-14 ~22:05–(gece) İstanbul saati; tüm kaynaklar 14.12.2026’da açıldı",
+    "startCheck": {
+      "players": 753,
+      "clubs": 35,
+      "links": 2169,
+      "pairs": 595,
+      "answeredPairs": 489,
+      "expected": {
+        "players": 753,
+        "clubs": 35,
+        "links": 2169,
+        "pairs": 595,
+        "answeredPairs": 489
+      }
+    },
+    "counts": {
+      "newPlayers": 222,
+      "existingPlayerLinks": 40,
+      "newPlayerClubLinks": 512,
+      "totalNewActiveLinks": 552,
+      "recommendedClubs": 8,
+      "reserveClubs": 10,
+      "reserveLinks": 376,
+      "needsReview": 5,
+      "identityConflicts": 9,
+      "evidence": 1425,
+      "sources": 663
+    },
+    "targets": {
+      "newPlayers": 100,
+      "existingPlayerLinks": 100,
+      "turkishClubs": 3,
+      "turkeyShareMin": 0.8
+    },
+    "turkeyShare": {
+      "newPlayersWithTurkishOfficialMatch": 222,
+      "ratio": 1.0
+    },
+    "recency": {
+      "newPlayersLatestEvidence2021plus": 192
+    },
+    "recommendedClubs": [
+      "İstanbul Başakşehir",
+      "Kasımpaşa",
+      "Antalyaspor",
+      "Konyaspor",
+      "Kayserispor",
+      "Göztepe",
+      "Çaykur Rizespor",
+      "Adana Demirspor"
+    ],
+    "reserveClubs": [
+      "Bursaspor",
+      "Sivasspor",
+      "Alanyaspor",
+      "Samsunspor",
+      "Gençlerbirliği",
+      "Lazio",
+      "Monaco",
+      "Lille",
+      "West Ham United",
+      "Leicester City"
+    ],
+    "weakPairs": [
+      {
+        "pair": "Aston Villa – Beşiktaş",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Aston Villa – Galatasaray",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Aston Villa – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Bayer Leverkusen – Beşiktaş",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Bayer Leverkusen – Fenerbahçe",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Bayer Leverkusen – Galatasaray",
+        "before": 0,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Bayer Leverkusen – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – Napoli",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – PSV Eindhoven",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – RB Leipzig",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Fenerbahçe – RB Leipzig",
+        "before": 0,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Fenerbahçe – Tottenham Hotspur",
+        "before": 0,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Feyenoord – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Juventus – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Napoli – Trabzonspor",
+        "before": 0,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Newcastle United – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "PSV Eindhoven – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Real Madrid – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Tottenham Hotspur – Trabzonspor",
+        "before": 0,
+        "after": 0,
+        "reached3": false
+      },
+      {
+        "pair": "Arsenal – Trabzonspor",
+        "before": 1,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Aston Villa – Fenerbahçe",
+        "before": 1,
+        "after": 3,
+        "reached3": true
+      },
+      {
+        "pair": "Barcelona – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Bayern Munich – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – Feyenoord",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – Manchester City",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – Tottenham Hotspur",
+        "before": 1,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Fenerbahçe – Napoli",
+        "before": 1,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Fenerbahçe – PSV Eindhoven",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Galatasaray – RB Leipzig",
+        "before": 1,
+        "after": 3,
+        "reached3": true
+      },
+      {
+        "pair": "Inter – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Lyon – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Manchester United – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Marseille – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Paris Saint-Germain – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "Porto – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "RB Leipzig – Trabzonspor",
+        "before": 1,
+        "after": 1,
+        "reached3": false
+      },
+      {
+        "pair": "AC Milan – Trabzonspor",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Ajax – Trabzonspor",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Beşiktaş – Real Madrid",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Borussia Dortmund – Trabzonspor",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Fenerbahçe – Lyon",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Feyenoord – Galatasaray",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Galatasaray – Newcastle United",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Galatasaray – Paris Saint-Germain",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Manchester City – Trabzonspor",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Sporting CP – Trabzonspor",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      },
+      {
+        "pair": "Trabzonspor – Valencia",
+        "before": 2,
+        "after": 2,
+        "reached3": false
+      }
+    ],
+    "weakPairsReached3": 2,
+    "weakPairsOpenedFromZero": 4,
+    "newPairsOpened": 140,
+    "scanned": {
+      "tffSuperLig": {
+        "2016-17": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 306
+        },
+        "2017-18": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 306
+        },
+        "2018-19": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 306
+        },
+        "2019-20": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 306
+        },
+        "2020-21": {
+          "fixtureMatches": 420,
+          "matchesWithLineups": 420
+        },
+        "2021-22": {
+          "fixtureMatches": 380,
+          "matchesWithLineups": 380
+        },
+        "2022-23": {
+          "fixtureMatches": 342,
+          "matchesWithLineups": 313
+        },
+        "2023-24": {
+          "fixtureMatches": 380,
+          "matchesWithLineups": 380
+        },
+        "2024-25": {
+          "fixtureMatches": 342,
+          "matchesWithLineups": 342
+        },
+        "2025-26": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 306
+        },
+        "2026-27": {
+          "fixtureMatches": 306,
+          "matchesWithLineups": 135
+        }
+      },
+      "tffNote": "TFF Süper Lig sezon fikstür sayfalarındaki tüm maç detayları (pageId=29) açıldı: ilk 11 ve \"Oyuna Girenler\" bölümü okundu, yedek kulübesi sayılmadı. 2016/17’de 14.12.2016 öncesi maçlar kanıt olarak kullanılmadı. 2026/27’de yalnız oynanmış maçlar (15. haftaya kadar) var.",
+      "clubsFromTff": [
+        "Galatasaray",
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Trabzonspor",
+        "İstanbul Başakşehir",
+        "Bursaspor",
+        "Kasımpaşa",
+        "Antalyaspor",
+        "Konyaspor",
+        "Sivasspor",
+        "Alanyaspor",
+        "Samsunspor",
+        "Kayserispor",
+        "Göztepe",
+        "Çaykur Rizespor",
+        "Adana Demirspor",
+        "Gençlerbirliği"
+      ],
+      "dfbOpenedThisSession": [
+        "DFBP-kerem-demirbay",
+        "DFBP-oemer-toprak",
+        "DFBP-joel-pohjanpalo",
+        "DFBP-admir-mehmedi",
+        "DFBP-bruma",
+        "DFB-2302323",
+        "DFB-2271604",
+        "DFB-2245973",
+        "DFB-2245977",
+        "DFB-2245948"
+      ],
+      "reusedSourcesFromEarlierSessions": "k1214/p1211/r1210 partilerinde açılmış DFB/UEFA kaynakları yalnız yabancı kulüp tarafı için ve kendi erişim tarihleriyle kullanıldı."
+    },
+    "notScanned": {
+      "competitions": [
+        "Türkiye Kupası",
+        "Süper Kupa",
+        "Türk kulüplerinin UEFA maçları (TFF tarafında)",
+        "TFF 1. Lig"
+      ],
+      "clubs": [
+        "Lille (Türkiye bağlantılı oyuncu kanıtı açılmadı)"
+      ],
+      "seasons": [
+        "2016/17 Süper Lig’in 14.12.2016 öncesi haftaları (pencere dışı)"
+      ],
+      "foreignSide": "Premier League, Serie A, LaLiga, Ligue 1, Eredivisie lig maçları için resmî maç kaynağı açılmadı; yabancı kulüp tarafı yalnız DFB Datencenter (Bundesliga + UEFA) ve önceki partilerin UEFA kaynaklarıyla kanıtlandı."
+    },
+    "sourceChecks": {
+      "tff": "TFF maç detay sayfaları tarayıcıda açıldı ve sayfa metninden ilk 11 / oyuna girenler okundu (özet modeli kullanılmadı). Oyuncu kimliği TFF oyuncu numarasıyla (kisiId) eşlendi; doğum tarihleri TFF oyuncu sayfalarından alındı.",
+      "dfb": "DFB Datencenter maç ve oyuncu sayfaları WebFetch ile açıldı; 16.02.2017 Gent–Tottenham sayfasında diziliş yok (kullanılmadı).",
+      "automatic": "07_validate.py otomatik tutarlılık kontrolüdür; kaynak okuma kontrolü değildir.",
+      "independentSpotCheck": "Tarayıcıdan bağımsız olarak 3 TFF maç sayfası (macId 283831, 207412, 219181) WebFetch ile yeniden açıldı; Denswil (Kayserispor), Mehmet Ekici (Fenerbahçe), Ömer Ali Şahiner (Konyaspor) ilk 11 kayıtları ve tarihleri dosyadakiyle aynı çıktı.",
+      "identity": "Yabancı kulüp bağlantısı olan yeni oyuncularda TFF doğum tarihi, DFB oyuncu sayfasındaki doğum tarihiyle karşılaştırıldı (Demirbay, Toprak, Pohjanpalo, Mehmedi aynı). Ad çakışmaları 05_review.json identityConflicts içinde."
+    },
+    "accessGaps": [
+      "TFF oyuncu sayfasındaki \"Maçlar\" sekmesi yalnız JavaScript ile yükleniyor; maç listesi tarayıcıyla okundu.",
+      "TFF 2025/26 Süper Lig arşiv fikstür sayfası bulunamadı; maçlar 283520–283870 macId aralığı taranarak bulundu (306 maç).",
+      "DFB 2018/19 takım sayfaları \"2018-19\" kısa yazımıyla boş, \"2018-2019\" ile dolu geliyor.",
+      "Premier League ve diğer lig resmî maç sayfaları bu partide açılmadı."
+    ],
+    "stoppedAt": "Zayıf çiftlerin yabancı kulüp tarafı (özellikle Trabzonspor–İngiliz/İtalyan/İspanyol kulüpleri ve Beşiktaş–Napoli/PSV/Leipzig) için kulüp ligi maç kaynakları açılmadı. Sıradaki adım: Premier League/Serie A resmî maç sayfaları ve Türk kulüplerinin UEFA maçları.",
+    "validationRun": {
+      "script": "07_validate.py",
+      "command": "python3 07_validate.py <UZAT-iki-kulup-2026-12-14-v2.json> <teslim klasörü>",
+      "passed": 25,
+      "total": 25,
+      "note": "Otomatik tutarlılık kontrolü; kaynak içeriğini yeniden okumaz. Ayrıntı: 07_validate_report.json, ara kayıtlar: 07_validate_checkpoints.log"
+    }
+  }
+}

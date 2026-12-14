@@ -1,4 +1,5 @@
 "use client";
+import {formSummary} from "@/lib/player-summary";
 import RoomAtmosphere from "./RoomAtmosphere";
 import RoomGames from "./RoomGames";
 import GameIcon from "./GameIcon";
@@ -118,6 +119,7 @@ export default function GameLobby({onActive,onAccount,tabRequest,onTabChange}:{o
     } catch (e) { setError((e as Error).message); }
     finally { setBusy(false); }
   }
+  const recent = formSummary(dashboard?.history ?? []);
   const profile = dashboard?.profile;
   const level = levelFor(profile?.wins || 0);
   // Lets the home screen show a small profile button without extra requests.
@@ -157,6 +159,11 @@ export default function GameLobby({onActive,onAccount,tabRequest,onTabChange}:{o
         <div className="grid grid-cols-3 gap-3 text-center">
           {[['Galibiyet',profile.wins],['Mağlubiyet',profile.losses],['Puan',profile.wins*3]].map(([label,value]) => <div key={label} className="rounded-lg bg-pitch-dark p-3"><p className="text-2xl font-bold">{value}</p><p className="text-xs text-zinc-400">{label}</p></div>)}
         </div>
+        {recent&&<div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <span>{recent.label}</span>
+          <span className="flex gap-1" aria-label="Son maçlar, en yeni sağda">{recent.form.map((v,i)=>
+            <strong key={i} className={'rounded-md bg-black/40 p-2 '+(v==='G'?'text-neon-green':v==='B'?'text-neon-cyan':'text-neon-red')}>{v}</strong>)}</span>
+        </div>}
         <details className="profile-details"><summary className="cursor-pointer text-sm text-zinc-400">İstatistikler ve seviye ilerlemesi</summary><div className="space-y-3 pt-3">
         <div className="flex justify-between text-sm text-zinc-400"><span>{dashboard.streak} maçlık galibiyet serisi</span><span>#{profile.rank}</span></div>
         <div className="grid grid-cols-2 gap-3 text-xs text-zinc-400">{([['clubs','İki Kulüp'],['anagram','Karışık Harfler'],['career','Kariyer Rotası'],['more_less','Hangisi Daha Fazla?']] as const).map(([kind,label])=>{const stats=dashboard.byGame?.find(s=>s.kind===kind);return <p key={kind}>{label}: <span className="text-white">{stats?.wins||0} G · {stats?.losses||0} M</span></p>;})}</div>
