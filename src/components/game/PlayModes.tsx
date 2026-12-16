@@ -6,14 +6,15 @@ import type {RoomState} from '@/lib/game-room-state';
 import Trophies from './Trophies';
 import GameLobby,{type AccountInfo,type LobbyTab} from './GameLobby';
 import SoloGame from './SoloGame';
+import Conquest from './Conquest';
 import DailyChallenge from './DailyChallenge';
 import BrandLogo from './BrandLogo';
 import ProfileAvatar from './ProfileAvatar';
 import LeagueStatus,{DailyProgress} from './LeagueStatus';
 import {supabase} from '@/lib/supabase';
 
-type Screen='home'|'mode'|'solo'|'friends'|'daily';
-const back:Record<Screen,Screen>={home:'home',mode:'home',solo:'mode',friends:'mode',daily:'home'};
+type Screen='home'|'mode'|'solo'|'friends'|'daily'|'pitch';
+const back:Record<Screen,Screen>={home:'home',mode:'home',solo:'mode',friends:'mode',daily:'home',pitch:'mode'};
 
 export default function PlayModes() {
  useEffects();
@@ -26,6 +27,7 @@ export default function PlayModes() {
  const [friendsBack,setFriendsBack]=useState<Screen>('mode');
  useEffect(()=>{
   const params=new URLSearchParams(location.search);
+  if(params.has('saha'))setScreen('pitch');
   if(params.has('daily'))setScreen('daily');
   if(params.has('friends') || params.has('room') || params.has('group') || location.hash.includes('access_token') || params.has('code')){setFriendsBack('home');setScreen('friends');}
   const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){setFriendsBack('home');setScreen('friends');setActive(false);}});
@@ -61,11 +63,17 @@ export default function PlayModes() {
    </section>}
    {screen==='mode'&&<section aria-label="Oynama biçimi" className="space-y-3">
     <h1 className="text-xl font-bold">Nasıl oynayalım?</h1>
+    <button onClick={()=>go('pitch')} className="w-full text-left rounded-2xl border border-neon-green/60 bg-gradient-to-r from-neon-green/10 to-neon-cyan/10 p-5">
+     <span className="text-xs font-bold tracking-widest text-neon-cyan">YENİ · SAHA DÜELLOSU</span>
+     <span className="block text-2xl font-black">Sahayı Fethet →</span>
+     <span className="text-sm text-zinc-300">Bota karşı veya aynı cihazda iki kişi</span>
+    </button>
     <div className="grid grid-cols-2 gap-3">
      <button onClick={()=>go('solo')} className="rounded-2xl border border-neon-green/50 bg-neon-green/5 p-5 sm:p-8 text-left"><span className="block text-lg sm:text-2xl font-black text-neon-green">Tek başına</span><span className="block mt-1 text-xs sm:text-sm text-zinc-400">Rekorunu kır</span></button>
      <button onClick={()=>openFriends('play','mode')} className="rounded-2xl border border-neon-cyan/50 bg-neon-cyan/5 p-5 sm:p-8 text-left"><span className="block text-lg sm:text-2xl font-black text-neon-cyan">Arkadaşınla</span><span className="block mt-1 text-xs sm:text-sm text-zinc-400">Oda aç, meydan oku</span></button>
     </div>
    </section>}
+   {screen==='pitch'&&<Conquest account={account} onActive={setActive}/>}
    {screen==='solo'&&<SoloGame onActive={setActive}/>}
    {screen==='daily'&&<DailyChallenge onLogin={()=>openFriends('play','daily')}/>}
    <div hidden={screen!=='friends'}><GameLobby invited={invited} onActive={setActive} onAccount={setAccount} tabRequest={tabRequest} onTabChange={setLobbyTab}/></div>

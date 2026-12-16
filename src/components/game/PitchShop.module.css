@@ -1,0 +1,28 @@
+
+.root {font-size:14px;color:#f5f7ff}
+.tabs,.row,.countries {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.tabs button,.countries button,.club,.panel header,.panel strong {display:flex;align-items:center;justify-content:center;gap:6px}
+.tabs button,.countries button,.club {border:1px solid #ffffff1f;border-radius:11px;background:#111317;font-size:13px;font-weight:650}
+.tabs button[aria-expanded=true],.club[aria-pressed=true],.countries button[aria-pressed=true] {border-color:var(--light);background:#ffffff14}
+.tabs svg,.panel strong {color:#ffe080}
+.panel {margin-top:8px;display:grid;gap:9px;background:#101216;border:1px solid #ffffff24;border-radius:16px;padding:12px}
+.panel header {justify-content:space-between}
+.panel header button {width:38px;display:grid;place-items:center}
+.panel header strong {margin-left:auto}
+.panel button:disabled {opacity:.52}
+.panel small {font-size:12px;display:block;color:#bcc0c9;font-weight:400;line-height:1.45}
+.panel strong {flex-wrap:wrap;font-size:13px}
+.club {text-align:left;padding:8px;gap:11px;justify-content:flex-start}
+.club span {flex:1;overflow-wrap:anywhere}
+.club i {width:32px;height:32px;border-radius:8px;box-shadow:0 0 0 1px #ffffff2a}
+.club i[data-type] {box-shadow:none}
+.club i[data-type=ball] {border-radius:50%;background:radial-gradient(circle at 38% 28%,white,currentColor 32%,#000b);border:1px solid}
+.club i[data-type=goal] {height:21px;border:3px solid;border-bottom:0;border-radius:3px;background:repeating-linear-gradient(45deg,currentColor 0 1px,transparent 1px 5px)}
+.club i[data-type=trail] {height:10px;transform:rotate(-35deg);background:linear-gradient(90deg,transparent,currentColor);filter:drop-shadow(0 0 5px currentColor)}
+.pass {background:linear-gradient(120deg,#3a2915,#18181d);border-radius:12px;padding:13px}
+.pass progress {width:100%;margin:10px 0;accent-color:#ffe080}
+.pass progress::-webkit-progress-value {background:#ffe080}
+.row {text-align:center;align-items:center;padding:6px 0;border-bottom:1px solid #ffffff12;font-size:13px}
+.cta {background:#ffe080;color:#121214;border-radius:11px;font-weight:800}
+.cancel {color:#b4bbc9}
+@media(max-width:440px){.tabs button {flex-direction:column;gap:2px;padding:6px 0;font-size:12px}.club strong{font-size:12px}.panel {padding:9px}}

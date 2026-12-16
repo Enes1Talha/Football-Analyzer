@@ -3,10 +3,14 @@ import {useEffect,useState} from 'react';
 import {matchPoster,type PosterProps} from '@/lib/match-poster';
 
 export default function MatchShare(props:PosterProps & {username:string}) {
+  return <PosterShare svg={matchPoster(props,props.username)}/>
+}
+
+export function PosterShare({svg}:{svg:string}){
   const [open,setOpen]=useState(false);
   const [file,setFile]=useState<File>();
   const [error,setError]=useState('');
-  const svg=matchPoster(props,props.username);
+
   const src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
   useEffect(()=>{
     if(!open)return;
